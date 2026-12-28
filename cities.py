@@ -1,0 +1,88 @@
+# -*- coding: utf-8 -*-
+"""China 72-city registry for WAQI monitoring (includes all original 40 cities)."""
+
+CITIES = [
+    # 华北
+    {"cn": "北京", "en": "beijing", "region": "华北"},
+    {"cn": "天津", "en": "tianjin", "region": "华北"},
+    {"cn": "石家庄", "en": "shijiazhuang", "region": "华北"},
+    {"cn": "太原", "en": "taiyuan", "region": "华北"},
+    {"cn": "呼和浩特", "en": "hohhot", "region": "华北"},
+    {"cn": "唐山", "en": "tangshan", "region": "华北"},
+    {"cn": "保定", "en": "baoding", "region": "华北"},
+    {"cn": "邯郸", "en": "handan", "region": "华北"},
+    # 东北
+    {"cn": "沈阳", "en": "shenyang", "region": "东北"},
+    {"cn": "大连", "en": "dalian", "region": "东北"},
+    {"cn": "长春", "en": "changchun", "region": "东北"},
+    {"cn": "哈尔滨", "en": "harbin", "region": "东北"},
+    # 华东
+    {"cn": "上海", "en": "shanghai", "region": "华东"},
+    {"cn": "南京", "en": "nanjing", "region": "华东"},
+    {"cn": "苏州", "en": "suzhou", "region": "华东"},
+    {"cn": "无锡", "en": "wuxi", "region": "华东"},
+    {"cn": "常州", "en": "changzhou", "region": "华东"},
+    {"cn": "南通", "en": "nantong", "region": "华东"},
+    {"cn": "扬州", "en": "yangzhou", "region": "华东"},
+    {"cn": "徐州", "en": "xuzhou", "region": "华东"},
+    {"cn": "杭州", "en": "hangzhou", "region": "华东"},
+    {"cn": "宁波", "en": "ningbo", "region": "华东"},
+    {"cn": "温州", "en": "wenzhou", "region": "华东"},
+    {"cn": "嘉兴", "en": "jiaxing", "region": "华东"},
+    {"cn": "绍兴", "en": "shaoxing", "region": "华东"},
+    {"cn": "金华", "en": "jinhua", "region": "华东"},
+    {"cn": "合肥", "en": "hefei", "region": "华东"},
+    {"cn": "芜湖", "en": "wuhu", "region": "华东"},
+    {"cn": "福州", "en": "fuzhou", "region": "华东"},
+    {"cn": "厦门", "en": "xiamen", "region": "华东"},
+    {"cn": "泉州", "en": "quanzhou", "region": "华东"},
+    {"cn": "南昌", "en": "nanchang", "region": "华东"},
+    {"cn": "赣州", "en": "ganzhou", "region": "华东"},
+    {"cn": "济南", "en": "jinan", "region": "华东"},
+    {"cn": "青岛", "en": "qingdao", "region": "华东"},
+    {"cn": "烟台", "en": "yantai", "region": "华东"},
+    {"cn": "潍坊", "en": "weifang", "region": "华东"},
+    {"cn": "临沂", "en": "linyi", "region": "华东"},
+    # 华中
+    {"cn": "郑州", "en": "zhengzhou", "region": "华中"},
+    {"cn": "洛阳", "en": "luoyang", "region": "华中"},
+    {"cn": "武汉", "en": "wuhan", "region": "华中"},
+    {"cn": "宜昌", "en": "yichang", "region": "华中"},
+    {"cn": "襄阳", "en": "xiangyang", "region": "华中"},
+    {"cn": "长沙", "en": "changsha", "region": "华中"},
+    {"cn": "岳阳", "en": "yueyang", "region": "华中"},
+    # 华南
+    {"cn": "广州", "en": "guangzhou", "region": "华南"},
+    {"cn": "深圳", "en": "shenzhen", "region": "华南"},
+    {"cn": "佛山", "en": "foshan", "region": "华南"},
+    {"cn": "东莞", "en": "dongguan", "region": "华南"},
+    {"cn": "珠海", "en": "zhuhai", "region": "华南"},
+    {"cn": "惠州", "en": "huizhou", "region": "华南"},
+    {"cn": "中山", "en": "zhongshan", "region": "华南"},
+    {"cn": "南宁", "en": "nanning", "region": "华南"},
+    {"cn": "桂林", "en": "guilin", "region": "华南"},
+    {"cn": "海口", "en": "haikou", "region": "华南"},
+    {"cn": "三亚", "en": "sanya", "region": "华南"},
+    # 西南
+    {"cn": "重庆", "en": "chongqing", "region": "西南"},
+    {"cn": "成都", "en": "chengdu", "region": "西南"},
+    {"cn": "绵阳", "en": "mianyang", "region": "西南"},
+    {"cn": "贵阳", "en": "guiyang", "region": "西南"},
+    {"cn": "昆明", "en": "kunming", "region": "西南"},
+    {"cn": "拉萨", "en": "lhasa", "region": "西南"},
+    # 西北
+    {"cn": "西安", "en": "xian", "region": "西北"},
+    {"cn": "延安", "en": "yanan", "region": "西北"},
+    {"cn": "兰州", "en": "lanzhou", "region": "西北"},
+    {"cn": "西宁", "en": "xining", "region": "西北"},
+    {"cn": "银川", "en": "yinchuan", "region": "西北"},
+    {"cn": "乌鲁木齐", "en": "urumqi", "region": "西北"},
+    {"cn": "喀什", "en": "kashi", "region": "西北"},
+    # 港澳台
+    {"cn": "香港", "en": "hongkong", "region": "港澳台"},
+    {"cn": "澳门", "en": "macau", "region": "港澳台"},
+    {"cn": "台北", "en": "taipei", "region": "港澳台"},
+]
+
+CITY_BY_CN = {c["cn"]: c for c in CITIES}
+CITY_BY_EN = {c["en"]: c for c in CITIES}

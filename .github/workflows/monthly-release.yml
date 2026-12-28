@@ -1,0 +1,58 @@
+name: Monthly Open Dataset Release
+
+on:
+  schedule:
+    # Run on the 1st day of every month at 01:00 UTC (09:00 BJT)
+    - cron: '0 1 1 * *'
+  workflow_dispatch:
+    inputs:
+      month:
+        description: 'Target month in YYYY-MM format (leave empty for previous month)'
+        required: false
+        default: ''
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Package monthly CSV & JSON archive
+        id: pkg
+        env:
+          INPUT_MONTH: ${{ github.event.inputs.month }}
+        run: |
+          if [ -n "$INPUT_MONTH" ]; then
+            TARGET_YM="$INPUT_MONTH"
+          else
+            TARGET_YM=$(date -u -d "$(date -u +%Y-%m-01) -1 day" +%Y-%m)
+          fi
+          echo "ym=$TARGET_YM" >> "$GITHUB_OUTPUT"
+          mkdir -p release_bundle
+          if [ -f "data/hourly/${TARGET_YM}.csv" ]; then
+            cp "data/hourly/${TARGET_YM}.csv" release_bundle/
+          fi
+          cp data/${TARGET_YM}-*.json release_bundle/ 2>/dev/null || true
+          COUNT=$(ls -1 release_bundle | wc -l)
+          echo "count=$COUNT" >> "$GITHUB_OUTPUT"
+          if [ "$COUNT" -gt 0 ]; then
+            (cd release_bundle && zip -r "../china-aqi-${TARGET_YM}.zip" .)
+          fi
+
+      - name: Publish GitHub Release
+        if: steps.pkg.outputs.count != '0'
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          YM: ${{ steps.pkg.outputs.ym }}
+        run: |
+          TAG="dataset-${YM}"
+          NOTES="China 72-City Air Quality Open Dataset for **${YM}** (Hourly CSV + Daily JSON snapshots, UTF-8 BOM, MIT License)."
+          if gh release view "$TAG" >/dev/null 2>&1; then
+            gh release upload "$TAG" "china-aqi-${YM}.zip" --clobber
+          else
+            gh release create "$TAG" "china-aqi-${YM}.zip" --title "China AQI Dataset ${YM}" --notes "$NOTES"
+          fi

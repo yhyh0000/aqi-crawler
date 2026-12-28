@@ -1,0 +1,637 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>中国城市空气质量实时监测 · China AQI Open Data</title>
+  <style>
+    :root {
+      --bg: #f6f8fa;
+      --surface: #ffffff;
+      --surface-subtle: #f1f5f9;
+      --border: #e2e8f0;
+      --text: #0f172a;
+      --muted: #64748b;
+      --accent: #0284c7;
+      --accent-soft: #e0f2fe;
+      --good: #10b981;
+      --moderate: #d97706;
+      --usg: #ea580c;
+      --unhealthy: #dc2626;
+      --very-unhealthy: #7e22ce;
+      --hazardous: #7f1d1d;
+      --offline: #94a3b8;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.5;
+      font-variant-numeric: tabular-nums;
+    }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .wrap { max-width: 1220px; margin: 0 auto; padding: 24px 20px 56px; }
+
+    /* Header */
+    header {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: flex-end;
+      justify-content: space-between;
+      gap: 16px;
+      margin-bottom: 24px;
+      padding-bottom: 18px;
+      border-bottom: 1px solid var(--border);
+    }
+    .brand h1 { margin: 0; font-size: 24px; font-weight: 700; letter-spacing: -0.02em; }
+    .brand p { margin: 6px 0 0; color: var(--muted); font-size: 14px; }
+    .header-meta { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; font-size: 13px; color: var(--muted); }
+    .pill-link {
+      display: inline-flex; align-items: center; gap: 6px;
+      padding: 6px 12px; border-radius: 999px;
+      background: var(--surface); border: 1px solid var(--border);
+      color: var(--text); font-weight: 500; font-size: 13px;
+    }
+    .pill-link:hover { border-color: var(--accent); color: var(--accent); text-decoration: none; }
+
+    /* KPI Grid */
+    .kpi-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+      gap: 14px;
+      margin-bottom: 18px;
+    }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 16px 18px;
+    }
+    .kpi-label { font-size: 12px; color: var(--muted); margin-bottom: 6px; }
+    .kpi-val { font-size: 28px; font-weight: 700; letter-spacing: -0.02em; line-height: 1.15; }
+    .kpi-sub { font-size: 12px; color: var(--muted); margin-top: 6px; }
+
+    /* Distribution & Trend Grid */
+    .mid-grid {
+      display: grid;
+      grid-template-columns: 1.35fr 1fr;
+      gap: 14px;
+      margin-bottom: 18px;
+    }
+    @media (max-width: 900px) { .mid-grid { grid-template-columns: 1fr; } }
+    .card-title {
+      display: flex; align-items: center; justify-content: space-between;
+      margin: 0 0 12px; font-size: 15px; font-weight: 600;
+    }
+    .card-title span.sub { font-size: 12px; font-weight: 400; color: var(--muted); }
+
+    .dist-bar {
+      display: flex; height: 12px; border-radius: 999px; overflow: hidden;
+      background: var(--surface-subtle); margin: 10px 0 12px;
+    }
+    .dist-seg { height: 100%; transition: width .3s ease; }
+    .dist-legend { display: flex; flex-wrap: wrap; gap: 10px 16px; font-size: 12px; color: var(--muted); }
+    .dist-legend .dot { display: inline-block; width: 9px; height: 9px; border-radius: 50%; margin-right: 5px; }
+
+    .region-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(110px, 1fr)); gap: 8px; margin-top: 12px; }
+    .region-chip {
+      padding: 8px 10px; border-radius: 8px; border: 1px solid var(--border);
+      background: var(--surface); cursor: pointer; text-align: left;
+      transition: border-color .15s, background .15s;
+    }
+    .region-chip:hover, .region-chip.active { border-color: var(--accent); background: var(--accent-soft); }
+    .region-chip .r-name { font-size: 12px; color: var(--muted); display: block; }
+    .region-chip .r-aqi { font-size: 16px; font-weight: 700; }
+
+    /* Controls & Table */
+    .controls {
+      display: flex; flex-wrap: wrap; align-items: center; gap: 10px;
+      margin-bottom: 14px;
+    }
+    .controls input, .controls select {
+      padding: 8px 12px; border-radius: 8px; border: 1px solid var(--border);
+      background: var(--surface); color: var(--text); font-size: 14px;
+      outline: none;
+    }
+    .controls input { flex: 1 1 220px; min-width: 180px; }
+    .controls input:focus, .controls select:focus { border-color: var(--accent); }
+
+    .table-wrap { overflow-x: auto; }
+    table { width: 100%; border-collapse: collapse; font-size: 14px; }
+    th, td { padding: 10px 12px; text-align: left; border-bottom: 1px solid var(--border); white-space: nowrap; }
+    th {
+      font-size: 12px; font-weight: 600; color: var(--muted);
+      background: var(--surface-subtle); cursor: pointer; user-select: none;
+    }
+    th:hover { color: var(--text); }
+    tbody tr { cursor: pointer; transition: background .12s; }
+    tbody tr:hover { background: #f8fafc; }
+    .num { text-align: right; }
+
+    .badge {
+      display: inline-flex; align-items: center; gap: 5px;
+      padding: 2px 9px; border-radius: 999px;
+      font-size: 12px; font-weight: 600; color: #fff;
+    }
+    .b-good { background: var(--good); }
+    .b-moderate { background: var(--moderate); }
+    .b-usg { background: var(--usg); }
+    .b-unhealthy { background: var(--unhealthy); }
+    .b-very_unhealthy { background: var(--very-unhealthy); }
+    .b-hazardous { background: var(--hazardous); }
+    .b-offline { background: var(--offline); }
+
+    /* Chart SVG */
+    .chart-box { width: 100%; height: 180px; }
+    .chart-box svg { width: 100%; height: 100%; display: block; }
+
+    /* API Box */
+    .api-box {
+      margin-top: 18px;
+      display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 12px;
+    }
+    .api-item {
+      background: var(--surface-subtle); border: 1px solid var(--border);
+      border-radius: 8px; padding: 12px; font-size: 12px;
+    }
+    .api-item code {
+      display: block; margin-top: 6px; padding: 6px 8px;
+      background: var(--surface); border-radius: 6px; border: 1px solid var(--border);
+      overflow-x: auto; font-family: ui-monospace, SFMono-Regular, Consolas, monospace;
+      color: var(--text);
+    }
+
+    /* Modal */
+    .modal-mask {
+      position: fixed; inset: 0; background: rgba(15, 23, 42, 0.45);
+      display: none; align-items: center; justify-content: center; padding: 16px; z-index: 50;
+    }
+    .modal-mask.open { display: flex; }
+    .modal {
+      background: var(--surface); border-radius: 14px; border: 1px solid var(--border);
+      width: 100%; max-width: 620px; max-height: 90vh; overflow-y: auto; padding: 20px 22px;
+      box-shadow: 0 20px 45px rgba(15, 23, 42, 0.18);
+    }
+    .modal-head { display: flex; align-items: center; justify-content: space-between; margin-bottom: 14px; }
+    .modal-head h2 { margin: 0; font-size: 20px; }
+    .btn-close {
+      border: 1px solid var(--border); background: var(--surface); border-radius: 8px;
+      padding: 4px 10px; cursor: pointer; font-size: 13px; color: var(--muted);
+    }
+    .btn-close:hover { color: var(--text); border-color: var(--text); }
+    .detail-metrics {
+      display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; margin-bottom: 16px;
+    }
+    @media (max-width: 520px) { .detail-metrics { grid-template-columns: repeat(2, 1fr); } }
+    .dm { background: var(--surface-subtle); border-radius: 8px; padding: 10px; }
+    .dm .k { font-size: 11px; color: var(--muted); }
+    .dm .v { font-size: 16px; font-weight: 700; margin-top: 2px; }
+    .copy-row { display: flex; gap: 8px; align-items: center; margin-top: 12px; }
+    .copy-row input {
+      flex: 1; padding: 7px 10px; border: 1px solid var(--border); border-radius: 8px;
+      font-size: 12px; font-family: ui-monospace, Consolas, monospace; background: var(--surface-subtle);
+    }
+    .copy-btn {
+      padding: 7px 12px; border: 0; border-radius: 8px;
+      background: var(--accent); color: #fff; font-size: 12px; font-weight: 600; cursor: pointer;
+    }
+    .copy-btn:hover { opacity: .9; }
+
+    .empty { text-align: center; padding: 32px 12px; color: var(--muted); }
+    footer { margin-top: 28px; text-align: center; font-size: 12px; color: var(--muted); }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="brand">
+        <h1>中国城市空气质量实时监测</h1>
+        <p>免 Token 免费公共 JSON API · 72 城逐小时开源时序数据集 · 每 2 小时自动采集更新</p>
+      </div>
+      <div class="header-meta">
+        <span id="updateTime">加载中...</span>
+        <a class="pill-link" href="./api/latest.json" target="_blank">📡 latest.json</a>
+        <a class="pill-link" href="./api/summary.json" target="_blank">📈 summary.json</a>
+        <a class="pill-link" id="repoLink" href="https://github.com/yhyh0000/aqi-crawler" target="_blank">GitHub 仓库</a>
+      </div>
+    </header>
+
+    <section class="kpi-grid">
+      <div class="card">
+        <div class="kpi-label">全国平均 AQI</div>
+        <div class="kpi-val" id="kpiAvg">--</div>
+        <div class="kpi-sub" id="kpiOnline">在线城市 -- / --</div>
+      </div>
+      <div class="card">
+        <div class="kpi-label">空气优良率 (AQI ≤ 100)</div>
+        <div class="kpi-val" id="kpiGoodRate">--%</div>
+        <div class="kpi-sub" id="kpiArchive">累计归档 -- 天</div>
+      </div>
+      <div class="card">
+        <div class="kpi-label">当前空气最优</div>
+        <div class="kpi-val" id="kpiBest" style="color:var(--good)">--</div>
+        <div class="kpi-sub" id="kpiBestSub">AQI --</div>
+      </div>
+      <div class="card">
+        <div class="kpi-label">当前污染最重</div>
+        <div class="kpi-val" id="kpiWorst" style="color:var(--unhealthy)">--</div>
+        <div class="kpi-sub" id="kpiWorstSub">AQI --</div>
+      </div>
+    </section>
+
+    <section class="mid-grid">
+      <div class="card">
+        <div class="card-title">
+          <span>近 30 天全国平均 AQI 趋势</span>
+          <span class="sub" id="trendRange"></span>
+        </div>
+        <div class="chart-box" id="nationalChart"></div>
+      </div>
+
+      <div class="card">
+        <div class="card-title">
+          <span>空气质量等级分布与区域均值</span>
+          <span class="sub">点击区域筛选</span>
+        </div>
+        <div class="dist-bar" id="distBar"></div>
+        <div class="dist-legend" id="distLegend"></div>
+        <div class="region-grid" id="regionGrid"></div>
+      </div>
+    </section>
+
+    <section class="card">
+      <div class="card-title">
+        <span>城市实时监测榜单</span>
+        <span class="sub">点击任意城市查看 30 天曲线与免 Token API</span>
+      </div>
+      <div class="controls">
+        <input id="searchInput" type="search" placeholder="搜索城市中文名或拼音（如 北京 / shanghai）..." />
+        <select id="regionSelect">
+          <option value="">全部区域</option>
+        </select>
+        <select id="levelSelect">
+          <option value="">全部等级</option>
+          <option value="good">优 (0-50)</option>
+          <option value="moderate">良 (51-100)</option>
+          <option value="usg">轻度污染 (101-150)</option>
+          <option value="unhealthy">中度污染 (151-200)</option>
+          <option value="very_unhealthy">重度污染 (201-300)</option>
+          <option value="hazardous">严重污染 (>300)</option>
+          <option value="offline">停更</option>
+        </select>
+        <select id="sortSelect">
+          <option value="aqi_asc">AQI 从低到高（最优优先）</option>
+          <option value="aqi_desc">AQI 从高到低（最差优先）</option>
+          <option value="pm25_desc">PM2.5 从高到低</option>
+          <option value="temp_desc">温度从高到低</option>
+        </select>
+      </div>
+
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>#</th>
+              <th>城市</th>
+              <th>区域</th>
+              <th>AQI / 等级</th>
+              <th class="num">PM2.5</th>
+              <th class="num">PM10</th>
+              <th class="num">O₃</th>
+              <th class="num">温度</th>
+              <th class="num">湿度</th>
+              <th class="num">风力</th>
+            </tr>
+          </thead>
+          <tbody id="cityTbody">
+            <tr><td colspan="10" class="empty">正在加载实时数据...</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="card" style="margin-top:18px;">
+      <div class="card-title">
+        <span>开发者免 Token 公共接口</span>
+        <span class="sub">直接 GET 静态 JSON，无 CORS 限制、无调用限额</span>
+      </div>
+      <div class="api-box" id="apiBox"></div>
+    </section>
+
+    <footer>
+      数据来源：<a href="https://waqi.info/" target="_blank">WAQI</a> · 由 GitHub Actions 自动采集并开源归档 · MIT License
+    </footer>
+  </div>
+
+  <!-- City Detail Modal -->
+  <div class="modal-mask" id="modalMask">
+    <div class="modal" role="dialog" aria-modal="true">
+      <div class="modal-head">
+        <h2 id="modalTitle">城市详情</h2>
+        <button class="btn-close" id="modalClose">关闭</button>
+      </div>
+      <div class="detail-metrics" id="modalMetrics"></div>
+      <div class="card-title" style="margin-top:4px;">
+        <span>近 30 天 AQI 历史走势</span>
+        <span class="sub" id="modalChartSub"></span>
+      </div>
+      <div class="chart-box" id="cityChart"></div>
+      <div class="copy-row">
+        <input id="cityApiInput" readonly />
+        <button class="copy-btn" id="copyApiBtn">复制 API 链接</button>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    const LEVEL_META = {
+      good: { label: "优", color: "#10b981" },
+      moderate: { label: "良", color: "#d97706" },
+      usg: { label: "轻度", color: "#ea580c" },
+      unhealthy: { label: "中度", color: "#dc2626" },
+      very_unhealthy: { label: "重度", color: "#7e22ce" },
+      hazardous: { label: "严重", color: "#7f1d1d" },
+      offline: { label: "停更", color: "#94a3b8" }
+    };
+
+    let latestData = null;
+    let summaryData = null;
+    let activeRegion = "";
+
+    function numVal(v) {
+      return typeof v === "number" ? v : (v === "-" || v == null || v === "" ? -9999 : Number(v));
+    }
+
+    function renderLineChart(container, points, valueKey, labelKey) {
+      if (!points || points.length === 0) {
+        container.innerHTML = '<div class="empty">暂无历史曲线数据</div>';
+        return;
+      }
+      const W = 560, H = 175, padL = 34, padR = 12, padT = 14, padB = 26;
+      const vals = points.map(p => Number(p[valueKey]) || 0);
+      const maxV = Math.max(100, Math.ceil(Math.max(...vals) / 25) * 25);
+      const minV = 0;
+      const plotW = W - padL - padR;
+      const plotH = H - padT - padB;
+
+      const xOf = (i) => padL + (points.length === 1 ? plotW / 2 : (i / (points.length - 1)) * plotW);
+      const yOf = (v) => padT + plotH - ((v - minV) / (maxV - minV || 1)) * plotH;
+
+      const coords = points.map((p, i) => [xOf(i), yOf(Number(p[valueKey]) || 0), p]);
+      const lineD = coords.map((c, i) => `${i === 0 ? "M" : "L"}${c[0].toFixed(1)},${c[1].toFixed(1)}`).join(" ");
+      const areaD = `${lineD} L${coords[coords.length - 1][0].toFixed(1)},${(padT + plotH).toFixed(1)} L${coords[0][0].toFixed(1)},${(padT + plotH).toFixed(1)} Z`;
+
+      const yTicks = [0, Math.round(maxV / 2), maxV];
+      const gridSvg = yTicks.map(t => {
+        const y = yOf(t).toFixed(1);
+        return `<line x1="${padL}" y1="${y}" x2="${W - padR}" y2="${y}" stroke="#e2e8f0" stroke-dasharray="3,3" />
+                <text x="${padL - 6}" y="${Number(y) + 4}" text-anchor="end" font-size="10" fill="#64748b">${t}</text>`;
+      }).join("");
+
+      // Reference AQI=100 line
+      const y100 = yOf(100);
+      const ref100 = y100 >= padT && y100 <= padT + plotH
+        ? `<line x1="${padL}" y1="${y100.toFixed(1)}" x2="${W - padR}" y2="${y100.toFixed(1)}" stroke="#f59e0b" stroke-width="1" stroke-dasharray="4,4" opacity="0.7" />`
+        : "";
+
+      const step = Math.max(1, Math.floor(points.length / 5));
+      const xLabels = points.map((p, i) => {
+        if (i !== 0 && i !== points.length - 1 && i % step !== 0) return "";
+        const lbl = String(p[labelKey]).slice(5, 10);
+        return `<text x="${xOf(i).toFixed(1)}" y="${H - 6}" text-anchor="middle" font-size="10" fill="#64748b">${lbl}</text>`;
+      }).join("");
+
+      const dots = coords.map(([x, y, p]) =>
+        `<circle cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="3.2" fill="#0284c7" stroke="#fff" stroke-width="1.5">
+           <title>${p[labelKey]}: AQI ${p[valueKey]}</title>
+         </circle>`
+      ).join("");
+
+      container.innerHTML = `
+        <svg viewBox="0 0 ${W} ${H}" preserveAspectRatio="none">
+          <defs>
+            <linearGradient id="aqiGrad" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0%" stop-color="#0284c7" stop-opacity="0.22" />
+              <stop offset="100%" stop-color="#0284c7" stop-opacity="0.01" />
+            </linearGradient>
+          </defs>
+          ${gridSvg}
+          ${ref100}
+          <path d="${areaD}" fill="url(#aqiGrad)" />
+          <path d="${lineD}" fill="none" stroke="#0284c7" stroke-width="2.2" stroke-linejoin="round" />
+          ${dots}
+          ${xLabels}
+        </svg>`;
+    }
+
+    function renderTable() {
+      if (!latestData) return;
+      const q = document.getElementById("searchInput").value.trim().toLowerCase();
+      const region = document.getElementById("regionSelect").value;
+      const level = document.getElementById("levelSelect").value;
+      const sort = document.getElementById("sortSelect").value;
+
+      let list = latestData.cities.filter(c => {
+        if (region && c.region !== region) return false;
+        if (level && c.level_key !== level) return false;
+        if (q && !c.city.toLowerCase().includes(q) && !c.en.toLowerCase().includes(q)) return false;
+        return true;
+      });
+
+      list.sort((a, b) => {
+        const aa = typeof a.aqi === "number" ? a.aqi : 9999;
+        const ba = typeof b.aqi === "number" ? b.aqi : 9999;
+        if (sort === "aqi_asc") return aa - ba;
+        if (sort === "aqi_desc") return (typeof b.aqi === "number" ? b.aqi : -1) - (typeof a.aqi === "number" ? a.aqi : -1);
+        if (sort === "pm25_desc") return numVal(b.pm25) - numVal(a.pm25);
+        if (sort === "temp_desc") return numVal(b.temp) - numVal(a.temp);
+        return 0;
+      });
+
+      const tbody = document.getElementById("cityTbody");
+      if (!list.length) {
+        tbody.innerHTML = '<tr><td colspan="10" class="empty">没有匹配的城市</td></tr>';
+        return;
+      }
+
+      tbody.innerHTML = list.map((c, idx) => `
+        <tr data-en="${c.en}">
+          <td style="color:var(--muted)">${idx + 1}</td>
+          <td><strong>${c.city}</strong> <span style="font-size:12px;color:var(--muted)">${c.en}</span></td>
+          <td>${c.region}</td>
+          <td><span class="badge b-${c.level_key}">${c.aqi} · ${c.level}</span></td>
+          <td class="num">${c.pm25}</td>
+          <td class="num">${c.pm10}</td>
+          <td class="num">${c.o3}</td>
+          <td class="num">${c.temp === "-" ? "-" : c.temp + "°C"}</td>
+          <td class="num">${c.humidity === "-" ? "-" : c.humidity + "%"}</td>
+          <td class="num">${c.wind}</td>
+        </tr>
+      `).join("");
+
+      tbody.querySelectorAll("tr[data-en]").forEach(tr => {
+        tr.addEventListener("click", () => openCityModal(tr.dataset.en));
+      });
+    }
+
+    async function openCityModal(en) {
+      const mask = document.getElementById("modalMask");
+      mask.classList.add("open");
+      const city = latestData.cities.find(c => c.en === en);
+      document.getElementById("modalTitle").textContent = city ? `${city.city}（${city.region}）` : en;
+
+      if (city) {
+        const items = [
+          ["实时 AQI", `${city.aqi} (${city.level})`],
+          ["PM2.5", city.pm25],
+          ["PM10", city.pm10],
+          ["臭氧 O₃", city.o3],
+          ["NO₂ / SO₂", `${city.no2} / ${city.so2}`],
+          ["温度", city.temp === "-" ? "-" : `${city.temp}°C`],
+          ["湿度", city.humidity === "-" ? "-" : `${city.humidity}%`],
+          ["风力", city.wind],
+        ];
+        document.getElementById("modalMetrics").innerHTML = items.map(([k, v]) =>
+          `<div class="dm"><div class="k">${k}</div><div class="v">${v}</div></div>`
+        ).join("");
+      }
+
+      const apiUrl = new URL(`./api/cities/${en}.json`, window.location.href).href;
+      document.getElementById("cityApiInput").value = apiUrl;
+      document.getElementById("cityChart").innerHTML = '<div class="empty">加载历史趋势中...</div>';
+
+      try {
+        const res = await fetch(`./api/cities/${en}.json`);
+        const data = await res.json();
+        const pts = data.daily_30d || [];
+        document.getElementById("modalChartSub").textContent = pts.length ? `近 ${pts.length} 天记录` : "";
+        renderLineChart(document.getElementById("cityChart"), pts, "aqi", "date");
+      } catch (e) {
+        document.getElementById("cityChart").innerHTML = '<div class="empty">加载历史数据失败</div>';
+      }
+    }
+
+    async function init() {
+      try {
+        const [lRes, sRes] = await Promise.all([fetch("./api/latest.json"), fetch("./api/summary.json")]);
+        latestData = await lRes.json();
+        summaryData = await sRes.json();
+      } catch (e) {
+        document.getElementById("cityTbody").innerHTML =
+          '<tr><td colspan="10" class="empty">加载 API 失败（若本地直接双击打开，请用本地 HTTP 服务或部署到 GitHub Pages 查看）</td></tr>';
+        return;
+      }
+
+      const st = latestData.stats;
+      const repo = latestData.repo || "yhyh0000/aqi-crawler";
+      document.getElementById("repoLink").href = `https://github.com/${repo}`;
+      document.getElementById("updateTime").textContent = `更新时间：${latestData.update_time_bjt} (北京时间)`;
+      document.getElementById("kpiAvg").textContent = st.avg_aqi;
+      document.getElementById("kpiOnline").textContent = `在线城市 ${st.online_cities} / ${st.total_cities}`;
+      document.getElementById("kpiGoodRate").textContent = `${st.good_or_moderate_rate}%`;
+      document.getElementById("kpiArchive").textContent = `累计归档 ${summaryData.total_archive_days || 0} 天`;
+
+      if (st.best_city) {
+        document.getElementById("kpiBest").textContent = st.best_city.city;
+        document.getElementById("kpiBestSub").textContent = `AQI ${st.best_city.aqi}`;
+      }
+      if (st.worst_city) {
+        document.getElementById("kpiWorst").textContent = st.worst_city.city;
+        document.getElementById("kpiWorstSub").textContent = `AQI ${st.worst_city.aqi}`;
+      }
+
+      // National trend chart
+      const trend = summaryData.national_trend_30d || [];
+      if (trend.length) {
+        document.getElementById("trendRange").textContent = `${trend[0].date} ~ ${trend[trend.length - 1].date}`;
+      }
+      renderLineChart(document.getElementById("nationalChart"), trend, "avg_aqi", "date");
+
+      // Distribution bar
+      const dist = st.distribution || {};
+      const total = st.total_cities || 1;
+      const keys = ["good", "moderate", "usg", "unhealthy", "very_unhealthy", "hazardous", "offline"];
+      document.getElementById("distBar").innerHTML = keys.map(k => {
+        const cnt = dist[k] || 0;
+        const pct = (cnt / total) * 100;
+        return pct > 0 ? `<div class="dist-seg" style="width:${pct}%;background:${LEVEL_META[k].color}" title="${LEVEL_META[k].label}: ${cnt}城"></div>` : "";
+      }).join("");
+      document.getElementById("distLegend").innerHTML = keys.filter(k => (dist[k] || 0) > 0).map(k =>
+        `<span><i class="dot" style="background:${LEVEL_META[k].color}"></i>${LEVEL_META[k].label} ${dist[k]}</span>`
+      ).join("");
+
+      // Region selector & chips
+      const regSel = document.getElementById("regionSelect");
+      const regions = st.regions || [];
+      regions.forEach(r => {
+        const opt = document.createElement("option");
+        opt.value = r.region;
+        opt.textContent = `${r.region} (均 ${r.avg_aqi})`;
+        regSel.appendChild(opt);
+      });
+      document.getElementById("regionGrid").innerHTML = regions.map(r => `
+        <button class="region-chip" data-region="${r.region}">
+          <span class="r-name">${r.region} · ${r.city_count}城</span>
+          <span class="r-aqi">${r.avg_aqi}</span>
+        </button>
+      `).join("");
+      document.querySelectorAll(".region-chip").forEach(btn => {
+        btn.addEventListener("click", () => {
+          const r = btn.dataset.region;
+          activeRegion = activeRegion === r ? "" : r;
+          regSel.value = activeRegion;
+          document.querySelectorAll(".region-chip").forEach(b => b.classList.toggle("active", b.dataset.region === activeRegion));
+          renderTable();
+        });
+      });
+
+      // API docs box
+      const cdnBase = `https://cdn.jsdelivr.net/gh/${repo}@main`;
+      document.getElementById("apiBox").innerHTML = `
+        <div class="api-item">
+          <strong>全国 72 城最新实时数据 (JSON)</strong>
+          <code>${cdnBase}/docs/api/latest.json</code>
+        </div>
+        <div class="api-item">
+          <strong>近 30 天全国趋势与城市排行 (JSON)</strong>
+          <code>${cdnBase}/docs/api/summary.json</code>
+        </div>
+        <div class="api-item">
+          <strong>单城市历史曲线 (将 beijing 替换为城市拼音)</strong>
+          <code>${cdnBase}/docs/api/cities/beijing.json</code>
+        </div>`;
+
+      ["searchInput", "regionSelect", "levelSelect", "sortSelect"].forEach(id => {
+        document.getElementById(id).addEventListener("input", renderTable);
+        document.getElementById(id).addEventListener("change", () => {
+          if (id === "regionSelect") {
+            activeRegion = regSel.value;
+            document.querySelectorAll(".region-chip").forEach(b => b.classList.toggle("active", b.dataset.region === activeRegion));
+          }
+          renderTable();
+        });
+      });
+
+      renderTable();
+    }
+
+    document.getElementById("modalClose").addEventListener("click", () => document.getElementById("modalMask").classList.remove("open"));
+    document.getElementById("modalMask").addEventListener("click", (e) => {
+      if (e.target.id === "modalMask") e.target.classList.remove("open");
+    });
+    document.getElementById("copyApiBtn").addEventListener("click", async () => {
+      const val = document.getElementById("cityApiInput").value;
+      try {
+        await navigator.clipboard.writeText(val);
+        document.getElementById("copyApiBtn").textContent = "已复制";
+        setTimeout(() => (document.getElementById("copyApiBtn").textContent = "复制 API 链接"), 1500);
+      } catch (_) {}
+    });
+
+    init();
+  </script>
+</body>
+</html>

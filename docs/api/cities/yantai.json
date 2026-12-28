@@ -1,0 +1,28 @@
+{
+  "city": "烟台",
+  "en": "yantai",
+  "region": "华东",
+  "update_time_bjt": "2026-12-28 13:55",
+  "latest": {
+    "city": "烟台",
+    "en": "yantai",
+    "region": "华东",
+    "aqi": "停更",
+    "level": "停更",
+    "level_key": "offline",
+    "icon": "⚪",
+    "pm25": "-",
+    "pm10": "-",
+    "o3": "-",
+    "no2": "-",
+    "so2": "-",
+    "co": "-",
+    "temp": "-",
+    "humidity": "-",
+    "wind": "-",
+    "dominant": "-",
+    "station_time": ""
+  },
+  "daily_30d": [],
+  "hourly_recent": []
+}
