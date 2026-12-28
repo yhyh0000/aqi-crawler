@@ -2,26 +2,26 @@
   "city": "保定",
   "en": "baoding",
   "region": "华北",
-  "update_time_bjt": "2026-12-28 15:42",
+  "update_time_bjt": "2026-12-29 00:13",
   "latest": {
     "city": "保定",
     "en": "baoding",
     "region": "华北",
-    "aqi": 51,
+    "aqi": 99,
     "level": "良",
     "level_key": "moderate",
     "icon": "🟡",
-    "pm25": 50,
-    "pm10": 51,
-    "o3": 25.2,
-    "no2": 10.6,
-    "so2": 2.1,
-    "co": 3.7,
-    "temp": 7,
-    "humidity": 17,
-    "wind": 1.5,
-    "dominant": "pm10",
-    "station_time": "2026-12-28 15:00:00",
+    "pm25": 99,
+    "pm10": 72,
+    "o3": 2.5,
+    "no2": 35.7,
+    "so2": 3.1,
+    "co": 6.4,
+    "temp": -6,
+    "humidity": 62,
+    "wind": 0.5,
+    "dominant": "pm25",
+    "station_time": "2026-12-28 23:00:00",
     "feed_source": "baoding",
     "advice": {
       "summary": "空气质量良好，大多数人群可正常户外运动",
@@ -32,19 +32,6 @@
     }
   },
   "forecast_daily": [
-    {
-      "day": "2026-12-28",
-      "pm25": {
-        "avg": 88,
-        "min": 68,
-        "max": 118
-      },
-      "pm10": {
-        "avg": 28,
-        "min": 19,
-        "max": 39
-      }
-    },
     {
       "day": "2026-12-29",
       "pm25": {
@@ -96,6 +83,19 @@
         "min": 3,
         "max": 19
       }
+    },
+    {
+      "day": "2027-01-02",
+      "pm25": {
+        "avg": 68,
+        "min": 66,
+        "max": 68
+      },
+      "pm10": {
+        "avg": 20,
+        "min": 19,
+        "max": 24
+      }
     }
   ],
   "daily_30d": [
@@ -104,6 +104,12 @@
       "aqi": 51,
       "pm25": 50,
       "temp": 7
+    },
+    {
+      "date": "2026-12-29",
+      "aqi": 99,
+      "pm25": 99,
+      "temp": -6
     }
   ],
   "hourly_recent": [
@@ -112,6 +118,12 @@
       "aqi": 52,
       "pm25": 34,
       "temp": 6
+    },
+    {
+      "t": "2026-12-29 00:13",
+      "aqi": 99,
+      "pm25": 99,
+      "temp": -6
     }
   ],
   "badge_svg_url": "https://yhyh0000.github.io/aqi-crawler/badges/baoding.svg"

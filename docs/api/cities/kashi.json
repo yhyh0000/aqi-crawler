@@ -2,26 +2,26 @@
   "city": "喀什",
   "en": "kashi",
   "region": "西北",
-  "update_time_bjt": "2026-12-28 15:42",
+  "update_time_bjt": "2026-12-29 00:13",
   "latest": {
     "city": "喀什",
     "en": "kashi",
     "region": "西北",
-    "aqi": 160,
+    "aqi": 157,
     "level": "中度污染",
     "level_key": "unhealthy",
     "icon": "🔴",
-    "pm25": 160,
-    "pm10": 72,
-    "o3": 21.6,
-    "no2": 5.5,
-    "so2": 2.1,
-    "co": 8.2,
-    "temp": -6,
-    "humidity": 79,
-    "wind": 1.5,
+    "pm25": 157,
+    "pm10": 64,
+    "o3": 24,
+    "no2": 8.3,
+    "so2": 0.6,
+    "co": 7.3,
+    "temp": -7,
+    "humidity": 85,
+    "wind": 0.5,
     "dominant": "pm25",
-    "station_time": "2026-12-28 15:00:00",
+    "station_time": "2026-12-28 23:00:00",
     "feed_source": "kashi",
     "advice": {
       "summary": "中度污染，外出建议佩戴防护口罩，尽量转为室内活动",
@@ -32,19 +32,6 @@
     }
   },
   "forecast_daily": [
-    {
-      "day": "2026-12-28",
-      "pm25": {
-        "avg": 68,
-        "min": 68,
-        "max": 68
-      },
-      "pm10": {
-        "avg": 19,
-        "min": 19,
-        "max": 19
-      }
-    },
     {
       "day": "2026-12-29",
       "pm25": {
@@ -96,6 +83,19 @@
         "min": 10,
         "max": 19
       }
+    },
+    {
+      "day": "2027-01-02",
+      "pm25": {
+        "avg": 30,
+        "min": 25,
+        "max": 42
+      },
+      "pm10": {
+        "avg": 10,
+        "min": 9,
+        "max": 16
+      }
     }
   ],
   "daily_30d": [
@@ -104,6 +104,12 @@
       "aqi": 160,
       "pm25": 160,
       "temp": -6
+    },
+    {
+      "date": "2026-12-29",
+      "aqi": 157,
+      "pm25": 157,
+      "temp": -7
     }
   ],
   "hourly_recent": [
@@ -112,6 +118,12 @@
       "aqi": 160,
       "pm25": 160,
       "temp": -6
+    },
+    {
+      "t": "2026-12-29 00:13",
+      "aqi": 157,
+      "pm25": 157,
+      "temp": -7
     }
   ],
   "badge_svg_url": "https://yhyh0000.github.io/aqi-crawler/badges/kashi.svg"

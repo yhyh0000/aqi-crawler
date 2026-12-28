@@ -2,26 +2,26 @@
   "city": "三亚",
   "en": "sanya",
   "region": "华南",
-  "update_time_bjt": "2026-12-28 15:42",
+  "update_time_bjt": "2026-12-29 00:13",
   "latest": {
     "city": "三亚",
     "en": "sanya",
     "region": "华南",
-    "aqi": 53,
+    "aqi": 74,
     "level": "良",
     "level_key": "moderate",
     "icon": "🟡",
-    "pm25": 53,
-    "pm10": 21,
-    "o3": 45.5,
-    "no2": 1.9,
-    "so2": 2.6,
-    "co": 4.3,
-    "temp": 24,
-    "humidity": 41,
-    "wind": 2.5,
+    "pm25": 74,
+    "pm10": 33,
+    "o3": 35.4,
+    "no2": 4.2,
+    "so2": 2.1,
+    "co": 5.2,
+    "temp": 19,
+    "humidity": 72,
+    "wind": 1.5,
     "dominant": "pm25",
-    "station_time": "2026-12-28 15:00:00",
+    "station_time": "2026-12-28 23:00:00",
     "feed_source": "sanya",
     "advice": {
       "summary": "空气质量良好，大多数人群可正常户外运动",
@@ -32,19 +32,6 @@
     }
   },
   "forecast_daily": [
-    {
-      "day": "2026-12-28",
-      "pm25": {
-        "avg": 82,
-        "min": 68,
-        "max": 89
-      },
-      "pm10": {
-        "avg": 33,
-        "min": 30,
-        "max": 36
-      }
-    },
     {
       "day": "2026-12-29",
       "pm25": {
@@ -96,6 +83,19 @@
         "min": 11,
         "max": 36
       }
+    },
+    {
+      "day": "2027-01-02",
+      "pm25": {
+        "avg": 76,
+        "min": 70,
+        "max": 89
+      },
+      "pm10": {
+        "avg": 31,
+        "min": 30,
+        "max": 32
+      }
     }
   ],
   "daily_30d": [
@@ -104,6 +104,12 @@
       "aqi": 53,
       "pm25": 53,
       "temp": 24
+    },
+    {
+      "date": "2026-12-29",
+      "aqi": 74,
+      "pm25": 74,
+      "temp": 19
     }
   ],
   "hourly_recent": [
@@ -112,6 +118,12 @@
       "aqi": 53,
       "pm25": 53,
       "temp": 24
+    },
+    {
+      "t": "2026-12-29 00:13",
+      "aqi": 74,
+      "pm25": 74,
+      "temp": 19
     }
   ],
   "badge_svg_url": "https://yhyh0000.github.io/aqi-crawler/badges/sanya.svg"

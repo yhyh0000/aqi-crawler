@@ -2,26 +2,26 @@
   "city": "西安",
   "en": "xian",
   "region": "西北",
-  "update_time_bjt": "2026-12-28 15:42",
+  "update_time_bjt": "2026-12-29 00:13",
   "latest": {
     "city": "西安",
     "en": "xian",
     "region": "西北",
-    "aqi": 166,
+    "aqi": 171,
     "level": "中度污染",
     "level_key": "unhealthy",
     "icon": "🔴",
-    "pm25": 166,
+    "pm25": 171,
     "pm10": 85,
-    "o3": 18.7,
-    "no2": 25.2,
+    "o3": 2.9,
+    "no2": 41.2,
     "so2": 3.1,
-    "co": 8.2,
-    "temp": 6,
-    "humidity": 38,
-    "wind": 1.5,
+    "co": 9.1,
+    "temp": -4,
+    "humidity": 85,
+    "wind": 0.5,
     "dominant": "pm25",
-    "station_time": "2026-12-28 15:00:00",
+    "station_time": "2026-12-28 23:00:00",
     "feed_source": "xian",
     "advice": {
       "summary": "中度污染，外出建议佩戴防护口罩，尽量转为室内活动",
@@ -32,19 +32,6 @@
     }
   },
   "forecast_daily": [
-    {
-      "day": "2026-12-28",
-      "pm25": {
-        "avg": 152,
-        "min": 111,
-        "max": 159
-      },
-      "pm10": {
-        "avg": 54,
-        "min": 37,
-        "max": 58
-      }
-    },
     {
       "day": "2026-12-29",
       "pm25": {
@@ -96,15 +83,22 @@
         "min": 10,
         "max": 19
       }
+    },
+    {
+      "day": "2027-01-02",
+      "pm25": {
+        "avg": 71,
+        "min": 56,
+        "max": 89
+      },
+      "pm10": {
+        "avg": 22,
+        "min": 19,
+        "max": 28
+      }
     }
   ],
   "daily_30d": [
-    {
-      "date": "2026-11-29",
-      "aqi": 194,
-      "pm25": 194,
-      "temp": 1
-    },
     {
       "date": "2026-11-30",
       "aqi": 182,
@@ -278,6 +272,12 @@
       "aqi": 166,
       "pm25": 166,
       "temp": 6
+    },
+    {
+      "date": "2026-12-29",
+      "aqi": 171,
+      "pm25": 171,
+      "temp": -4
     }
   ],
   "hourly_recent": [
@@ -634,6 +634,12 @@
       "aqi": 166,
       "pm25": 166,
       "temp": 6
+    },
+    {
+      "t": "2026-12-29 00:13",
+      "aqi": 171,
+      "pm25": 171,
+      "temp": -4
     }
   ],
   "badge_svg_url": "https://yhyh0000.github.io/aqi-crawler/badges/xian.svg"

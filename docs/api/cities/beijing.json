@@ -2,49 +2,36 @@
   "city": "北京",
   "en": "beijing",
   "region": "华北",
-  "update_time_bjt": "2026-12-28 15:42",
+  "update_time_bjt": "2026-12-29 00:13",
   "latest": {
     "city": "北京",
     "en": "beijing",
     "region": "华北",
-    "aqi": 42,
-    "level": "优",
-    "level_key": "good",
-    "icon": "🟢",
-    "pm25": 42,
-    "pm10": 27,
-    "o3": 29.3,
-    "no2": 4.6,
-    "so2": 2.1,
-    "co": 3.7,
-    "temp": 5,
-    "humidity": 20,
-    "wind": 1.5,
+    "aqi": 91,
+    "level": "良",
+    "level_key": "moderate",
+    "icon": "🟡",
+    "pm25": 91,
+    "pm10": 54,
+    "o3": 8.6,
+    "no2": 22,
+    "so2": 1.6,
+    "co": 7.3,
+    "temp": -6,
+    "humidity": 59.5,
+    "wind": 0.5,
     "dominant": "pm25",
-    "station_time": "2026-12-28 15:00:00",
+    "station_time": "2026-12-28 23:00:00",
     "feed_source": "beijing",
     "advice": {
-      "summary": "空气清新，非常适宜各类户外活动与开窗通风",
-      "outdoor": "非常适宜",
-      "window": "建议开窗",
-      "mask": "无需佩戴",
-      "purifier": "无需开启"
+      "summary": "空气质量良好，大多数人群可正常户外运动",
+      "outdoor": "适宜运动",
+      "window": "可适当通风",
+      "mask": "一般无需",
+      "purifier": "敏感人群可选"
     }
   },
   "forecast_daily": [
-    {
-      "day": "2026-12-28",
-      "pm25": {
-        "avg": 129,
-        "min": 89,
-        "max": 158
-      },
-      "pm10": {
-        "avg": 44,
-        "min": 28,
-        "max": 58
-      }
-    },
     {
       "day": "2026-12-29",
       "pm25": {
@@ -96,15 +83,22 @@
         "min": 7,
         "max": 28
       }
+    },
+    {
+      "day": "2027-01-02",
+      "pm25": {
+        "avg": 127,
+        "min": 68,
+        "max": 138
+      },
+      "pm10": {
+        "avg": 42,
+        "min": 19,
+        "max": 46
+      }
     }
   ],
   "daily_30d": [
-    {
-      "date": "2026-11-29",
-      "aqi": 154,
-      "pm25": 154,
-      "temp": -4
-    },
     {
       "date": "2026-11-30",
       "aqi": 30,
@@ -278,6 +272,12 @@
       "aqi": 42,
       "pm25": 42,
       "temp": 5
+    },
+    {
+      "date": "2026-12-29",
+      "aqi": 91,
+      "pm25": 91,
+      "temp": -6
     }
   ],
   "hourly_recent": [
@@ -634,6 +634,12 @@
       "aqi": 42,
       "pm25": 42,
       "temp": 5
+    },
+    {
+      "t": "2026-12-29 00:13",
+      "aqi": 91,
+      "pm25": 91,
+      "temp": -6
     }
   ],
   "badge_svg_url": "https://yhyh0000.github.io/aqi-crawler/badges/beijing.svg"

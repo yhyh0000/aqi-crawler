@@ -2,26 +2,26 @@
   "city": "绍兴",
   "en": "shaoxing",
   "region": "华东",
-  "update_time_bjt": "2026-12-28 15:42",
+  "update_time_bjt": "2026-12-29 00:13",
   "latest": {
     "city": "绍兴",
     "en": "shaoxing",
     "region": "华东",
-    "aqi": 76,
+    "aqi": 97,
     "level": "良",
     "level_key": "moderate",
     "icon": "🟡",
-    "pm25": 76,
-    "pm10": 38,
-    "o3": 31.7,
-    "no2": 6.9,
-    "so2": 6.6,
-    "co": 6.4,
-    "temp": 12,
-    "humidity": 22,
-    "wind": 1,
+    "pm25": 97,
+    "pm10": 52,
+    "o3": 7,
+    "no2": 22.9,
+    "so2": 5.6,
+    "co": 8.2,
+    "temp": 2.5,
+    "humidity": 71.5,
+    "wind": 0.2,
     "dominant": "pm25",
-    "station_time": "2026-12-28 14:00:00",
+    "station_time": "2026-12-28 23:00:00",
     "feed_source": "shaoxing",
     "advice": {
       "summary": "空气质量良好，大多数人群可正常户外运动",
@@ -32,19 +32,6 @@
     }
   },
   "forecast_daily": [
-    {
-      "day": "2026-12-28",
-      "pm25": {
-        "avg": 83,
-        "min": 68,
-        "max": 93
-      },
-      "pm10": {
-        "avg": 25,
-        "min": 19,
-        "max": 30
-      }
-    },
     {
       "day": "2026-12-29",
       "pm25": {
@@ -96,6 +83,19 @@
         "min": 10,
         "max": 58
       }
+    },
+    {
+      "day": "2027-01-02",
+      "pm25": {
+        "avg": 78,
+        "min": 68,
+        "max": 89
+      },
+      "pm10": {
+        "avg": 21,
+        "min": 19,
+        "max": 25
+      }
     }
   ],
   "daily_30d": [
@@ -104,6 +104,12 @@
       "aqi": 76,
       "pm25": 76,
       "temp": 12
+    },
+    {
+      "date": "2026-12-29",
+      "aqi": 97,
+      "pm25": 97,
+      "temp": 2.5
     }
   ],
   "hourly_recent": [
@@ -112,6 +118,12 @@
       "aqi": 76,
       "pm25": 76,
       "temp": 12
+    },
+    {
+      "t": "2026-12-29 00:13",
+      "aqi": 97,
+      "pm25": 97,
+      "temp": 2.5
     }
   ],
   "badge_svg_url": "https://yhyh0000.github.io/aqi-crawler/badges/shaoxing.svg"

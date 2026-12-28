@@ -2,49 +2,36 @@
   "city": "乌鲁木齐",
   "en": "urumqi",
   "region": "西北",
-  "update_time_bjt": "2026-12-28 15:42",
+  "update_time_bjt": "2026-12-29 00:13",
   "latest": {
     "city": "乌鲁木齐",
     "en": "urumqi",
     "region": "西北",
-    "aqi": 194,
-    "level": "中度污染",
-    "level_key": "unhealthy",
-    "icon": "🔴",
-    "pm25": 194,
-    "pm10": 109,
-    "o3": 12.2,
-    "no2": 33.4,
-    "so2": 2.6,
-    "co": 15.4,
-    "temp": -21,
+    "aqi": 254,
+    "level": "重度污染",
+    "level_key": "very_unhealthy",
+    "icon": "🟣",
+    "pm25": 254,
+    "pm10": 162,
+    "o3": 1.3,
+    "no2": 48.5,
+    "so2": 1.1,
+    "co": 24.4,
+    "temp": -22,
     "humidity": 76,
     "wind": 0.5,
     "dominant": "pm25",
-    "station_time": "2026-12-28 15:00:00",
+    "station_time": "2026-12-28 23:00:00",
     "feed_source": "urumqi",
     "advice": {
-      "summary": "中度污染，外出建议佩戴防护口罩，尽量转为室内活动",
-      "outdoor": "不建议户外",
-      "window": "尽量关闭",
-      "mask": "建议佩戴 KN95",
-      "purifier": "建议中高档"
+      "summary": "重度及以上污染，避免户外停留，紧闭门窗并持续开启空气净化器",
+      "outdoor": "避免外出",
+      "window": "紧闭门窗",
+      "mask": "必须佩戴 KN95",
+      "purifier": "强力持续开启"
     }
   },
   "forecast_daily": [
-    {
-      "day": "2026-12-28",
-      "pm25": {
-        "avg": 89,
-        "min": 70,
-        "max": 101
-      },
-      "pm10": {
-        "avg": 29,
-        "min": 25,
-        "max": 42
-      }
-    },
     {
       "day": "2026-12-29",
       "pm25": {
@@ -96,15 +83,22 @@
         "min": 13,
         "max": 22
       }
+    },
+    {
+      "day": "2027-01-02",
+      "pm25": {
+        "avg": 57,
+        "min": 44,
+        "max": 65
+      },
+      "pm10": {
+        "avg": 18,
+        "min": 15,
+        "max": 20
+      }
     }
   ],
   "daily_30d": [
-    {
-      "date": "2026-11-29",
-      "aqi": 78,
-      "pm25": 78,
-      "temp": 0.5
-    },
     {
       "date": "2026-11-30",
       "aqi": 74,
@@ -278,6 +272,12 @@
       "aqi": 194,
       "pm25": 194,
       "temp": -21
+    },
+    {
+      "date": "2026-12-29",
+      "aqi": 254,
+      "pm25": 254,
+      "temp": -22
     }
   ],
   "hourly_recent": [
@@ -634,6 +634,12 @@
       "aqi": 194,
       "pm25": 194,
       "temp": -21
+    },
+    {
+      "t": "2026-12-29 00:13",
+      "aqi": 254,
+      "pm25": 254,
+      "temp": -22
     }
   ],
   "badge_svg_url": "https://yhyh0000.github.io/aqi-crawler/badges/urumqi.svg"

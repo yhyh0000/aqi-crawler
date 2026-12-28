@@ -2,49 +2,36 @@
   "city": "郑州",
   "en": "zhengzhou",
   "region": "华中",
-  "update_time_bjt": "2026-12-28 15:42",
+  "update_time_bjt": "2026-12-29 00:13",
   "latest": {
     "city": "郑州",
     "en": "zhengzhou",
     "region": "华中",
-    "aqi": 68,
-    "level": "良",
-    "level_key": "moderate",
-    "icon": "🟡",
-    "pm25": 68,
-    "pm10": 37,
-    "o3": 28.5,
-    "no2": 8.7,
+    "aqi": 134,
+    "level": "轻度污染",
+    "level_key": "usg",
+    "icon": "🟠",
+    "pm25": 134,
+    "pm10": 59,
+    "o3": 9.4,
+    "no2": 23.8,
     "so2": 5.1,
-    "co": 3.7,
-    "temp": 10,
-    "humidity": 13,
-    "wind": 2.5,
+    "co": 4.6,
+    "temp": 0,
+    "humidity": 50,
+    "wind": 0.5,
     "dominant": "pm25",
-    "station_time": "2026-12-28 15:00:00",
+    "station_time": "2026-12-28 23:00:00",
     "feed_source": "zhengzhou",
     "advice": {
-      "summary": "空气质量良好，大多数人群可正常户外运动",
-      "outdoor": "适宜运动",
-      "window": "可适当通风",
-      "mask": "一般无需",
-      "purifier": "敏感人群可选"
+      "summary": "轻度污染，儿童、老人及呼吸敏感人群应减少长时间户外剧烈运动",
+      "outdoor": "减少剧烈运动",
+      "window": "短时通风",
+      "mask": "敏感人群佩戴",
+      "purifier": "建议开启"
     }
   },
   "forecast_daily": [
-    {
-      "day": "2026-12-28",
-      "pm25": {
-        "avg": 112,
-        "min": 72,
-        "max": 138
-      },
-      "pm10": {
-        "avg": 37,
-        "min": 22,
-        "max": 46
-      }
-    },
     {
       "day": "2026-12-29",
       "pm25": {
@@ -96,15 +83,22 @@
         "min": 8,
         "max": 46
       }
+    },
+    {
+      "day": "2027-01-02",
+      "pm25": {
+        "avg": 67,
+        "min": 46,
+        "max": 68
+      },
+      "pm10": {
+        "avg": 19,
+        "min": 11,
+        "max": 19
+      }
     }
   ],
   "daily_30d": [
-    {
-      "date": "2026-11-29",
-      "aqi": 142,
-      "pm25": 142,
-      "temp": 4
-    },
     {
       "date": "2026-11-30",
       "aqi": 159,
@@ -278,6 +272,12 @@
       "aqi": 68,
       "pm25": 68,
       "temp": 10
+    },
+    {
+      "date": "2026-12-29",
+      "aqi": 134,
+      "pm25": 134,
+      "temp": 0
     }
   ],
   "hourly_recent": [
@@ -634,6 +634,12 @@
       "aqi": 68,
       "pm25": 68,
       "temp": 10
+    },
+    {
+      "t": "2026-12-29 00:13",
+      "aqi": 134,
+      "pm25": 134,
+      "temp": 0
     }
   ],
   "badge_svg_url": "https://yhyh0000.github.io/aqi-crawler/badges/zhengzhou.svg"

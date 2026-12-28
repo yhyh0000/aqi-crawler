@@ -2,26 +2,26 @@
   "city": "泉州",
   "en": "quanzhou",
   "region": "华东",
-  "update_time_bjt": "2026-12-28 15:42",
+  "update_time_bjt": "2026-12-29 00:13",
   "latest": {
     "city": "泉州",
     "en": "quanzhou",
     "region": "华东",
-    "aqi": 70,
+    "aqi": 68,
     "level": "良",
     "level_key": "moderate",
     "icon": "🟡",
-    "pm25": 70,
-    "pm10": 36,
-    "o3": 43.5,
-    "no2": 8.3,
-    "so2": 3.6,
-    "co": 2.8,
-    "temp": 16,
-    "humidity": 48,
-    "wind": 1.5,
+    "pm25": 68,
+    "pm10": 33,
+    "o3": 29.7,
+    "no2": 10.1,
+    "so2": 3.1,
+    "co": 5.5,
+    "temp": 13,
+    "humidity": 76,
+    "wind": 0.5,
     "dominant": "pm25",
-    "station_time": "2026-12-28 15:00:00",
+    "station_time": "2026-12-28 23:00:00",
     "feed_source": "quanzhou",
     "advice": {
       "summary": "空气质量良好，大多数人群可正常户外运动",
@@ -32,19 +32,6 @@
     }
   },
   "forecast_daily": [
-    {
-      "day": "2026-12-28",
-      "pm25": {
-        "avg": 63,
-        "min": 42,
-        "max": 68
-      },
-      "pm10": {
-        "avg": 19,
-        "min": 12,
-        "max": 19
-      }
-    },
     {
       "day": "2026-12-29",
       "pm25": {
@@ -96,6 +83,19 @@
         "min": 46,
         "max": 58
       }
+    },
+    {
+      "day": "2027-01-02",
+      "pm25": {
+        "avg": 87,
+        "min": 68,
+        "max": 138
+      },
+      "pm10": {
+        "avg": 31,
+        "min": 28,
+        "max": 46
+      }
     }
   ],
   "daily_30d": [
@@ -104,6 +104,12 @@
       "aqi": 70,
       "pm25": 70,
       "temp": 16
+    },
+    {
+      "date": "2026-12-29",
+      "aqi": 68,
+      "pm25": 68,
+      "temp": 13
     }
   ],
   "hourly_recent": [
@@ -112,6 +118,12 @@
       "aqi": 70,
       "pm25": 70,
       "temp": 16
+    },
+    {
+      "t": "2026-12-29 00:13",
+      "aqi": 68,
+      "pm25": 68,
+      "temp": 13
     }
   ],
   "badge_svg_url": "https://yhyh0000.github.io/aqi-crawler/badges/quanzhou.svg"

@@ -2,49 +2,36 @@
   "city": "常州",
   "en": "changzhou",
   "region": "华东",
-  "update_time_bjt": "2026-12-28 15:42",
+  "update_time_bjt": "2026-12-29 00:13",
   "latest": {
     "city": "常州",
     "en": "changzhou",
     "region": "华东",
-    "aqi": 87,
-    "level": "良",
-    "level_key": "moderate",
-    "icon": "🟡",
-    "pm25": 87,
-    "pm10": 52,
-    "o3": 31.3,
-    "no2": 11.9,
-    "so2": 2.1,
-    "co": 4.6,
+    "aqi": 127,
+    "level": "轻度污染",
+    "level_key": "usg",
+    "icon": "🟠",
+    "pm25": 127,
+    "pm10": 65,
+    "o3": 9.4,
+    "no2": 33.9,
+    "so2": 1.1,
+    "co": 9.1,
     "temp": 12,
     "humidity": 93,
     "wind": 0.5,
     "dominant": "pm25",
-    "station_time": "2026-12-28 14:00:00",
+    "station_time": "2026-12-28 22:00:00",
     "feed_source": "changzhou",
     "advice": {
-      "summary": "空气质量良好，大多数人群可正常户外运动",
-      "outdoor": "适宜运动",
-      "window": "可适当通风",
-      "mask": "一般无需",
-      "purifier": "敏感人群可选"
+      "summary": "轻度污染，儿童、老人及呼吸敏感人群应减少长时间户外剧烈运动",
+      "outdoor": "减少剧烈运动",
+      "window": "短时通风",
+      "mask": "敏感人群佩戴",
+      "purifier": "建议开启"
     }
   },
   "forecast_daily": [
-    {
-      "day": "2026-12-28",
-      "pm25": {
-        "avg": 116,
-        "min": 89,
-        "max": 138
-      },
-      "pm10": {
-        "avg": 38,
-        "min": 28,
-        "max": 46
-      }
-    },
     {
       "day": "2026-12-29",
       "pm25": {
@@ -96,6 +83,19 @@
         "min": 10,
         "max": 46
       }
+    },
+    {
+      "day": "2027-01-02",
+      "pm25": {
+        "avg": 85,
+        "min": 68,
+        "max": 89
+      },
+      "pm10": {
+        "avg": 27,
+        "min": 19,
+        "max": 28
+      }
     }
   ],
   "daily_30d": [
@@ -104,6 +104,12 @@
       "aqi": 87,
       "pm25": 87,
       "temp": 12
+    },
+    {
+      "date": "2026-12-29",
+      "aqi": 127,
+      "pm25": 127,
+      "temp": 12
     }
   ],
   "hourly_recent": [
@@ -111,6 +117,12 @@
       "t": "2026-12-28 15:33",
       "aqi": 87,
       "pm25": 87,
+      "temp": 12
+    },
+    {
+      "t": "2026-12-29 00:13",
+      "aqi": 127,
+      "pm25": 127,
       "temp": 12
     }
   ],

@@ -2,7 +2,7 @@
   "city": "大连",
   "en": "dalian",
   "region": "东北",
-  "update_time_bjt": "2026-12-28 15:42",
+  "update_time_bjt": "2026-12-29 00:13",
   "latest": {
     "city": "大连",
     "en": "dalian",
@@ -12,16 +12,16 @@
     "level_key": "moderate",
     "icon": "🟡",
     "pm25": 55,
-    "pm10": 31,
-    "o3": 27.3,
+    "pm10": 28,
+    "o3": 23.6,
     "no2": 4.2,
-    "so2": 6.1,
+    "so2": 5.1,
     "co": 2.8,
-    "temp": 1,
-    "humidity": 34,
-    "wind": 2.5,
+    "temp": -7,
+    "humidity": 73,
+    "wind": 0.2,
     "dominant": "pm25",
-    "station_time": "2026-12-28 15:00:00",
+    "station_time": "2026-12-28 23:00:00",
     "feed_source": "dalian",
     "advice": {
       "summary": "空气质量良好，大多数人群可正常户外运动",
@@ -32,19 +32,6 @@
     }
   },
   "forecast_daily": [
-    {
-      "day": "2026-12-28",
-      "pm25": {
-        "avg": 26,
-        "min": 21,
-        "max": 56
-      },
-      "pm10": {
-        "avg": 8,
-        "min": 4,
-        "max": 23
-      }
-    },
     {
       "day": "2026-12-29",
       "pm25": {
@@ -96,15 +83,22 @@
         "min": 7,
         "max": 19
       }
+    },
+    {
+      "day": "2027-01-02",
+      "pm25": {
+        "avg": 18,
+        "min": 6,
+        "max": 35
+      },
+      "pm10": {
+        "avg": 12,
+        "min": 3,
+        "max": 19
+      }
     }
   ],
   "daily_30d": [
-    {
-      "date": "2026-11-29",
-      "aqi": 129,
-      "pm25": 129,
-      "temp": 8
-    },
     {
       "date": "2026-11-30",
       "aqi": 165,
@@ -278,6 +272,12 @@
       "aqi": 55,
       "pm25": 55,
       "temp": 1
+    },
+    {
+      "date": "2026-12-29",
+      "aqi": 55,
+      "pm25": 55,
+      "temp": -7
     }
   ],
   "hourly_recent": [
@@ -634,6 +634,12 @@
       "aqi": 55,
       "pm25": 55,
       "temp": 1
+    },
+    {
+      "t": "2026-12-29 00:13",
+      "aqi": 55,
+      "pm25": 55,
+      "temp": -7
     }
   ],
   "badge_svg_url": "https://yhyh0000.github.io/aqi-crawler/badges/dalian.svg"
