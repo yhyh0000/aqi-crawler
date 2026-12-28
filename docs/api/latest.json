@@ -1,13 +1,13 @@
 {
-  "schema_version": "2.0",
+  "schema_version": "2.1",
   "repo": "yhyh0000/aqi-crawler",
   "source": "WAQI (https://waqi.info/)",
-  "update_time_bjt": "2026-12-28 15:33",
+  "update_time_bjt": "2026-12-28 15:42",
   "stats": {
     "total_cities": 72,
-    "online_cities": 71,
-    "avg_aqi": 89.5,
-    "good_or_moderate_rate": 76.1,
+    "online_cities": 72,
+    "avg_aqi": 89.1,
+    "good_or_moderate_rate": 75.0,
     "best_city": {
       "city": "台北",
       "aqi": 30
@@ -19,11 +19,11 @@
     "distribution": {
       "good": 5,
       "moderate": 49,
-      "usg": 8,
+      "usg": 9,
       "unhealthy": 9,
       "very_unhealthy": 0,
       "hazardous": 0,
-      "offline": 1
+      "offline": 0
     },
     "regions": [
       {
@@ -35,10 +35,10 @@
       },
       {
         "region": "华北",
-        "avg_aqi": 71.1,
+        "avg_aqi": 71.4,
         "city_count": 8,
         "min_aqi": 42,
-        "max_aqi": 132
+        "max_aqi": 124
       },
       {
         "region": "东北",
@@ -49,14 +49,14 @@
       },
       {
         "region": "华南",
-        "avg_aqi": 80.0,
-        "city_count": 10,
+        "avg_aqi": 77.5,
+        "city_count": 11,
         "min_aqi": 53,
         "max_aqi": 112
       },
       {
         "region": "华东",
-        "avg_aqi": 83.6,
+        "avg_aqi": 83.8,
         "city_count": 26,
         "min_aqi": 46,
         "max_aqi": 155
@@ -103,7 +103,15 @@
       "humidity": 51,
       "wind": 4.8,
       "dominant": "pm25",
-      "station_time": "2026-12-28 15:00:00"
+      "station_time": "2026-12-28 15:00:00",
+      "feed_source": "taipei",
+      "advice": {
+        "summary": "空气清新，非常适宜各类户外活动与开窗通风",
+        "outdoor": "非常适宜",
+        "window": "建议开窗",
+        "mask": "无需佩戴",
+        "purifier": "无需开启"
+      }
     },
     {
       "city": "拉萨",
@@ -123,7 +131,15 @@
       "humidity": 10,
       "wind": 6.6,
       "dominant": "o3",
-      "station_time": "2026-12-28 15:00:00"
+      "station_time": "2026-12-28 15:00:00",
+      "feed_source": "lhasa",
+      "advice": {
+        "summary": "空气清新，非常适宜各类户外活动与开窗通风",
+        "outdoor": "非常适宜",
+        "window": "建议开窗",
+        "mask": "无需佩戴",
+        "purifier": "无需开启"
+      }
     },
     {
       "city": "北京",
@@ -143,7 +159,15 @@
       "humidity": 20,
       "wind": 1.5,
       "dominant": "pm25",
-      "station_time": "2026-12-28 15:00:00"
+      "station_time": "2026-12-28 15:00:00",
+      "feed_source": "beijing",
+      "advice": {
+        "summary": "空气清新，非常适宜各类户外活动与开窗通风",
+        "outdoor": "非常适宜",
+        "window": "建议开窗",
+        "mask": "无需佩戴",
+        "purifier": "无需开启"
+      }
     },
     {
       "city": "宁波",
@@ -163,7 +187,15 @@
       "humidity": 18,
       "wind": 2.5,
       "dominant": "pm25",
-      "station_time": "2026-12-28 14:00:00"
+      "station_time": "2026-12-28 14:00:00",
+      "feed_source": "ningbo",
+      "advice": {
+        "summary": "空气清新，非常适宜各类户外活动与开窗通风",
+        "outdoor": "非常适宜",
+        "window": "建议开窗",
+        "mask": "无需佩戴",
+        "purifier": "无需开启"
+      }
     },
     {
       "city": "赣州",
@@ -183,27 +215,43 @@
       "humidity": 89.3,
       "wind": 1,
       "dominant": "pm25",
-      "station_time": "2026-12-28 15:00:00"
+      "station_time": "2026-12-28 15:00:00",
+      "feed_source": "ganzhou",
+      "advice": {
+        "summary": "空气清新，非常适宜各类户外活动与开窗通风",
+        "outdoor": "非常适宜",
+        "window": "建议开窗",
+        "mask": "无需佩戴",
+        "purifier": "无需开启"
+      }
     },
     {
       "city": "保定",
       "en": "baoding",
       "region": "华北",
-      "aqi": 52,
+      "aqi": 51,
       "level": "良",
       "level_key": "moderate",
       "icon": "🟡",
-      "pm25": 34,
-      "pm10": 52,
-      "o3": 24.8,
-      "no2": 11,
+      "pm25": 50,
+      "pm10": 51,
+      "o3": 25.2,
+      "no2": 10.6,
       "so2": 2.1,
       "co": 3.7,
-      "temp": 6,
-      "humidity": 18,
+      "temp": 7,
+      "humidity": 17,
       "wind": 1.5,
       "dominant": "pm10",
-      "station_time": "2026-12-28 14:00:00"
+      "station_time": "2026-12-28 15:00:00",
+      "feed_source": "baoding",
+      "advice": {
+        "summary": "空气质量良好，大多数人群可正常户外运动",
+        "outdoor": "适宜运动",
+        "window": "可适当通风",
+        "mask": "一般无需",
+        "purifier": "敏感人群可选"
+      }
     },
     {
       "city": "三亚",
@@ -223,7 +271,43 @@
       "humidity": 41,
       "wind": 2.5,
       "dominant": "pm25",
-      "station_time": "2026-12-28 15:00:00"
+      "station_time": "2026-12-28 15:00:00",
+      "feed_source": "sanya",
+      "advice": {
+        "summary": "空气质量良好，大多数人群可正常户外运动",
+        "outdoor": "适宜运动",
+        "window": "可适当通风",
+        "mask": "一般无需",
+        "purifier": "敏感人群可选"
+      }
+    },
+    {
+      "city": "广州",
+      "en": "guangzhou",
+      "region": "华南",
+      "aqi": 53,
+      "level": "良",
+      "level_key": "moderate",
+      "icon": "🟡",
+      "pm25": 53,
+      "pm10": 34,
+      "o3": 30.9,
+      "no2": 11,
+      "so2": 3.1,
+      "co": 5.5,
+      "temp": 17,
+      "humidity": 21,
+      "wind": 0.5,
+      "dominant": "pm25",
+      "station_time": "2026-12-28 14:00:00",
+      "feed_source": "@8318",
+      "advice": {
+        "summary": "空气质量良好，大多数人群可正常户外运动",
+        "outdoor": "适宜运动",
+        "window": "可适当通风",
+        "mask": "一般无需",
+        "purifier": "敏感人群可选"
+      }
     },
     {
       "city": "延安",
@@ -243,7 +327,15 @@
       "humidity": 30,
       "wind": 4,
       "dominant": "pm25",
-      "station_time": "2026-12-28 15:00:00"
+      "station_time": "2026-12-28 15:00:00",
+      "feed_source": "yanan",
+      "advice": {
+        "summary": "空气质量良好，大多数人群可正常户外运动",
+        "outdoor": "适宜运动",
+        "window": "可适当通风",
+        "mask": "一般无需",
+        "purifier": "敏感人群可选"
+      }
     },
     {
       "city": "杭州",
@@ -263,7 +355,43 @@
       "humidity": 22,
       "wind": 1,
       "dominant": "pm25",
-      "station_time": "2026-12-28 14:00:00"
+      "station_time": "2026-12-28 14:00:00",
+      "feed_source": "hangzhou",
+      "advice": {
+        "summary": "空气质量良好，大多数人群可正常户外运动",
+        "outdoor": "适宜运动",
+        "window": "可适当通风",
+        "mask": "一般无需",
+        "purifier": "敏感人群可选"
+      }
+    },
+    {
+      "city": "邯郸",
+      "en": "handan",
+      "region": "华北",
+      "aqi": 53,
+      "level": "良",
+      "level_key": "moderate",
+      "icon": "🟡",
+      "pm25": 53,
+      "pm10": 35,
+      "o3": 30.9,
+      "no2": 10.6,
+      "so2": 3.1,
+      "co": 3.7,
+      "temp": 20.3,
+      "humidity": 36.2,
+      "wind": 4,
+      "dominant": "pm25",
+      "station_time": "2026-12-28 15:00:00",
+      "feed_source": "handan",
+      "advice": {
+        "summary": "空气质量良好，大多数人群可正常户外运动",
+        "outdoor": "适宜运动",
+        "window": "可适当通风",
+        "mask": "一般无需",
+        "purifier": "敏感人群可选"
+      }
     },
     {
       "city": "大连",
@@ -283,7 +411,15 @@
       "humidity": 34,
       "wind": 2.5,
       "dominant": "pm25",
-      "station_time": "2026-12-28 15:00:00"
+      "station_time": "2026-12-28 15:00:00",
+      "feed_source": "dalian",
+      "advice": {
+        "summary": "空气质量良好，大多数人群可正常户外运动",
+        "outdoor": "适宜运动",
+        "window": "可适当通风",
+        "mask": "一般无需",
+        "purifier": "敏感人群可选"
+      }
     },
     {
       "city": "昆明",
@@ -303,7 +439,15 @@
       "humidity": 39,
       "wind": 8.7,
       "dominant": "pm25",
-      "station_time": "2026-12-28 15:00:00"
+      "station_time": "2026-12-28 15:00:00",
+      "feed_source": "kunming",
+      "advice": {
+        "summary": "空气质量良好，大多数人群可正常户外运动",
+        "outdoor": "适宜运动",
+        "window": "可适当通风",
+        "mask": "一般无需",
+        "purifier": "敏感人群可选"
+      }
     },
     {
       "city": "沈阳",
@@ -323,27 +467,43 @@
       "humidity": 49,
       "wind": 2.5,
       "dominant": "pm25",
-      "station_time": "2026-12-28 15:00:00"
+      "station_time": "2026-12-28 15:00:00",
+      "feed_source": "shenyang",
+      "advice": {
+        "summary": "空气质量良好，大多数人群可正常户外运动",
+        "outdoor": "适宜运动",
+        "window": "可适当通风",
+        "mask": "一般无需",
+        "purifier": "敏感人群可选"
+      }
     },
     {
-      "city": "邯郸",
-      "en": "handan",
-      "region": "华北",
-      "aqi": 61,
+      "city": "烟台",
+      "en": "yantai",
+      "region": "华东",
+      "aqi": 57,
       "level": "良",
       "level_key": "moderate",
       "icon": "🟡",
-      "pm25": 61,
-      "pm10": 30,
-      "o3": 29.7,
-      "no2": 11,
+      "pm25": 57,
+      "pm10": 42,
+      "o3": 26.9,
+      "no2": 8.7,
       "so2": 3.1,
-      "co": 3.7,
-      "temp": 20.3,
-      "humidity": 36.2,
+      "co": 0.1,
+      "temp": 15.6,
+      "humidity": 55,
       "wind": 4,
       "dominant": "pm25",
-      "station_time": "2026-12-28 14:00:00"
+      "station_time": "2026-12-28 15:00:00",
+      "feed_source": "yantai",
+      "advice": {
+        "summary": "空气质量良好，大多数人群可正常户外运动",
+        "outdoor": "适宜运动",
+        "window": "可适当通风",
+        "mask": "一般无需",
+        "purifier": "敏感人群可选"
+      }
     },
     {
       "city": "金华",
@@ -363,7 +523,15 @@
       "humidity": 96.2,
       "wind": 2,
       "dominant": "pm25",
-      "station_time": "2026-12-28 14:00:00"
+      "station_time": "2026-12-28 14:00:00",
+      "feed_source": "jinhua",
+      "advice": {
+        "summary": "空气质量良好，大多数人群可正常户外运动",
+        "outdoor": "适宜运动",
+        "window": "可适当通风",
+        "mask": "一般无需",
+        "purifier": "敏感人群可选"
+      }
     },
     {
       "city": "天津",
@@ -383,7 +551,15 @@
       "humidity": 33,
       "wind": 9.7,
       "dominant": "pm10",
-      "station_time": "2026-12-25 09:00:00"
+      "station_time": "2026-12-25 09:00:00",
+      "feed_source": "tianjin",
+      "advice": {
+        "summary": "空气质量良好，大多数人群可正常户外运动",
+        "outdoor": "适宜运动",
+        "window": "可适当通风",
+        "mask": "一般无需",
+        "purifier": "敏感人群可选"
+      }
     },
     {
       "city": "无锡",
@@ -403,7 +579,15 @@
       "humidity": 93,
       "wind": 0.5,
       "dominant": "pm25",
-      "station_time": "2026-12-28 14:00:00"
+      "station_time": "2026-12-28 14:00:00",
+      "feed_source": "wuxi",
+      "advice": {
+        "summary": "空气质量良好，大多数人群可正常户外运动",
+        "outdoor": "适宜运动",
+        "window": "可适当通风",
+        "mask": "一般无需",
+        "purifier": "敏感人群可选"
+      }
     },
     {
       "city": "海口",
@@ -423,27 +607,15 @@
       "humidity": 52,
       "wind": 3.6,
       "dominant": "pm25",
-      "station_time": "2026-12-28 15:00:00"
-    },
-    {
-      "city": "石家庄",
-      "en": "shijiazhuang",
-      "region": "华北",
-      "aqi": 63,
-      "level": "良",
-      "level_key": "moderate",
-      "icon": "🟡",
-      "pm25": 63,
-      "pm10": 48,
-      "o3": 23.2,
-      "no2": 11.9,
-      "so2": 5.6,
-      "co": 5.5,
-      "temp": 6,
-      "humidity": 18,
-      "wind": 1.5,
-      "dominant": "pm25",
-      "station_time": "2026-12-28 14:00:00"
+      "station_time": "2026-12-28 15:00:00",
+      "feed_source": "haikou",
+      "advice": {
+        "summary": "空气质量良好，大多数人群可正常户外运动",
+        "outdoor": "适宜运动",
+        "window": "可适当通风",
+        "mask": "一般无需",
+        "purifier": "敏感人群可选"
+      }
     },
     {
       "city": "长春",
@@ -463,7 +635,15 @@
       "humidity": 48,
       "wind": 3.6,
       "dominant": "pm25",
-      "station_time": "2026-12-28 15:00:00"
+      "station_time": "2026-12-28 15:00:00",
+      "feed_source": "changchun",
+      "advice": {
+        "summary": "空气质量良好，大多数人群可正常户外运动",
+        "outdoor": "适宜运动",
+        "window": "可适当通风",
+        "mask": "一般无需",
+        "purifier": "敏感人群可选"
+      }
     },
     {
       "city": "潍坊",
@@ -483,7 +663,15 @@
       "humidity": 25.1,
       "wind": 2,
       "dominant": "pm25",
-      "station_time": "2026-12-28 14:00:00"
+      "station_time": "2026-12-28 14:00:00",
+      "feed_source": "weifang",
+      "advice": {
+        "summary": "空气质量良好，大多数人群可正常户外运动",
+        "outdoor": "适宜运动",
+        "window": "可适当通风",
+        "mask": "一般无需",
+        "purifier": "敏感人群可选"
+      }
     },
     {
       "city": "香港",
@@ -503,7 +691,15 @@
       "humidity": 38,
       "wind": 8,
       "dominant": "pm25",
-      "station_time": "2026-12-28 14:00:00"
+      "station_time": "2026-12-28 14:00:00",
+      "feed_source": "hongkong",
+      "advice": {
+        "summary": "空气质量良好，大多数人群可正常户外运动",
+        "outdoor": "适宜运动",
+        "window": "可适当通风",
+        "mask": "一般无需",
+        "purifier": "敏感人群可选"
+      }
     },
     {
       "city": "东莞",
@@ -523,7 +719,15 @@
       "humidity": 29,
       "wind": 3,
       "dominant": "pm25",
-      "station_time": "2026-12-28 14:00:00"
+      "station_time": "2026-12-28 14:00:00",
+      "feed_source": "dongguan",
+      "advice": {
+        "summary": "空气质量良好，大多数人群可正常户外运动",
+        "outdoor": "适宜运动",
+        "window": "可适当通风",
+        "mask": "一般无需",
+        "purifier": "敏感人群可选"
+      }
     },
     {
       "city": "佛山",
@@ -543,7 +747,15 @@
       "humidity": 21,
       "wind": 0.5,
       "dominant": "pm25",
-      "station_time": "2026-12-28 14:00:00"
+      "station_time": "2026-12-28 14:00:00",
+      "feed_source": "foshan",
+      "advice": {
+        "summary": "空气质量良好，大多数人群可正常户外运动",
+        "outdoor": "适宜运动",
+        "window": "可适当通风",
+        "mask": "一般无需",
+        "purifier": "敏感人群可选"
+      }
     },
     {
       "city": "郑州",
@@ -563,7 +775,15 @@
       "humidity": 13,
       "wind": 2.5,
       "dominant": "pm25",
-      "station_time": "2026-12-28 15:00:00"
+      "station_time": "2026-12-28 15:00:00",
+      "feed_source": "zhengzhou",
+      "advice": {
+        "summary": "空气质量良好，大多数人群可正常户外运动",
+        "outdoor": "适宜运动",
+        "window": "可适当通风",
+        "mask": "一般无需",
+        "purifier": "敏感人群可选"
+      }
     },
     {
       "city": "扬州",
@@ -583,7 +803,15 @@
       "humidity": 29,
       "wind": 2.5,
       "dominant": "pm25",
-      "station_time": "2026-12-28 14:00:00"
+      "station_time": "2026-12-28 14:00:00",
+      "feed_source": "yangzhou",
+      "advice": {
+        "summary": "空气质量良好，大多数人群可正常户外运动",
+        "outdoor": "适宜运动",
+        "window": "可适当通风",
+        "mask": "一般无需",
+        "purifier": "敏感人群可选"
+      }
     },
     {
       "city": "泉州",
@@ -603,7 +831,15 @@
       "humidity": 48,
       "wind": 1.5,
       "dominant": "pm25",
-      "station_time": "2026-12-28 15:00:00"
+      "station_time": "2026-12-28 15:00:00",
+      "feed_source": "quanzhou",
+      "advice": {
+        "summary": "空气质量良好，大多数人群可正常户外运动",
+        "outdoor": "适宜运动",
+        "window": "可适当通风",
+        "mask": "一般无需",
+        "purifier": "敏感人群可选"
+      }
     },
     {
       "city": "嘉兴",
@@ -623,27 +859,15 @@
       "humidity": 22,
       "wind": 1,
       "dominant": "pm25",
-      "station_time": "2026-12-28 14:00:00"
-    },
-    {
-      "city": "烟台",
-      "en": "yantai",
-      "region": "华东",
-      "aqi": 72,
-      "level": "良",
-      "level_key": "moderate",
-      "icon": "🟡",
-      "pm25": 72,
-      "pm10": 49,
-      "o3": 28.5,
-      "no2": 10.1,
-      "so2": 4.1,
-      "co": 0.1,
-      "temp": 15.6,
-      "humidity": 55,
-      "wind": 4,
-      "dominant": "pm25",
-      "station_time": "2026-12-28 14:00:00"
+      "station_time": "2026-12-28 14:00:00",
+      "feed_source": "jiaxing",
+      "advice": {
+        "summary": "空气质量良好，大多数人群可正常户外运动",
+        "outdoor": "适宜运动",
+        "window": "可适当通风",
+        "mask": "一般无需",
+        "purifier": "敏感人群可选"
+      }
     },
     {
       "city": "厦门",
@@ -663,7 +887,15 @@
       "humidity": 48,
       "wind": 1.5,
       "dominant": "pm25",
-      "station_time": "2026-12-28 15:00:00"
+      "station_time": "2026-12-28 15:00:00",
+      "feed_source": "xiamen",
+      "advice": {
+        "summary": "空气质量良好，大多数人群可正常户外运动",
+        "outdoor": "适宜运动",
+        "window": "可适当通风",
+        "mask": "一般无需",
+        "purifier": "敏感人群可选"
+      }
     },
     {
       "city": "惠州",
@@ -683,7 +915,43 @@
       "humidity": 51.3,
       "wind": 2,
       "dominant": "pm25",
-      "station_time": "2026-12-28 14:00:00"
+      "station_time": "2026-12-28 14:00:00",
+      "feed_source": "huizhou",
+      "advice": {
+        "summary": "空气质量良好，大多数人群可正常户外运动",
+        "outdoor": "适宜运动",
+        "window": "可适当通风",
+        "mask": "一般无需",
+        "purifier": "敏感人群可选"
+      }
+    },
+    {
+      "city": "福州",
+      "en": "fuzhou",
+      "region": "华东",
+      "aqi": 74,
+      "level": "良",
+      "level_key": "moderate",
+      "icon": "🟡",
+      "pm25": 74,
+      "pm10": 35,
+      "o3": 30.9,
+      "no2": 4.6,
+      "so2": 3.6,
+      "co": 6.4,
+      "temp": 14,
+      "humidity": 58,
+      "wind": 5.6,
+      "dominant": "pm25",
+      "station_time": "2026-12-28 15:00:00",
+      "feed_source": "fuzhou",
+      "advice": {
+        "summary": "空气质量良好，大多数人群可正常户外运动",
+        "outdoor": "适宜运动",
+        "window": "可适当通风",
+        "mask": "一般无需",
+        "purifier": "敏感人群可选"
+      }
     },
     {
       "city": "太原",
@@ -703,27 +971,15 @@
       "humidity": 18,
       "wind": 2.5,
       "dominant": "pm25",
-      "station_time": "2026-12-28 15:00:00"
-    },
-    {
-      "city": "福州",
-      "en": "fuzhou",
-      "region": "华东",
-      "aqi": 76,
-      "level": "良",
-      "level_key": "moderate",
-      "icon": "🟡",
-      "pm25": 76,
-      "pm10": 30,
-      "o3": 30.9,
-      "no2": 4.2,
-      "so2": 3.6,
-      "co": 6.4,
-      "temp": 14,
-      "humidity": 54,
-      "wind": 3.6,
-      "dominant": "pm25",
-      "station_time": "2026-12-28 14:00:00"
+      "station_time": "2026-12-28 15:00:00",
+      "feed_source": "taiyuan",
+      "advice": {
+        "summary": "空气质量良好，大多数人群可正常户外运动",
+        "outdoor": "适宜运动",
+        "window": "可适当通风",
+        "mask": "一般无需",
+        "purifier": "敏感人群可选"
+      }
     },
     {
       "city": "绍兴",
@@ -743,7 +999,15 @@
       "humidity": 22,
       "wind": 1,
       "dominant": "pm25",
-      "station_time": "2026-12-28 14:00:00"
+      "station_time": "2026-12-28 14:00:00",
+      "feed_source": "shaoxing",
+      "advice": {
+        "summary": "空气质量良好，大多数人群可正常户外运动",
+        "outdoor": "适宜运动",
+        "window": "可适当通风",
+        "mask": "一般无需",
+        "purifier": "敏感人群可选"
+      }
     },
     {
       "city": "唐山",
@@ -763,7 +1027,15 @@
       "humidity": 25,
       "wind": 3.6,
       "dominant": "pm25",
-      "station_time": "2026-12-28 13:00:00"
+      "station_time": "2026-12-28 13:00:00",
+      "feed_source": "tangshan",
+      "advice": {
+        "summary": "空气质量良好，大多数人群可正常户外运动",
+        "outdoor": "适宜运动",
+        "window": "可适当通风",
+        "mask": "一般无需",
+        "purifier": "敏感人群可选"
+      }
     },
     {
       "city": "岳阳",
@@ -783,7 +1055,43 @@
       "humidity": 89,
       "wind": 1,
       "dominant": "pm25",
-      "station_time": "2026-12-28 15:00:00"
+      "station_time": "2026-12-28 15:00:00",
+      "feed_source": "yueyang",
+      "advice": {
+        "summary": "空气质量良好，大多数人群可正常户外运动",
+        "outdoor": "适宜运动",
+        "window": "可适当通风",
+        "mask": "一般无需",
+        "purifier": "敏感人群可选"
+      }
+    },
+    {
+      "city": "石家庄",
+      "en": "shijiazhuang",
+      "region": "华北",
+      "aqi": 82,
+      "level": "良",
+      "level_key": "moderate",
+      "icon": "🟡",
+      "pm25": 82,
+      "pm10": 50,
+      "o3": 24,
+      "no2": 12.4,
+      "so2": 6.6,
+      "co": 4.6,
+      "temp": 7,
+      "humidity": 17,
+      "wind": 1.5,
+      "dominant": "pm25",
+      "station_time": "2026-12-28 15:00:00",
+      "feed_source": "shijiazhuang",
+      "advice": {
+        "summary": "空气质量良好，大多数人群可正常户外运动",
+        "outdoor": "适宜运动",
+        "window": "可适当通风",
+        "mask": "一般无需",
+        "purifier": "敏感人群可选"
+      }
     },
     {
       "city": "南京",
@@ -803,7 +1111,15 @@
       "humidity": 29,
       "wind": 2.5,
       "dominant": "pm25",
-      "station_time": "2026-12-28 14:00:00"
+      "station_time": "2026-12-28 14:00:00",
+      "feed_source": "nanjing",
+      "advice": {
+        "summary": "空气质量良好，大多数人群可正常户外运动",
+        "outdoor": "适宜运动",
+        "window": "可适当通风",
+        "mask": "一般无需",
+        "purifier": "敏感人群可选"
+      }
     },
     {
       "city": "深圳",
@@ -823,7 +1139,15 @@
       "humidity": 98,
       "wind": 3.6,
       "dominant": "pm25",
-      "station_time": "2026-12-28 14:00:00"
+      "station_time": "2026-12-28 14:00:00",
+      "feed_source": "shenzhen",
+      "advice": {
+        "summary": "空气质量良好，大多数人群可正常户外运动",
+        "outdoor": "适宜运动",
+        "window": "可适当通风",
+        "mask": "一般无需",
+        "purifier": "敏感人群可选"
+      }
     },
     {
       "city": "长沙",
@@ -843,7 +1167,15 @@
       "humidity": 30,
       "wind": 1.5,
       "dominant": "pm25",
-      "station_time": "2026-12-28 15:00:00"
+      "station_time": "2026-12-28 15:00:00",
+      "feed_source": "changsha",
+      "advice": {
+        "summary": "空气质量良好，大多数人群可正常户外运动",
+        "outdoor": "适宜运动",
+        "window": "可适当通风",
+        "mask": "一般无需",
+        "purifier": "敏感人群可选"
+      }
     },
     {
       "city": "中山",
@@ -863,7 +1195,15 @@
       "humidity": 29,
       "wind": 3.6,
       "dominant": "pm25",
-      "station_time": "2026-12-28 14:00:00"
+      "station_time": "2026-12-28 14:00:00",
+      "feed_source": "zhongshan",
+      "advice": {
+        "summary": "空气质量良好，大多数人群可正常户外运动",
+        "outdoor": "适宜运动",
+        "window": "可适当通风",
+        "mask": "一般无需",
+        "purifier": "敏感人群可选"
+      }
     },
     {
       "city": "常州",
@@ -883,7 +1223,15 @@
       "humidity": 93,
       "wind": 0.5,
       "dominant": "pm25",
-      "station_time": "2026-12-28 14:00:00"
+      "station_time": "2026-12-28 14:00:00",
+      "feed_source": "changzhou",
+      "advice": {
+        "summary": "空气质量良好，大多数人群可正常户外运动",
+        "outdoor": "适宜运动",
+        "window": "可适当通风",
+        "mask": "一般无需",
+        "purifier": "敏感人群可选"
+      }
     },
     {
       "city": "济南",
@@ -894,36 +1242,24 @@
       "level_key": "moderate",
       "icon": "🟡",
       "pm25": 87,
-      "pm10": 59,
-      "o3": 20.4,
-      "no2": 17.9,
-      "so2": 7.6,
+      "pm10": 61,
+      "o3": 22.4,
+      "no2": 17,
+      "so2": 9.2,
       "co": 0.1,
       "temp": 0,
       "humidity": 43,
       "wind": 7.7,
       "dominant": "pm25",
-      "station_time": "2026-12-28 14:00:00"
-    },
-    {
-      "city": "温州",
-      "en": "wenzhou",
-      "region": "华东",
-      "aqi": 91,
-      "level": "良",
-      "level_key": "moderate",
-      "icon": "🟡",
-      "pm25": 91,
-      "pm10": 54,
-      "o3": 32.5,
-      "no2": 13.8,
-      "so2": 5.1,
-      "co": 6.4,
-      "temp": 17,
-      "humidity": 72,
-      "wind": 2.5,
-      "dominant": "pm25",
-      "station_time": "2026-12-28 14:00:00"
+      "station_time": "2026-12-28 15:00:00",
+      "feed_source": "jinan",
+      "advice": {
+        "summary": "空气质量良好，大多数人群可正常户外运动",
+        "outdoor": "适宜运动",
+        "window": "可适当通风",
+        "mask": "一般无需",
+        "purifier": "敏感人群可选"
+      }
     },
     {
       "city": "澳门",
@@ -943,7 +1279,15 @@
       "humidity": 51,
       "wind": 5.1,
       "dominant": "pm25",
-      "station_time": "2026-12-28 14:00:00"
+      "station_time": "2026-12-28 14:00:00",
+      "feed_source": "macau",
+      "advice": {
+        "summary": "空气质量良好，大多数人群可正常户外运动",
+        "outdoor": "适宜运动",
+        "window": "可适当通风",
+        "mask": "一般无需",
+        "purifier": "敏感人群可选"
+      }
     },
     {
       "city": "珠海",
@@ -963,7 +1307,15 @@
       "humidity": 51,
       "wind": 5.1,
       "dominant": "pm25",
-      "station_time": "2026-12-28 14:00:00"
+      "station_time": "2026-12-28 14:00:00",
+      "feed_source": "zhuhai",
+      "advice": {
+        "summary": "空气质量良好，大多数人群可正常户外运动",
+        "outdoor": "适宜运动",
+        "window": "可适当通风",
+        "mask": "一般无需",
+        "purifier": "敏感人群可选"
+      }
     },
     {
       "city": "苏州",
@@ -983,7 +1335,15 @@
       "humidity": 25,
       "wind": 2.5,
       "dominant": "pm25",
-      "station_time": "2026-12-28 14:00:00"
+      "station_time": "2026-12-28 14:00:00",
+      "feed_source": "suzhou",
+      "advice": {
+        "summary": "空气质量良好，大多数人群可正常户外运动",
+        "outdoor": "适宜运动",
+        "window": "可适当通风",
+        "mask": "一般无需",
+        "purifier": "敏感人群可选"
+      }
     },
     {
       "city": "上海",
@@ -1003,7 +1363,15 @@
       "humidity": 25,
       "wind": 2.5,
       "dominant": "pm25",
-      "station_time": "2026-12-28 14:00:00"
+      "station_time": "2026-12-28 14:00:00",
+      "feed_source": "shanghai",
+      "advice": {
+        "summary": "空气质量良好，大多数人群可正常户外运动",
+        "outdoor": "适宜运动",
+        "window": "可适当通风",
+        "mask": "一般无需",
+        "purifier": "敏感人群可选"
+      }
     },
     {
       "city": "南昌",
@@ -1023,7 +1391,15 @@
       "humidity": 100,
       "wind": 3.6,
       "dominant": "pm25",
-      "station_time": "2026-12-28 15:00:00"
+      "station_time": "2026-12-28 15:00:00",
+      "feed_source": "nanchang",
+      "advice": {
+        "summary": "空气质量良好，大多数人群可正常户外运动",
+        "outdoor": "适宜运动",
+        "window": "可适当通风",
+        "mask": "一般无需",
+        "purifier": "敏感人群可选"
+      }
     },
     {
       "city": "合肥",
@@ -1043,7 +1419,15 @@
       "humidity": 30,
       "wind": 1.5,
       "dominant": "pm25",
-      "station_time": "2026-12-28 15:00:00"
+      "station_time": "2026-12-28 15:00:00",
+      "feed_source": "hefei",
+      "advice": {
+        "summary": "空气质量良好，大多数人群可正常户外运动",
+        "outdoor": "适宜运动",
+        "window": "可适当通风",
+        "mask": "一般无需",
+        "purifier": "敏感人群可选"
+      }
     },
     {
       "city": "洛阳",
@@ -1063,7 +1447,15 @@
       "humidity": 29,
       "wind": 0.5,
       "dominant": "pm25",
-      "station_time": "2026-12-28 15:00:00"
+      "station_time": "2026-12-28 15:00:00",
+      "feed_source": "luoyang",
+      "advice": {
+        "summary": "空气质量良好，大多数人群可正常户外运动",
+        "outdoor": "适宜运动",
+        "window": "可适当通风",
+        "mask": "一般无需",
+        "purifier": "敏感人群可选"
+      }
     },
     {
       "city": "贵阳",
@@ -1083,7 +1475,15 @@
       "humidity": 61,
       "wind": 2.5,
       "dominant": "pm25",
-      "station_time": "2026-12-28 15:00:00"
+      "station_time": "2026-12-28 15:00:00",
+      "feed_source": "guiyang",
+      "advice": {
+        "summary": "空气质量良好，大多数人群可正常户外运动",
+        "outdoor": "适宜运动",
+        "window": "可适当通风",
+        "mask": "一般无需",
+        "purifier": "敏感人群可选"
+      }
     },
     {
       "city": "银川",
@@ -1103,7 +1503,15 @@
       "humidity": 48.9,
       "wind": 2,
       "dominant": "pm25",
-      "station_time": "2025-01-10 08:00:00"
+      "station_time": "2025-01-10 08:00:00",
+      "feed_source": "yinchuan",
+      "advice": {
+        "summary": "空气质量良好，大多数人群可正常户外运动",
+        "outdoor": "适宜运动",
+        "window": "可适当通风",
+        "mask": "一般无需",
+        "purifier": "敏感人群可选"
+      }
     },
     {
       "city": "芜湖",
@@ -1123,7 +1531,15 @@
       "humidity": 27,
       "wind": 1.5,
       "dominant": "pm25",
-      "station_time": "2026-12-28 15:00:00"
+      "station_time": "2026-12-28 15:00:00",
+      "feed_source": "wuhu",
+      "advice": {
+        "summary": "空气质量良好，大多数人群可正常户外运动",
+        "outdoor": "适宜运动",
+        "window": "可适当通风",
+        "mask": "一般无需",
+        "purifier": "敏感人群可选"
+      }
     },
     {
       "city": "桂林",
@@ -1143,7 +1559,15 @@
       "humidity": 43,
       "wind": 0.5,
       "dominant": "pm25",
-      "station_time": "2026-12-28 15:00:00"
+      "station_time": "2026-12-28 15:00:00",
+      "feed_source": "guilin",
+      "advice": {
+        "summary": "空气质量良好，大多数人群可正常户外运动",
+        "outdoor": "适宜运动",
+        "window": "可适当通风",
+        "mask": "一般无需",
+        "purifier": "敏感人群可选"
+      }
     },
     {
       "city": "青岛",
@@ -1163,7 +1587,15 @@
       "humidity": 26,
       "wind": 3.6,
       "dominant": "pm25",
-      "station_time": "2026-12-28 14:00:00"
+      "station_time": "2026-12-28 14:00:00",
+      "feed_source": "qingdao",
+      "advice": {
+        "summary": "空气质量良好，大多数人群可正常户外运动",
+        "outdoor": "适宜运动",
+        "window": "可适当通风",
+        "mask": "一般无需",
+        "purifier": "敏感人群可选"
+      }
     },
     {
       "city": "武汉",
@@ -1183,7 +1615,15 @@
       "humidity": 35,
       "wind": 1.5,
       "dominant": "pm25",
-      "station_time": "2026-12-28 14:00:00"
+      "station_time": "2026-12-28 14:00:00",
+      "feed_source": "wuhan",
+      "advice": {
+        "summary": "轻度污染，儿童、老人及呼吸敏感人群应减少长时间户外剧烈运动",
+        "outdoor": "减少剧烈运动",
+        "window": "短时通风",
+        "mask": "敏感人群佩戴",
+        "purifier": "建议开启"
+      }
     },
     {
       "city": "南宁",
@@ -1203,7 +1643,15 @@
       "humidity": 25,
       "wind": 1.5,
       "dominant": "pm25",
-      "station_time": "2026-12-28 15:00:00"
+      "station_time": "2026-12-28 15:00:00",
+      "feed_source": "nanning",
+      "advice": {
+        "summary": "轻度污染，儿童、老人及呼吸敏感人群应减少长时间户外剧烈运动",
+        "outdoor": "减少剧烈运动",
+        "window": "短时通风",
+        "mask": "敏感人群佩戴",
+        "purifier": "建议开启"
+      }
     },
     {
       "city": "南通",
@@ -1223,7 +1671,43 @@
       "humidity": 25,
       "wind": 2.5,
       "dominant": "pm25",
-      "station_time": "2026-12-28 14:00:00"
+      "station_time": "2026-12-28 14:00:00",
+      "feed_source": "nantong",
+      "advice": {
+        "summary": "轻度污染，儿童、老人及呼吸敏感人群应减少长时间户外剧烈运动",
+        "outdoor": "减少剧烈运动",
+        "window": "短时通风",
+        "mask": "敏感人群佩戴",
+        "purifier": "建议开启"
+      }
+    },
+    {
+      "city": "温州",
+      "en": "wenzhou",
+      "region": "华东",
+      "aqi": 114,
+      "level": "轻度污染",
+      "level_key": "usg",
+      "icon": "🟠",
+      "pm25": 114,
+      "pm10": 70,
+      "o3": 32.5,
+      "no2": 21.1,
+      "so2": 5.1,
+      "co": 7.3,
+      "temp": 17,
+      "humidity": 72,
+      "wind": 2.5,
+      "dominant": "pm25",
+      "station_time": "2026-12-28 15:00:00",
+      "feed_source": "wenzhou",
+      "advice": {
+        "summary": "轻度污染，儿童、老人及呼吸敏感人群应减少长时间户外剧烈运动",
+        "outdoor": "减少剧烈运动",
+        "window": "短时通风",
+        "mask": "敏感人群佩戴",
+        "purifier": "建议开启"
+      }
     },
     {
       "city": "襄阳",
@@ -1243,7 +1727,15 @@
       "humidity": 100,
       "wind": 2,
       "dominant": "pm25",
-      "station_time": "2026-12-28 14:00:00"
+      "station_time": "2026-12-28 14:00:00",
+      "feed_source": "xiangyang",
+      "advice": {
+        "summary": "轻度污染，儿童、老人及呼吸敏感人群应减少长时间户外剧烈运动",
+        "outdoor": "减少剧烈运动",
+        "window": "短时通风",
+        "mask": "敏感人群佩戴",
+        "purifier": "建议开启"
+      }
     },
     {
       "city": "重庆",
@@ -1263,7 +1755,43 @@
       "humidity": 70,
       "wind": 2.5,
       "dominant": "pm25",
-      "station_time": "2026-12-28 15:00:00"
+      "station_time": "2026-12-28 15:00:00",
+      "feed_source": "chongqing",
+      "advice": {
+        "summary": "轻度污染，儿童、老人及呼吸敏感人群应减少长时间户外剧烈运动",
+        "outdoor": "减少剧烈运动",
+        "window": "短时通风",
+        "mask": "敏感人群佩戴",
+        "purifier": "建议开启"
+      }
+    },
+    {
+      "city": "呼和浩特",
+      "en": "hohhot",
+      "region": "华北",
+      "aqi": 124,
+      "level": "轻度污染",
+      "level_key": "usg",
+      "icon": "🟠",
+      "pm25": 124,
+      "pm10": 69,
+      "o3": 23.6,
+      "no2": 6,
+      "so2": 4.1,
+      "co": 4.6,
+      "temp": -8,
+      "humidity": 62,
+      "wind": 1.5,
+      "dominant": "pm25",
+      "station_time": "2026-12-28 15:00:00",
+      "feed_source": "hohhot",
+      "advice": {
+        "summary": "轻度污染，儿童、老人及呼吸敏感人群应减少长时间户外剧烈运动",
+        "outdoor": "减少剧烈运动",
+        "window": "短时通风",
+        "mask": "敏感人群佩戴",
+        "purifier": "建议开启"
+      }
     },
     {
       "city": "哈尔滨",
@@ -1283,27 +1811,15 @@
       "humidity": 66,
       "wind": 1.5,
       "dominant": "pm25",
-      "station_time": "2026-12-28 15:00:00"
-    },
-    {
-      "city": "呼和浩特",
-      "en": "hohhot",
-      "region": "华北",
-      "aqi": 132,
-      "level": "轻度污染",
-      "level_key": "usg",
-      "icon": "🟠",
-      "pm25": 132,
-      "pm10": 68,
-      "o3": 22.8,
-      "no2": 6,
-      "so2": 4.6,
-      "co": 4.6,
-      "temp": -9,
-      "humidity": 61,
-      "wind": 1.5,
-      "dominant": "pm25",
-      "station_time": "2026-12-28 14:00:00"
+      "station_time": "2026-12-28 15:00:00",
+      "feed_source": "harbin",
+      "advice": {
+        "summary": "轻度污染，儿童、老人及呼吸敏感人群应减少长时间户外剧烈运动",
+        "outdoor": "减少剧烈运动",
+        "window": "短时通风",
+        "mask": "敏感人群佩戴",
+        "purifier": "建议开启"
+      }
     },
     {
       "city": "徐州",
@@ -1323,7 +1839,15 @@
       "humidity": 78.6,
       "wind": 0.1,
       "dominant": "pm25",
-      "station_time": "2026-12-28 14:00:00"
+      "station_time": "2026-12-28 14:00:00",
+      "feed_source": "xuzhou",
+      "advice": {
+        "summary": "轻度污染，儿童、老人及呼吸敏感人群应减少长时间户外剧烈运动",
+        "outdoor": "减少剧烈运动",
+        "window": "短时通风",
+        "mask": "敏感人群佩戴",
+        "purifier": "建议开启"
+      }
     },
     {
       "city": "宜昌",
@@ -1343,7 +1867,15 @@
       "humidity": 80.1,
       "wind": 1,
       "dominant": "pm25",
-      "station_time": "2026-12-28 14:00:00"
+      "station_time": "2026-12-28 14:00:00",
+      "feed_source": "yichang",
+      "advice": {
+        "summary": "中度污染，外出建议佩戴防护口罩，尽量转为室内活动",
+        "outdoor": "不建议户外",
+        "window": "尽量关闭",
+        "mask": "建议佩戴 KN95",
+        "purifier": "建议中高档"
+      }
     },
     {
       "city": "绵阳",
@@ -1363,7 +1895,15 @@
       "humidity": 44.1,
       "wind": 3,
       "dominant": "pm25",
-      "station_time": "2026-12-28 15:00:00"
+      "station_time": "2026-12-28 15:00:00",
+      "feed_source": "mianyang",
+      "advice": {
+        "summary": "中度污染，外出建议佩戴防护口罩，尽量转为室内活动",
+        "outdoor": "不建议户外",
+        "window": "尽量关闭",
+        "mask": "建议佩戴 KN95",
+        "purifier": "建议中高档"
+      }
     },
     {
       "city": "临沂",
@@ -1383,7 +1923,15 @@
       "humidity": 39.9,
       "wind": 1,
       "dominant": "pm25",
-      "station_time": "2026-12-28 14:00:00"
+      "station_time": "2026-12-28 14:00:00",
+      "feed_source": "linyi",
+      "advice": {
+        "summary": "中度污染，外出建议佩戴防护口罩，尽量转为室内活动",
+        "outdoor": "不建议户外",
+        "window": "尽量关闭",
+        "mask": "建议佩戴 KN95",
+        "purifier": "建议中高档"
+      }
     },
     {
       "city": "西宁",
@@ -1403,7 +1951,15 @@
       "humidity": 50,
       "wind": 6,
       "dominant": "pm25",
-      "station_time": "2021-01-01 00:00:00"
+      "station_time": "2021-01-01 00:00:00",
+      "feed_source": "xining",
+      "advice": {
+        "summary": "中度污染，外出建议佩戴防护口罩，尽量转为室内活动",
+        "outdoor": "不建议户外",
+        "window": "尽量关闭",
+        "mask": "建议佩戴 KN95",
+        "purifier": "建议中高档"
+      }
     },
     {
       "city": "成都",
@@ -1423,7 +1979,15 @@
       "humidity": 49,
       "wind": 0.5,
       "dominant": "pm25",
-      "station_time": "2026-12-28 15:00:00"
+      "station_time": "2026-12-28 15:00:00",
+      "feed_source": "chengdu",
+      "advice": {
+        "summary": "中度污染，外出建议佩戴防护口罩，尽量转为室内活动",
+        "outdoor": "不建议户外",
+        "window": "尽量关闭",
+        "mask": "建议佩戴 KN95",
+        "purifier": "建议中高档"
+      }
     },
     {
       "city": "喀什",
@@ -1443,7 +2007,15 @@
       "humidity": 79,
       "wind": 1.5,
       "dominant": "pm25",
-      "station_time": "2026-12-28 15:00:00"
+      "station_time": "2026-12-28 15:00:00",
+      "feed_source": "kashi",
+      "advice": {
+        "summary": "中度污染，外出建议佩戴防护口罩，尽量转为室内活动",
+        "outdoor": "不建议户外",
+        "window": "尽量关闭",
+        "mask": "建议佩戴 KN95",
+        "purifier": "建议中高档"
+      }
     },
     {
       "city": "西安",
@@ -1463,7 +2035,15 @@
       "humidity": 38,
       "wind": 1.5,
       "dominant": "pm25",
-      "station_time": "2026-12-28 15:00:00"
+      "station_time": "2026-12-28 15:00:00",
+      "feed_source": "xian",
+      "advice": {
+        "summary": "中度污染，外出建议佩戴防护口罩，尽量转为室内活动",
+        "outdoor": "不建议户外",
+        "window": "尽量关闭",
+        "mask": "建议佩戴 KN95",
+        "purifier": "建议中高档"
+      }
     },
     {
       "city": "兰州",
@@ -1483,7 +2063,15 @@
       "humidity": 33,
       "wind": 0.5,
       "dominant": "pm25",
-      "station_time": "2026-12-28 15:00:00"
+      "station_time": "2026-12-28 15:00:00",
+      "feed_source": "lanzhou",
+      "advice": {
+        "summary": "中度污染，外出建议佩戴防护口罩，尽量转为室内活动",
+        "outdoor": "不建议户外",
+        "window": "尽量关闭",
+        "mask": "建议佩戴 KN95",
+        "purifier": "建议中高档"
+      }
     },
     {
       "city": "乌鲁木齐",
@@ -1503,27 +2091,15 @@
       "humidity": 76,
       "wind": 0.5,
       "dominant": "pm25",
-      "station_time": "2026-12-28 15:00:00"
-    },
-    {
-      "city": "广州",
-      "en": "guangzhou",
-      "region": "华南",
-      "aqi": "停更",
-      "level": "停更",
-      "level_key": "offline",
-      "icon": "⚪",
-      "pm25": 63,
-      "pm10": "-",
-      "o3": "-",
-      "no2": "-",
-      "so2": "-",
-      "co": "-",
-      "temp": 17,
-      "humidity": 82,
-      "wind": 3,
-      "dominant": "-",
-      "station_time": "2025-03-04 20:00:00"
+      "station_time": "2026-12-28 15:00:00",
+      "feed_source": "urumqi",
+      "advice": {
+        "summary": "中度污染，外出建议佩戴防护口罩，尽量转为室内活动",
+        "outdoor": "不建议户外",
+        "window": "尽量关闭",
+        "mask": "建议佩戴 KN95",
+        "purifier": "建议中高档"
+      }
     }
   ]
 }

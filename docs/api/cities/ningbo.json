@@ -2,7 +2,7 @@
   "city": "宁波",
   "en": "ningbo",
   "region": "华东",
-  "update_time_bjt": "2026-12-28 15:33",
+  "update_time_bjt": "2026-12-28 15:42",
   "latest": {
     "city": "宁波",
     "en": "ningbo",
@@ -21,8 +21,83 @@
     "humidity": 18,
     "wind": 2.5,
     "dominant": "pm25",
-    "station_time": "2026-12-28 14:00:00"
+    "station_time": "2026-12-28 14:00:00",
+    "feed_source": "ningbo",
+    "advice": {
+      "summary": "空气清新，非常适宜各类户外活动与开窗通风",
+      "outdoor": "非常适宜",
+      "window": "建议开窗",
+      "mask": "无需佩戴",
+      "purifier": "无需开启"
+    }
   },
+  "forecast_daily": [
+    {
+      "day": "2026-12-28",
+      "pm25": {
+        "avg": 73,
+        "min": 67,
+        "max": 82
+      },
+      "pm10": {
+        "avg": 20,
+        "min": 16,
+        "max": 25
+      }
+    },
+    {
+      "day": "2026-12-29",
+      "pm25": {
+        "avg": 102,
+        "min": 80,
+        "max": 134
+      },
+      "pm10": {
+        "avg": 30,
+        "min": 22,
+        "max": 36
+      }
+    },
+    {
+      "day": "2026-12-30",
+      "pm25": {
+        "avg": 85,
+        "min": 68,
+        "max": 89
+      },
+      "pm10": {
+        "avg": 27,
+        "min": 25,
+        "max": 36
+      }
+    },
+    {
+      "day": "2026-12-31",
+      "pm25": {
+        "avg": 150,
+        "min": 89,
+        "max": 173
+      },
+      "pm10": {
+        "avg": 56,
+        "min": 28,
+        "max": 73
+      }
+    },
+    {
+      "day": "2027-01-01",
+      "pm25": {
+        "avg": 93,
+        "min": 68,
+        "max": 159
+      },
+      "pm10": {
+        "avg": 32,
+        "min": 19,
+        "max": 63
+      }
+    }
+  ],
   "daily_30d": [
     {
       "date": "2026-11-29",
@@ -560,5 +635,6 @@
       "pm25": 46,
       "temp": 12
     }
-  ]
+  ],
+  "badge_svg_url": "https://yhyh0000.github.io/aqi-crawler/badges/ningbo.svg"
 }

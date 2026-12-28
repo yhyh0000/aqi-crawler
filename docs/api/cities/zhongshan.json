@@ -2,7 +2,7 @@
   "city": "中山",
   "en": "zhongshan",
   "region": "华南",
-  "update_time_bjt": "2026-12-28 15:33",
+  "update_time_bjt": "2026-12-28 15:42",
   "latest": {
     "city": "中山",
     "en": "zhongshan",
@@ -21,8 +21,83 @@
     "humidity": 29,
     "wind": 3.6,
     "dominant": "pm25",
-    "station_time": "2026-12-28 14:00:00"
+    "station_time": "2026-12-28 14:00:00",
+    "feed_source": "zhongshan",
+    "advice": {
+      "summary": "空气质量良好，大多数人群可正常户外运动",
+      "outdoor": "适宜运动",
+      "window": "可适当通风",
+      "mask": "一般无需",
+      "purifier": "敏感人群可选"
+    }
   },
+  "forecast_daily": [
+    {
+      "day": "2026-12-28",
+      "pm25": {
+        "avg": 99,
+        "min": 89,
+        "max": 138
+      },
+      "pm10": {
+        "avg": 35,
+        "min": 20,
+        "max": 46
+      }
+    },
+    {
+      "day": "2026-12-29",
+      "pm25": {
+        "avg": 140,
+        "min": 138,
+        "max": 146
+      },
+      "pm10": {
+        "avg": 50,
+        "min": 46,
+        "max": 58
+      }
+    },
+    {
+      "day": "2026-12-30",
+      "pm25": {
+        "avg": 145,
+        "min": 138,
+        "max": 159
+      },
+      "pm10": {
+        "avg": 52,
+        "min": 46,
+        "max": 59
+      }
+    },
+    {
+      "day": "2026-12-31",
+      "pm25": {
+        "avg": 210,
+        "min": 159,
+        "max": 252
+      },
+      "pm10": {
+        "avg": 96,
+        "min": 59,
+        "max": 123
+      }
+    },
+    {
+      "day": "2027-01-01",
+      "pm25": {
+        "avg": 146,
+        "min": 138,
+        "max": 159
+      },
+      "pm10": {
+        "avg": 50,
+        "min": 46,
+        "max": 59
+      }
+    }
+  ],
   "daily_30d": [
     {
       "date": "2026-12-28",
@@ -38,5 +113,6 @@
       "pm25": 87,
       "temp": 16
     }
-  ]
+  ],
+  "badge_svg_url": "https://yhyh0000.github.io/aqi-crawler/badges/zhongshan.svg"
 }

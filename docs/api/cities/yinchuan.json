@@ -2,7 +2,7 @@
   "city": "银川",
   "en": "yinchuan",
   "region": "西北",
-  "update_time_bjt": "2026-12-28 15:33",
+  "update_time_bjt": "2026-12-28 15:42",
   "latest": {
     "city": "银川",
     "en": "yinchuan",
@@ -21,8 +21,17 @@
     "humidity": 48.9,
     "wind": 2,
     "dominant": "pm25",
-    "station_time": "2025-01-10 08:00:00"
+    "station_time": "2025-01-10 08:00:00",
+    "feed_source": "yinchuan",
+    "advice": {
+      "summary": "空气质量良好，大多数人群可正常户外运动",
+      "outdoor": "适宜运动",
+      "window": "可适当通风",
+      "mask": "一般无需",
+      "purifier": "敏感人群可选"
+    }
   },
+  "forecast_daily": [],
   "daily_30d": [
     {
       "date": "2026-11-29",
@@ -560,5 +569,6 @@
       "pm25": 95,
       "temp": -6.2
     }
-  ]
+  ],
+  "badge_svg_url": "https://yhyh0000.github.io/aqi-crawler/badges/yinchuan.svg"
 }

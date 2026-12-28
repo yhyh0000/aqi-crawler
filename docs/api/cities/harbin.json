@@ -2,7 +2,7 @@
   "city": "哈尔滨",
   "en": "harbin",
   "region": "东北",
-  "update_time_bjt": "2026-12-28 15:33",
+  "update_time_bjt": "2026-12-28 15:42",
   "latest": {
     "city": "哈尔滨",
     "en": "harbin",
@@ -21,8 +21,83 @@
     "humidity": 66,
     "wind": 1.5,
     "dominant": "pm25",
-    "station_time": "2026-12-28 15:00:00"
+    "station_time": "2026-12-28 15:00:00",
+    "feed_source": "harbin",
+    "advice": {
+      "summary": "轻度污染，儿童、老人及呼吸敏感人群应减少长时间户外剧烈运动",
+      "outdoor": "减少剧烈运动",
+      "window": "短时通风",
+      "mask": "敏感人群佩戴",
+      "purifier": "建议开启"
+    }
   },
+  "forecast_daily": [
+    {
+      "day": "2026-12-28",
+      "pm25": {
+        "avg": 73,
+        "min": 68,
+        "max": 89
+      },
+      "pm10": {
+        "avg": 21,
+        "min": 19,
+        "max": 28
+      }
+    },
+    {
+      "day": "2026-12-29",
+      "pm25": {
+        "avg": 78,
+        "min": 68,
+        "max": 89
+      },
+      "pm10": {
+        "avg": 24,
+        "min": 19,
+        "max": 28
+      }
+    },
+    {
+      "day": "2026-12-30",
+      "pm25": {
+        "avg": 103,
+        "min": 72,
+        "max": 138
+      },
+      "pm10": {
+        "avg": 33,
+        "min": 21,
+        "max": 46
+      }
+    },
+    {
+      "day": "2026-12-31",
+      "pm25": {
+        "avg": 45,
+        "min": 21,
+        "max": 107
+      },
+      "pm10": {
+        "avg": 11,
+        "min": 1,
+        "max": 35
+      }
+    },
+    {
+      "day": "2027-01-01",
+      "pm25": {
+        "avg": 57,
+        "min": 24,
+        "max": 68
+      },
+      "pm10": {
+        "avg": 15,
+        "min": 3,
+        "max": 19
+      }
+    }
+  ],
   "daily_30d": [
     {
       "date": "2026-11-29",
@@ -560,5 +635,6 @@
       "pm25": 124,
       "temp": -12
     }
-  ]
+  ],
+  "badge_svg_url": "https://yhyh0000.github.io/aqi-crawler/badges/harbin.svg"
 }

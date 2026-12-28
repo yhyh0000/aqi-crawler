@@ -2,7 +2,7 @@
   "city": "重庆",
   "en": "chongqing",
   "region": "西南",
-  "update_time_bjt": "2026-12-28 15:33",
+  "update_time_bjt": "2026-12-28 15:42",
   "latest": {
     "city": "重庆",
     "en": "chongqing",
@@ -21,8 +21,83 @@
     "humidity": 70,
     "wind": 2.5,
     "dominant": "pm25",
-    "station_time": "2026-12-28 15:00:00"
+    "station_time": "2026-12-28 15:00:00",
+    "feed_source": "chongqing",
+    "advice": {
+      "summary": "轻度污染，儿童、老人及呼吸敏感人群应减少长时间户外剧烈运动",
+      "outdoor": "减少剧烈运动",
+      "window": "短时通风",
+      "mask": "敏感人群佩戴",
+      "purifier": "建议开启"
+    }
   },
+  "forecast_daily": [
+    {
+      "day": "2026-12-28",
+      "pm25": {
+        "avg": 170,
+        "min": 138,
+        "max": 174
+      },
+      "pm10": {
+        "avg": 70,
+        "min": 46,
+        "max": 73
+      }
+    },
+    {
+      "day": "2026-12-29",
+      "pm25": {
+        "avg": 177,
+        "min": 159,
+        "max": 221
+      },
+      "pm10": {
+        "avg": 75,
+        "min": 58,
+        "max": 108
+      }
+    },
+    {
+      "day": "2026-12-30",
+      "pm25": {
+        "avg": 189,
+        "min": 163,
+        "max": 242
+      },
+      "pm10": {
+        "avg": 84,
+        "min": 63,
+        "max": 118
+      }
+    },
+    {
+      "day": "2026-12-31",
+      "pm25": {
+        "avg": 148,
+        "min": 138,
+        "max": 174
+      },
+      "pm10": {
+        "avg": 52,
+        "min": 46,
+        "max": 73
+      }
+    },
+    {
+      "day": "2027-01-01",
+      "pm25": {
+        "avg": 116,
+        "min": 89,
+        "max": 138
+      },
+      "pm10": {
+        "avg": 38,
+        "min": 28,
+        "max": 46
+      }
+    }
+  ],
   "daily_30d": [
     {
       "date": "2026-11-29",
@@ -560,5 +635,6 @@
       "pm25": 119,
       "temp": 8
     }
-  ]
+  ],
+  "badge_svg_url": "https://yhyh0000.github.io/aqi-crawler/badges/chongqing.svg"
 }

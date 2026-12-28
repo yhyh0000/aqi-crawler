@@ -2,7 +2,7 @@
   "city": "西安",
   "en": "xian",
   "region": "西北",
-  "update_time_bjt": "2026-12-28 15:33",
+  "update_time_bjt": "2026-12-28 15:42",
   "latest": {
     "city": "西安",
     "en": "xian",
@@ -21,8 +21,83 @@
     "humidity": 38,
     "wind": 1.5,
     "dominant": "pm25",
-    "station_time": "2026-12-28 15:00:00"
+    "station_time": "2026-12-28 15:00:00",
+    "feed_source": "xian",
+    "advice": {
+      "summary": "中度污染，外出建议佩戴防护口罩，尽量转为室内活动",
+      "outdoor": "不建议户外",
+      "window": "尽量关闭",
+      "mask": "建议佩戴 KN95",
+      "purifier": "建议中高档"
+    }
   },
+  "forecast_daily": [
+    {
+      "day": "2026-12-28",
+      "pm25": {
+        "avg": 152,
+        "min": 111,
+        "max": 159
+      },
+      "pm10": {
+        "avg": 54,
+        "min": 37,
+        "max": 58
+      }
+    },
+    {
+      "day": "2026-12-29",
+      "pm25": {
+        "avg": 155,
+        "min": 150,
+        "max": 159
+      },
+      "pm10": {
+        "avg": 55,
+        "min": 51,
+        "max": 58
+      }
+    },
+    {
+      "day": "2026-12-30",
+      "pm25": {
+        "avg": 136,
+        "min": 89,
+        "max": 150
+      },
+      "pm10": {
+        "avg": 45,
+        "min": 28,
+        "max": 51
+      }
+    },
+    {
+      "day": "2026-12-31",
+      "pm25": {
+        "avg": 67,
+        "min": 53,
+        "max": 86
+      },
+      "pm10": {
+        "avg": 28,
+        "min": 19,
+        "max": 46
+      }
+    },
+    {
+      "day": "2027-01-01",
+      "pm25": {
+        "avg": 54,
+        "min": 35,
+        "max": 68
+      },
+      "pm10": {
+        "avg": 14,
+        "min": 10,
+        "max": 19
+      }
+    }
+  ],
   "daily_30d": [
     {
       "date": "2026-11-29",
@@ -560,5 +635,6 @@
       "pm25": 166,
       "temp": 6
     }
-  ]
+  ],
+  "badge_svg_url": "https://yhyh0000.github.io/aqi-crawler/badges/xian.svg"
 }

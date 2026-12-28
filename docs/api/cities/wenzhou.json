@@ -2,32 +2,107 @@
   "city": "温州",
   "en": "wenzhou",
   "region": "华东",
-  "update_time_bjt": "2026-12-28 15:33",
+  "update_time_bjt": "2026-12-28 15:42",
   "latest": {
     "city": "温州",
     "en": "wenzhou",
     "region": "华东",
-    "aqi": 91,
-    "level": "良",
-    "level_key": "moderate",
-    "icon": "🟡",
-    "pm25": 91,
-    "pm10": 54,
+    "aqi": 114,
+    "level": "轻度污染",
+    "level_key": "usg",
+    "icon": "🟠",
+    "pm25": 114,
+    "pm10": 70,
     "o3": 32.5,
-    "no2": 13.8,
+    "no2": 21.1,
     "so2": 5.1,
-    "co": 6.4,
+    "co": 7.3,
     "temp": 17,
     "humidity": 72,
     "wind": 2.5,
     "dominant": "pm25",
-    "station_time": "2026-12-28 14:00:00"
+    "station_time": "2026-12-28 15:00:00",
+    "feed_source": "wenzhou",
+    "advice": {
+      "summary": "轻度污染，儿童、老人及呼吸敏感人群应减少长时间户外剧烈运动",
+      "outdoor": "减少剧烈运动",
+      "window": "短时通风",
+      "mask": "敏感人群佩戴",
+      "purifier": "建议开启"
+    }
   },
+  "forecast_daily": [
+    {
+      "day": "2026-12-28",
+      "pm25": {
+        "avg": 73,
+        "min": 64,
+        "max": 86
+      },
+      "pm10": {
+        "avg": 22,
+        "min": 19,
+        "max": 28
+      }
+    },
+    {
+      "day": "2026-12-29",
+      "pm25": {
+        "avg": 80,
+        "min": 68,
+        "max": 89
+      },
+      "pm10": {
+        "avg": 24,
+        "min": 19,
+        "max": 28
+      }
+    },
+    {
+      "day": "2026-12-30",
+      "pm25": {
+        "avg": 124,
+        "min": 89,
+        "max": 157
+      },
+      "pm10": {
+        "avg": 45,
+        "min": 24,
+        "max": 57
+      }
+    },
+    {
+      "day": "2026-12-31",
+      "pm25": {
+        "avg": 134,
+        "min": 86,
+        "max": 159
+      },
+      "pm10": {
+        "avg": 51,
+        "min": 43,
+        "max": 69
+      }
+    },
+    {
+      "day": "2027-01-01",
+      "pm25": {
+        "avg": 109,
+        "min": 68,
+        "max": 154
+      },
+      "pm10": {
+        "avg": 35,
+        "min": 19,
+        "max": 54
+      }
+    }
+  ],
   "daily_30d": [
     {
       "date": "2026-12-28",
-      "aqi": 91,
-      "pm25": 91,
+      "aqi": 114,
+      "pm25": 114,
       "temp": 17
     }
   ],
@@ -38,5 +113,6 @@
       "pm25": 91,
       "temp": 17
     }
-  ]
+  ],
+  "badge_svg_url": "https://yhyh0000.github.io/aqi-crawler/badges/wenzhou.svg"
 }

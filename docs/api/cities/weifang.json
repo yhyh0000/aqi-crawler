@@ -2,7 +2,7 @@
   "city": "潍坊",
   "en": "weifang",
   "region": "华东",
-  "update_time_bjt": "2026-12-28 15:33",
+  "update_time_bjt": "2026-12-28 15:42",
   "latest": {
     "city": "潍坊",
     "en": "weifang",
@@ -21,8 +21,83 @@
     "humidity": 25.1,
     "wind": 2,
     "dominant": "pm25",
-    "station_time": "2026-12-28 14:00:00"
+    "station_time": "2026-12-28 14:00:00",
+    "feed_source": "weifang",
+    "advice": {
+      "summary": "空气质量良好，大多数人群可正常户外运动",
+      "outdoor": "适宜运动",
+      "window": "可适当通风",
+      "mask": "一般无需",
+      "purifier": "敏感人群可选"
+    }
   },
+  "forecast_daily": [
+    {
+      "day": "2026-12-28",
+      "pm25": {
+        "avg": 115,
+        "min": 68,
+        "max": 138
+      },
+      "pm10": {
+        "avg": 38,
+        "min": 20,
+        "max": 46
+      }
+    },
+    {
+      "day": "2026-12-29",
+      "pm25": {
+        "avg": 131,
+        "min": 89,
+        "max": 138
+      },
+      "pm10": {
+        "avg": 44,
+        "min": 28,
+        "max": 46
+      }
+    },
+    {
+      "day": "2026-12-30",
+      "pm25": {
+        "avg": 138,
+        "min": 134,
+        "max": 138
+      },
+      "pm10": {
+        "avg": 46,
+        "min": 46,
+        "max": 46
+      }
+    },
+    {
+      "day": "2026-12-31",
+      "pm25": {
+        "avg": 98,
+        "min": 30,
+        "max": 159
+      },
+      "pm10": {
+        "avg": 37,
+        "min": 11,
+        "max": 58
+      }
+    },
+    {
+      "day": "2027-01-01",
+      "pm25": {
+        "avg": 48,
+        "min": 21,
+        "max": 68
+      },
+      "pm10": {
+        "avg": 14,
+        "min": 10,
+        "max": 19
+      }
+    }
+  ],
   "daily_30d": [
     {
       "date": "2026-12-28",
@@ -38,5 +113,6 @@
       "pm25": 65,
       "temp": 22.6
     }
-  ]
+  ],
+  "badge_svg_url": "https://yhyh0000.github.io/aqi-crawler/badges/weifang.svg"
 }

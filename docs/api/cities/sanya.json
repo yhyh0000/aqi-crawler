@@ -2,7 +2,7 @@
   "city": "三亚",
   "en": "sanya",
   "region": "华南",
-  "update_time_bjt": "2026-12-28 15:33",
+  "update_time_bjt": "2026-12-28 15:42",
   "latest": {
     "city": "三亚",
     "en": "sanya",
@@ -21,8 +21,83 @@
     "humidity": 41,
     "wind": 2.5,
     "dominant": "pm25",
-    "station_time": "2026-12-28 15:00:00"
+    "station_time": "2026-12-28 15:00:00",
+    "feed_source": "sanya",
+    "advice": {
+      "summary": "空气质量良好，大多数人群可正常户外运动",
+      "outdoor": "适宜运动",
+      "window": "可适当通风",
+      "mask": "一般无需",
+      "purifier": "敏感人群可选"
+    }
   },
+  "forecast_daily": [
+    {
+      "day": "2026-12-28",
+      "pm25": {
+        "avg": 82,
+        "min": 68,
+        "max": 89
+      },
+      "pm10": {
+        "avg": 33,
+        "min": 30,
+        "max": 36
+      }
+    },
+    {
+      "day": "2026-12-29",
+      "pm25": {
+        "avg": 68,
+        "min": 50,
+        "max": 79
+      },
+      "pm10": {
+        "avg": 24,
+        "min": 19,
+        "max": 29
+      }
+    },
+    {
+      "day": "2026-12-30",
+      "pm25": {
+        "avg": 53,
+        "min": 42,
+        "max": 68
+      },
+      "pm10": {
+        "avg": 20,
+        "min": 19,
+        "max": 27
+      }
+    },
+    {
+      "day": "2026-12-31",
+      "pm25": {
+        "avg": 35,
+        "min": 25,
+        "max": 52
+      },
+      "pm10": {
+        "avg": 13,
+        "min": 9,
+        "max": 19
+      }
+    },
+    {
+      "day": "2027-01-01",
+      "pm25": {
+        "avg": 61,
+        "min": 29,
+        "max": 89
+      },
+      "pm10": {
+        "avg": 21,
+        "min": 11,
+        "max": 36
+      }
+    }
+  ],
   "daily_30d": [
     {
       "date": "2026-12-28",
@@ -38,5 +113,6 @@
       "pm25": 53,
       "temp": 24
     }
-  ]
+  ],
+  "badge_svg_url": "https://yhyh0000.github.io/aqi-crawler/badges/sanya.svg"
 }

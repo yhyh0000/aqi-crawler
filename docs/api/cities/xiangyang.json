@@ -2,7 +2,7 @@
   "city": "襄阳",
   "en": "xiangyang",
   "region": "华中",
-  "update_time_bjt": "2026-12-28 15:33",
+  "update_time_bjt": "2026-12-28 15:42",
   "latest": {
     "city": "襄阳",
     "en": "xiangyang",
@@ -21,8 +21,83 @@
     "humidity": 100,
     "wind": 2,
     "dominant": "pm25",
-    "station_time": "2026-12-28 14:00:00"
+    "station_time": "2026-12-28 14:00:00",
+    "feed_source": "xiangyang",
+    "advice": {
+      "summary": "轻度污染，儿童、老人及呼吸敏感人群应减少长时间户外剧烈运动",
+      "outdoor": "减少剧烈运动",
+      "window": "短时通风",
+      "mask": "敏感人群佩戴",
+      "purifier": "建议开启"
+    }
   },
+  "forecast_daily": [
+    {
+      "day": "2026-12-28",
+      "pm25": {
+        "avg": 87,
+        "min": 73,
+        "max": 89
+      },
+      "pm10": {
+        "avg": 27,
+        "min": 22,
+        "max": 28
+      }
+    },
+    {
+      "day": "2026-12-29",
+      "pm25": {
+        "avg": 134,
+        "min": 89,
+        "max": 138
+      },
+      "pm10": {
+        "avg": 45,
+        "min": 28,
+        "max": 46
+      }
+    },
+    {
+      "day": "2026-12-30",
+      "pm25": {
+        "avg": 138,
+        "min": 138,
+        "max": 138
+      },
+      "pm10": {
+        "avg": 46,
+        "min": 46,
+        "max": 46
+      }
+    },
+    {
+      "day": "2026-12-31",
+      "pm25": {
+        "avg": 67,
+        "min": 42,
+        "max": 138
+      },
+      "pm10": {
+        "avg": 22,
+        "min": 19,
+        "max": 46
+      }
+    },
+    {
+      "day": "2027-01-01",
+      "pm25": {
+        "avg": 47,
+        "min": 30,
+        "max": 68
+      },
+      "pm10": {
+        "avg": 14,
+        "min": 7,
+        "max": 19
+      }
+    }
+  ],
   "daily_30d": [
     {
       "date": "2026-12-28",
@@ -38,5 +113,6 @@
       "pm25": 117,
       "temp": 14.6
     }
-  ]
+  ],
+  "badge_svg_url": "https://yhyh0000.github.io/aqi-crawler/badges/xiangyang.svg"
 }

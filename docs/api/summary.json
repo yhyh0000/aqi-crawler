@@ -1,5 +1,5 @@
 {
-  "update_time_bjt": "2026-12-28 15:33",
+  "update_time_bjt": "2026-12-28 15:42",
   "total_archive_days": 226,
   "national_trend_30d": [
     {
@@ -265,12 +265,12 @@
     },
     {
       "date": "2026-12-28",
-      "avg_aqi": 89.5,
+      "avg_aqi": 89.1,
       "min_aqi": 30,
       "max_aqi": 194,
-      "good_rate": 76.1,
-      "polluted_count": 17,
-      "city_count": 71
+      "good_rate": 75.0,
+      "polluted_count": 18,
+      "city_count": 72
     }
   ],
   "cleanest_top10_30d": [
@@ -303,6 +303,13 @@
       "days": 30
     },
     {
+      "city": "保定",
+      "en": "baoding",
+      "region": "华北",
+      "avg_aqi": 51.0,
+      "days": 1
+    },
+    {
       "city": "昆明",
       "en": "kunming",
       "region": "西南",
@@ -310,10 +317,17 @@
       "days": 30
     },
     {
-      "city": "保定",
-      "en": "baoding",
+      "city": "邯郸",
+      "en": "handan",
       "region": "华北",
-      "avg_aqi": 52.0,
+      "avg_aqi": 53.0,
+      "days": 1
+    },
+    {
+      "city": "广州",
+      "en": "guangzhou",
+      "region": "华南",
+      "avg_aqi": 53.0,
       "days": 1
     },
     {
@@ -329,20 +343,6 @@
       "region": "西北",
       "avg_aqi": 53.0,
       "days": 1
-    },
-    {
-      "city": "香港",
-      "en": "hongkong",
-      "region": "港澳台",
-      "avg_aqi": 55.1,
-      "days": 30
-    },
-    {
-      "city": "海口",
-      "en": "haikou",
-      "region": "华南",
-      "avg_aqi": 55.2,
-      "days": 30
     }
   ],
   "most_polluted_top10_30d": [

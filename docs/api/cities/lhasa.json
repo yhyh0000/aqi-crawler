@@ -2,7 +2,7 @@
   "city": "拉萨",
   "en": "lhasa",
   "region": "西南",
-  "update_time_bjt": "2026-12-28 15:33",
+  "update_time_bjt": "2026-12-28 15:42",
   "latest": {
     "city": "拉萨",
     "en": "lhasa",
@@ -21,8 +21,83 @@
     "humidity": 10,
     "wind": 6.6,
     "dominant": "o3",
-    "station_time": "2026-12-28 15:00:00"
+    "station_time": "2026-12-28 15:00:00",
+    "feed_source": "lhasa",
+    "advice": {
+      "summary": "空气清新，非常适宜各类户外活动与开窗通风",
+      "outdoor": "非常适宜",
+      "window": "建议开窗",
+      "mask": "无需佩戴",
+      "purifier": "无需开启"
+    }
   },
+  "forecast_daily": [
+    {
+      "day": "2026-12-28",
+      "pm25": {
+        "avg": 15,
+        "min": 13,
+        "max": 21
+      },
+      "pm10": {
+        "avg": 1,
+        "min": 1,
+        "max": 1
+      }
+    },
+    {
+      "day": "2026-12-29",
+      "pm25": {
+        "avg": 19,
+        "min": 13,
+        "max": 21
+      },
+      "pm10": {
+        "avg": 1,
+        "min": 1,
+        "max": 1
+      }
+    },
+    {
+      "day": "2026-12-30",
+      "pm25": {
+        "avg": 18,
+        "min": 13,
+        "max": 21
+      },
+      "pm10": {
+        "avg": 4,
+        "min": 1,
+        "max": 7
+      }
+    },
+    {
+      "day": "2026-12-31",
+      "pm25": {
+        "avg": 13,
+        "min": 13,
+        "max": 13
+      },
+      "pm10": {
+        "avg": 1,
+        "min": 1,
+        "max": 1
+      }
+    },
+    {
+      "day": "2027-01-01",
+      "pm25": {
+        "avg": 8,
+        "min": 1,
+        "max": 14
+      },
+      "pm10": {
+        "avg": 1,
+        "min": 1,
+        "max": 1
+      }
+    }
+  ],
   "daily_30d": [
     {
       "date": "2026-11-29",
@@ -560,5 +635,6 @@
       "pm25": 13,
       "temp": 12
     }
-  ]
+  ],
+  "badge_svg_url": "https://yhyh0000.github.io/aqi-crawler/badges/lhasa.svg"
 }

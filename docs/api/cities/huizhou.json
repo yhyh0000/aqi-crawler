@@ -2,7 +2,7 @@
   "city": "惠州",
   "en": "huizhou",
   "region": "华南",
-  "update_time_bjt": "2026-12-28 15:33",
+  "update_time_bjt": "2026-12-28 15:42",
   "latest": {
     "city": "惠州",
     "en": "huizhou",
@@ -21,8 +21,83 @@
     "humidity": 51.3,
     "wind": 2,
     "dominant": "pm25",
-    "station_time": "2026-12-28 14:00:00"
+    "station_time": "2026-12-28 14:00:00",
+    "feed_source": "huizhou",
+    "advice": {
+      "summary": "空气质量良好，大多数人群可正常户外运动",
+      "outdoor": "适宜运动",
+      "window": "可适当通风",
+      "mask": "一般无需",
+      "purifier": "敏感人群可选"
+    }
   },
+  "forecast_daily": [
+    {
+      "day": "2026-12-28",
+      "pm25": {
+        "avg": 74,
+        "min": 68,
+        "max": 85
+      },
+      "pm10": {
+        "avg": 25,
+        "min": 19,
+        "max": 28
+      }
+    },
+    {
+      "day": "2026-12-29",
+      "pm25": {
+        "avg": 86,
+        "min": 68,
+        "max": 89
+      },
+      "pm10": {
+        "avg": 28,
+        "min": 28,
+        "max": 28
+      }
+    },
+    {
+      "day": "2026-12-30",
+      "pm25": {
+        "avg": 84,
+        "min": 68,
+        "max": 89
+      },
+      "pm10": {
+        "avg": 34,
+        "min": 28,
+        "max": 43
+      }
+    },
+    {
+      "day": "2026-12-31",
+      "pm25": {
+        "avg": 148,
+        "min": 103,
+        "max": 164
+      },
+      "pm10": {
+        "avg": 56,
+        "min": 34,
+        "max": 66
+      }
+    },
+    {
+      "day": "2027-01-01",
+      "pm25": {
+        "avg": 140,
+        "min": 138,
+        "max": 159
+      },
+      "pm10": {
+        "avg": 47,
+        "min": 46,
+        "max": 58
+      }
+    }
+  ],
   "daily_30d": [
     {
       "date": "2026-12-28",
@@ -38,5 +113,6 @@
       "pm25": 74,
       "temp": 16.7
     }
-  ]
+  ],
+  "badge_svg_url": "https://yhyh0000.github.io/aqi-crawler/badges/huizhou.svg"
 }

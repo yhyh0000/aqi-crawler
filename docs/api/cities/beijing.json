@@ -2,7 +2,7 @@
   "city": "北京",
   "en": "beijing",
   "region": "华北",
-  "update_time_bjt": "2026-12-28 15:33",
+  "update_time_bjt": "2026-12-28 15:42",
   "latest": {
     "city": "北京",
     "en": "beijing",
@@ -21,8 +21,83 @@
     "humidity": 20,
     "wind": 1.5,
     "dominant": "pm25",
-    "station_time": "2026-12-28 15:00:00"
+    "station_time": "2026-12-28 15:00:00",
+    "feed_source": "beijing",
+    "advice": {
+      "summary": "空气清新，非常适宜各类户外活动与开窗通风",
+      "outdoor": "非常适宜",
+      "window": "建议开窗",
+      "mask": "无需佩戴",
+      "purifier": "无需开启"
+    }
   },
+  "forecast_daily": [
+    {
+      "day": "2026-12-28",
+      "pm25": {
+        "avg": 129,
+        "min": 89,
+        "max": 158
+      },
+      "pm10": {
+        "avg": 44,
+        "min": 28,
+        "max": 58
+      }
+    },
+    {
+      "day": "2026-12-29",
+      "pm25": {
+        "avg": 166,
+        "min": 155,
+        "max": 174
+      },
+      "pm10": {
+        "avg": 67,
+        "min": 55,
+        "max": 73
+      }
+    },
+    {
+      "day": "2026-12-30",
+      "pm25": {
+        "avg": 177,
+        "min": 166,
+        "max": 189
+      },
+      "pm10": {
+        "avg": 76,
+        "min": 72,
+        "max": 87
+      }
+    },
+    {
+      "day": "2026-12-31",
+      "pm25": {
+        "avg": 53,
+        "min": 13,
+        "max": 168
+      },
+      "pm10": {
+        "avg": 16,
+        "min": 1,
+        "max": 67
+      }
+    },
+    {
+      "day": "2027-01-01",
+      "pm25": {
+        "avg": 72,
+        "min": 32,
+        "max": 89
+      },
+      "pm10": {
+        "avg": 21,
+        "min": 7,
+        "max": 28
+      }
+    }
+  ],
   "daily_30d": [
     {
       "date": "2026-11-29",
@@ -560,5 +635,6 @@
       "pm25": 42,
       "temp": 5
     }
-  ]
+  ],
+  "badge_svg_url": "https://yhyh0000.github.io/aqi-crawler/badges/beijing.svg"
 }

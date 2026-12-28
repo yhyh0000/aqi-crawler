@@ -2,7 +2,7 @@
   "city": "珠海",
   "en": "zhuhai",
   "region": "华南",
-  "update_time_bjt": "2026-12-28 15:33",
+  "update_time_bjt": "2026-12-28 15:42",
   "latest": {
     "city": "珠海",
     "en": "zhuhai",
@@ -21,8 +21,83 @@
     "humidity": 51,
     "wind": 5.1,
     "dominant": "pm25",
-    "station_time": "2026-12-28 14:00:00"
+    "station_time": "2026-12-28 14:00:00",
+    "feed_source": "zhuhai",
+    "advice": {
+      "summary": "空气质量良好，大多数人群可正常户外运动",
+      "outdoor": "适宜运动",
+      "window": "可适当通风",
+      "mask": "一般无需",
+      "purifier": "敏感人群可选"
+    }
   },
+  "forecast_daily": [
+    {
+      "day": "2026-12-28",
+      "pm25": {
+        "avg": 108,
+        "min": 72,
+        "max": 129
+      },
+      "pm10": {
+        "avg": 44,
+        "min": 22,
+        "max": 46
+      }
+    },
+    {
+      "day": "2026-12-29",
+      "pm25": {
+        "avg": 124,
+        "min": 93,
+        "max": 138
+      },
+      "pm10": {
+        "avg": 49,
+        "min": 46,
+        "max": 54
+      }
+    },
+    {
+      "day": "2026-12-30",
+      "pm25": {
+        "avg": 120,
+        "min": 89,
+        "max": 160
+      },
+      "pm10": {
+        "avg": 50,
+        "min": 46,
+        "max": 63
+      }
+    },
+    {
+      "day": "2026-12-31",
+      "pm25": {
+        "avg": 190,
+        "min": 168,
+        "max": 252
+      },
+      "pm10": {
+        "avg": 83,
+        "min": 19,
+        "max": 123
+      }
+    },
+    {
+      "day": "2027-01-01",
+      "pm25": {
+        "avg": 153,
+        "min": 138,
+        "max": 176
+      },
+      "pm10": {
+        "avg": 60,
+        "min": 50,
+        "max": 93
+      }
+    }
+  ],
   "daily_30d": [
     {
       "date": "2026-12-28",
@@ -38,5 +113,6 @@
       "pm25": 91,
       "temp": 16
     }
-  ]
+  ],
+  "badge_svg_url": "https://yhyh0000.github.io/aqi-crawler/badges/zhuhai.svg"
 }

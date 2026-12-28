@@ -2,7 +2,7 @@
   "city": "扬州",
   "en": "yangzhou",
   "region": "华东",
-  "update_time_bjt": "2026-12-28 15:33",
+  "update_time_bjt": "2026-12-28 15:42",
   "latest": {
     "city": "扬州",
     "en": "yangzhou",
@@ -21,8 +21,83 @@
     "humidity": 29,
     "wind": 2.5,
     "dominant": "pm25",
-    "station_time": "2026-12-28 14:00:00"
+    "station_time": "2026-12-28 14:00:00",
+    "feed_source": "yangzhou",
+    "advice": {
+      "summary": "空气质量良好，大多数人群可正常户外运动",
+      "outdoor": "适宜运动",
+      "window": "可适当通风",
+      "mask": "一般无需",
+      "purifier": "敏感人群可选"
+    }
   },
+  "forecast_daily": [
+    {
+      "day": "2026-12-28",
+      "pm25": {
+        "avg": 138,
+        "min": 129,
+        "max": 138
+      },
+      "pm10": {
+        "avg": 46,
+        "min": 43,
+        "max": 46
+      }
+    },
+    {
+      "day": "2026-12-29",
+      "pm25": {
+        "avg": 149,
+        "min": 138,
+        "max": 159
+      },
+      "pm10": {
+        "avg": 52,
+        "min": 46,
+        "max": 58
+      }
+    },
+    {
+      "day": "2026-12-30",
+      "pm25": {
+        "avg": 208,
+        "min": 138,
+        "max": 252
+      },
+      "pm10": {
+        "avg": 95,
+        "min": 46,
+        "max": 123
+      }
+    },
+    {
+      "day": "2026-12-31",
+      "pm25": {
+        "avg": 157,
+        "min": 140,
+        "max": 174
+      },
+      "pm10": {
+        "avg": 59,
+        "min": 47,
+        "max": 73
+      }
+    },
+    {
+      "day": "2027-01-01",
+      "pm25": {
+        "avg": 65,
+        "min": 40,
+        "max": 115
+      },
+      "pm10": {
+        "avg": 18,
+        "min": 7,
+        "max": 41
+      }
+    }
+  ],
   "daily_30d": [
     {
       "date": "2026-12-28",
@@ -38,5 +113,6 @@
       "pm25": 70,
       "temp": 11
     }
-  ]
+  ],
+  "badge_svg_url": "https://yhyh0000.github.io/aqi-crawler/badges/yangzhou.svg"
 }

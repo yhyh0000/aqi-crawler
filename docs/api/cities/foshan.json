@@ -2,7 +2,7 @@
   "city": "佛山",
   "en": "foshan",
   "region": "华南",
-  "update_time_bjt": "2026-12-28 15:33",
+  "update_time_bjt": "2026-12-28 15:42",
   "latest": {
     "city": "佛山",
     "en": "foshan",
@@ -21,8 +21,83 @@
     "humidity": 21,
     "wind": 0.5,
     "dominant": "pm25",
-    "station_time": "2026-12-28 14:00:00"
+    "station_time": "2026-12-28 14:00:00",
+    "feed_source": "foshan",
+    "advice": {
+      "summary": "空气质量良好，大多数人群可正常户外运动",
+      "outdoor": "适宜运动",
+      "window": "可适当通风",
+      "mask": "一般无需",
+      "purifier": "敏感人群可选"
+    }
   },
+  "forecast_daily": [
+    {
+      "day": "2026-12-28",
+      "pm25": {
+        "avg": 112,
+        "min": 89,
+        "max": 138
+      },
+      "pm10": {
+        "avg": 38,
+        "min": 28,
+        "max": 46
+      }
+    },
+    {
+      "day": "2026-12-29",
+      "pm25": {
+        "avg": 147,
+        "min": 138,
+        "max": 159
+      },
+      "pm10": {
+        "avg": 52,
+        "min": 46,
+        "max": 58
+      }
+    },
+    {
+      "day": "2026-12-30",
+      "pm25": {
+        "avg": 147,
+        "min": 138,
+        "max": 159
+      },
+      "pm10": {
+        "avg": 54,
+        "min": 46,
+        "max": 58
+      }
+    },
+    {
+      "day": "2026-12-31",
+      "pm25": {
+        "avg": 206,
+        "min": 152,
+        "max": 252
+      },
+      "pm10": {
+        "avg": 93,
+        "min": 58,
+        "max": 123
+      }
+    },
+    {
+      "day": "2027-01-01",
+      "pm25": {
+        "avg": 146,
+        "min": 138,
+        "max": 169
+      },
+      "pm10": {
+        "avg": 51,
+        "min": 46,
+        "max": 68
+      }
+    }
+  ],
   "daily_30d": [
     {
       "date": "2026-12-28",
@@ -38,5 +113,6 @@
       "pm25": 68,
       "temp": 17
     }
-  ]
+  ],
+  "badge_svg_url": "https://yhyh0000.github.io/aqi-crawler/badges/foshan.svg"
 }

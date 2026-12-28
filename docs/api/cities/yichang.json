@@ -2,7 +2,7 @@
   "city": "宜昌",
   "en": "yichang",
   "region": "华中",
-  "update_time_bjt": "2026-12-28 15:33",
+  "update_time_bjt": "2026-12-28 15:42",
   "latest": {
     "city": "宜昌",
     "en": "yichang",
@@ -21,8 +21,83 @@
     "humidity": 80.1,
     "wind": 1,
     "dominant": "pm25",
-    "station_time": "2026-12-28 14:00:00"
+    "station_time": "2026-12-28 14:00:00",
+    "feed_source": "yichang",
+    "advice": {
+      "summary": "中度污染，外出建议佩戴防护口罩，尽量转为室内活动",
+      "outdoor": "不建议户外",
+      "window": "尽量关闭",
+      "mask": "建议佩戴 KN95",
+      "purifier": "建议中高档"
+    }
   },
+  "forecast_daily": [
+    {
+      "day": "2026-12-28",
+      "pm25": {
+        "avg": 83,
+        "min": 72,
+        "max": 89
+      },
+      "pm10": {
+        "avg": 25,
+        "min": 21,
+        "max": 28
+      }
+    },
+    {
+      "day": "2026-12-29",
+      "pm25": {
+        "avg": 97,
+        "min": 89,
+        "max": 138
+      },
+      "pm10": {
+        "avg": 31,
+        "min": 28,
+        "max": 46
+      }
+    },
+    {
+      "day": "2026-12-30",
+      "pm25": {
+        "avg": 133,
+        "min": 104,
+        "max": 138
+      },
+      "pm10": {
+        "avg": 45,
+        "min": 40,
+        "max": 46
+      }
+    },
+    {
+      "day": "2026-12-31",
+      "pm25": {
+        "avg": 91,
+        "min": 65,
+        "max": 138
+      },
+      "pm10": {
+        "avg": 29,
+        "min": 19,
+        "max": 46
+      }
+    },
+    {
+      "day": "2027-01-01",
+      "pm25": {
+        "avg": 35,
+        "min": 26,
+        "max": 59
+      },
+      "pm10": {
+        "avg": 9,
+        "min": 5,
+        "max": 17
+      }
+    }
+  ],
   "daily_30d": [
     {
       "date": "2026-12-28",
@@ -38,5 +113,6 @@
       "pm25": 151,
       "temp": 15.2
     }
-  ]
+  ],
+  "badge_svg_url": "https://yhyh0000.github.io/aqi-crawler/badges/yichang.svg"
 }

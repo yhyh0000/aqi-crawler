@@ -2,7 +2,7 @@
   "city": "南京",
   "en": "nanjing",
   "region": "华东",
-  "update_time_bjt": "2026-12-28 15:33",
+  "update_time_bjt": "2026-12-28 15:42",
   "latest": {
     "city": "南京",
     "en": "nanjing",
@@ -21,8 +21,83 @@
     "humidity": 29,
     "wind": 2.5,
     "dominant": "pm25",
-    "station_time": "2026-12-28 14:00:00"
+    "station_time": "2026-12-28 14:00:00",
+    "feed_source": "nanjing",
+    "advice": {
+      "summary": "空气质量良好，大多数人群可正常户外运动",
+      "outdoor": "适宜运动",
+      "window": "可适当通风",
+      "mask": "一般无需",
+      "purifier": "敏感人群可选"
+    }
   },
+  "forecast_daily": [
+    {
+      "day": "2026-12-28",
+      "pm25": {
+        "avg": 132,
+        "min": 89,
+        "max": 138
+      },
+      "pm10": {
+        "avg": 44,
+        "min": 28,
+        "max": 46
+      }
+    },
+    {
+      "day": "2026-12-29",
+      "pm25": {
+        "avg": 152,
+        "min": 138,
+        "max": 159
+      },
+      "pm10": {
+        "avg": 53,
+        "min": 46,
+        "max": 58
+      }
+    },
+    {
+      "day": "2026-12-30",
+      "pm25": {
+        "avg": 151,
+        "min": 138,
+        "max": 164
+      },
+      "pm10": {
+        "avg": 54,
+        "min": 46,
+        "max": 63
+      }
+    },
+    {
+      "day": "2026-12-31",
+      "pm25": {
+        "avg": 158,
+        "min": 151,
+        "max": 159
+      },
+      "pm10": {
+        "avg": 57,
+        "min": 51,
+        "max": 58
+      }
+    },
+    {
+      "day": "2027-01-01",
+      "pm25": {
+        "avg": 80,
+        "min": 42,
+        "max": 155
+      },
+      "pm10": {
+        "avg": 24,
+        "min": 10,
+        "max": 55
+      }
+    }
+  ],
   "daily_30d": [
     {
       "date": "2026-11-29",
@@ -560,5 +635,6 @@
       "pm25": 85,
       "temp": 11
     }
-  ]
+  ],
+  "badge_svg_url": "https://yhyh0000.github.io/aqi-crawler/badges/nanjing.svg"
 }

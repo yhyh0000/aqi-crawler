@@ -2,27 +2,102 @@
   "city": "呼和浩特",
   "en": "hohhot",
   "region": "华北",
-  "update_time_bjt": "2026-12-28 15:33",
+  "update_time_bjt": "2026-12-28 15:42",
   "latest": {
     "city": "呼和浩特",
     "en": "hohhot",
     "region": "华北",
-    "aqi": 132,
+    "aqi": 124,
     "level": "轻度污染",
     "level_key": "usg",
     "icon": "🟠",
-    "pm25": 132,
-    "pm10": 68,
-    "o3": 22.8,
+    "pm25": 124,
+    "pm10": 69,
+    "o3": 23.6,
     "no2": 6,
-    "so2": 4.6,
+    "so2": 4.1,
     "co": 4.6,
-    "temp": -9,
-    "humidity": 61,
+    "temp": -8,
+    "humidity": 62,
     "wind": 1.5,
     "dominant": "pm25",
-    "station_time": "2026-12-28 14:00:00"
+    "station_time": "2026-12-28 15:00:00",
+    "feed_source": "hohhot",
+    "advice": {
+      "summary": "轻度污染，儿童、老人及呼吸敏感人群应减少长时间户外剧烈运动",
+      "outdoor": "减少剧烈运动",
+      "window": "短时通风",
+      "mask": "敏感人群佩戴",
+      "purifier": "建议开启"
+    }
   },
+  "forecast_daily": [
+    {
+      "day": "2026-12-28",
+      "pm25": {
+        "avg": 68,
+        "min": 68,
+        "max": 68
+      },
+      "pm10": {
+        "avg": 19,
+        "min": 19,
+        "max": 19
+      }
+    },
+    {
+      "day": "2026-12-29",
+      "pm25": {
+        "avg": 68,
+        "min": 68,
+        "max": 68
+      },
+      "pm10": {
+        "avg": 19,
+        "min": 19,
+        "max": 19
+      }
+    },
+    {
+      "day": "2026-12-30",
+      "pm25": {
+        "avg": 55,
+        "min": 22,
+        "max": 68
+      },
+      "pm10": {
+        "avg": 14,
+        "min": 2,
+        "max": 19
+      }
+    },
+    {
+      "day": "2026-12-31",
+      "pm25": {
+        "avg": 3,
+        "min": 1,
+        "max": 19
+      },
+      "pm10": {
+        "avg": 1,
+        "min": 1,
+        "max": 2
+      }
+    },
+    {
+      "day": "2027-01-01",
+      "pm25": {
+        "avg": 19,
+        "min": 5,
+        "max": 41
+      },
+      "pm10": {
+        "avg": 2,
+        "min": 1,
+        "max": 10
+      }
+    }
+  ],
   "daily_30d": [
     {
       "date": "2026-11-29",
@@ -200,9 +275,9 @@
     },
     {
       "date": "2026-12-28",
-      "aqi": 132,
-      "pm25": 132,
-      "temp": -9
+      "aqi": 124,
+      "pm25": 124,
+      "temp": -8
     }
   ],
   "hourly_recent": [
@@ -560,5 +635,6 @@
       "pm25": 132,
       "temp": -9
     }
-  ]
+  ],
+  "badge_svg_url": "https://yhyh0000.github.io/aqi-crawler/badges/hohhot.svg"
 }

@@ -2,7 +2,7 @@
   "city": "长春",
   "en": "changchun",
   "region": "东北",
-  "update_time_bjt": "2026-12-28 15:33",
+  "update_time_bjt": "2026-12-28 15:42",
   "latest": {
     "city": "长春",
     "en": "changchun",
@@ -21,8 +21,83 @@
     "humidity": 48,
     "wind": 3.6,
     "dominant": "pm25",
-    "station_time": "2026-12-28 15:00:00"
+    "station_time": "2026-12-28 15:00:00",
+    "feed_source": "changchun",
+    "advice": {
+      "summary": "空气质量良好，大多数人群可正常户外运动",
+      "outdoor": "适宜运动",
+      "window": "可适当通风",
+      "mask": "一般无需",
+      "purifier": "敏感人群可选"
+    }
   },
+  "forecast_daily": [
+    {
+      "day": "2026-12-28",
+      "pm25": {
+        "avg": 70,
+        "min": 30,
+        "max": 79
+      },
+      "pm10": {
+        "avg": 20,
+        "min": 7,
+        "max": 24
+      }
+    },
+    {
+      "day": "2026-12-29",
+      "pm25": {
+        "avg": 72,
+        "min": 68,
+        "max": 89
+      },
+      "pm10": {
+        "avg": 21,
+        "min": 19,
+        "max": 28
+      }
+    },
+    {
+      "day": "2026-12-30",
+      "pm25": {
+        "avg": 89,
+        "min": 78,
+        "max": 89
+      },
+      "pm10": {
+        "avg": 28,
+        "min": 24,
+        "max": 28
+      }
+    },
+    {
+      "day": "2026-12-31",
+      "pm25": {
+        "avg": 40,
+        "min": 18,
+        "max": 81
+      },
+      "pm10": {
+        "avg": 9,
+        "min": 1,
+        "max": 25
+      }
+    },
+    {
+      "day": "2027-01-01",
+      "pm25": {
+        "avg": 49,
+        "min": 13,
+        "max": 68
+      },
+      "pm10": {
+        "avg": 13,
+        "min": 1,
+        "max": 19
+      }
+    }
+  ],
   "daily_30d": [
     {
       "date": "2026-11-29",
@@ -560,5 +635,6 @@
       "pm25": 63,
       "temp": -8
     }
-  ]
+  ],
+  "badge_svg_url": "https://yhyh0000.github.io/aqi-crawler/badges/changchun.svg"
 }

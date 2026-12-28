@@ -2,7 +2,7 @@
   "city": "成都",
   "en": "chengdu",
   "region": "西南",
-  "update_time_bjt": "2026-12-28 15:33",
+  "update_time_bjt": "2026-12-28 15:42",
   "latest": {
     "city": "成都",
     "en": "chengdu",
@@ -21,8 +21,83 @@
     "humidity": 49,
     "wind": 0.5,
     "dominant": "pm25",
-    "station_time": "2026-12-28 15:00:00"
+    "station_time": "2026-12-28 15:00:00",
+    "feed_source": "chengdu",
+    "advice": {
+      "summary": "中度污染，外出建议佩戴防护口罩，尽量转为室内活动",
+      "outdoor": "不建议户外",
+      "window": "尽量关闭",
+      "mask": "建议佩戴 KN95",
+      "purifier": "建议中高档"
+    }
   },
+  "forecast_daily": [
+    {
+      "day": "2026-12-28",
+      "pm25": {
+        "avg": 134,
+        "min": 89,
+        "max": 138
+      },
+      "pm10": {
+        "avg": 45,
+        "min": 28,
+        "max": 46
+      }
+    },
+    {
+      "day": "2026-12-29",
+      "pm25": {
+        "avg": 138,
+        "min": 138,
+        "max": 138
+      },
+      "pm10": {
+        "avg": 46,
+        "min": 46,
+        "max": 46
+      }
+    },
+    {
+      "day": "2026-12-30",
+      "pm25": {
+        "avg": 154,
+        "min": 140,
+        "max": 174
+      },
+      "pm10": {
+        "avg": 55,
+        "min": 47,
+        "max": 73
+      }
+    },
+    {
+      "day": "2026-12-31",
+      "pm25": {
+        "avg": 116,
+        "min": 68,
+        "max": 159
+      },
+      "pm10": {
+        "avg": 38,
+        "min": 19,
+        "max": 58
+      }
+    },
+    {
+      "day": "2027-01-01",
+      "pm25": {
+        "avg": 81,
+        "min": 68,
+        "max": 89
+      },
+      "pm10": {
+        "avg": 25,
+        "min": 19,
+        "max": 28
+      }
+    }
+  ],
   "daily_30d": [
     {
       "date": "2026-11-29",
@@ -548,5 +623,6 @@
       "pm25": 158,
       "temp": 10
     }
-  ]
+  ],
+  "badge_svg_url": "https://yhyh0000.github.io/aqi-crawler/badges/chengdu.svg"
 }

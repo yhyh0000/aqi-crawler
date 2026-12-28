@@ -2,7 +2,7 @@
   "city": "兰州",
   "en": "lanzhou",
   "region": "西北",
-  "update_time_bjt": "2026-12-28 15:33",
+  "update_time_bjt": "2026-12-28 15:42",
   "latest": {
     "city": "兰州",
     "en": "lanzhou",
@@ -21,8 +21,83 @@
     "humidity": 33,
     "wind": 0.5,
     "dominant": "pm25",
-    "station_time": "2026-12-28 15:00:00"
+    "station_time": "2026-12-28 15:00:00",
+    "feed_source": "lanzhou",
+    "advice": {
+      "summary": "中度污染，外出建议佩戴防护口罩，尽量转为室内活动",
+      "outdoor": "不建议户外",
+      "window": "尽量关闭",
+      "mask": "建议佩戴 KN95",
+      "purifier": "建议中高档"
+    }
   },
+  "forecast_daily": [
+    {
+      "day": "2026-12-28",
+      "pm25": {
+        "avg": 88,
+        "min": 68,
+        "max": 138
+      },
+      "pm10": {
+        "avg": 27,
+        "min": 19,
+        "max": 46
+      }
+    },
+    {
+      "day": "2026-12-29",
+      "pm25": {
+        "avg": 80,
+        "min": 68,
+        "max": 89
+      },
+      "pm10": {
+        "avg": 24,
+        "min": 19,
+        "max": 28
+      }
+    },
+    {
+      "day": "2026-12-30",
+      "pm25": {
+        "avg": 65,
+        "min": 21,
+        "max": 89
+      },
+      "pm10": {
+        "avg": 20,
+        "min": 1,
+        "max": 28
+      }
+    },
+    {
+      "day": "2026-12-31",
+      "pm25": {
+        "avg": 50,
+        "min": 28,
+        "max": 70
+      },
+      "pm10": {
+        "avg": 15,
+        "min": 4,
+        "max": 28
+      }
+    },
+    {
+      "day": "2027-01-01",
+      "pm25": {
+        "avg": 61,
+        "min": 41,
+        "max": 68
+      },
+      "pm10": {
+        "avg": 16,
+        "min": 10,
+        "max": 19
+      }
+    }
+  ],
   "daily_30d": [
     {
       "date": "2026-11-29",
@@ -560,5 +635,6 @@
       "pm25": 179,
       "temp": -2
     }
-  ]
+  ],
+  "badge_svg_url": "https://yhyh0000.github.io/aqi-crawler/badges/lanzhou.svg"
 }

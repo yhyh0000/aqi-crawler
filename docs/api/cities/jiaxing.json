@@ -2,7 +2,7 @@
   "city": "嘉兴",
   "en": "jiaxing",
   "region": "华东",
-  "update_time_bjt": "2026-12-28 15:33",
+  "update_time_bjt": "2026-12-28 15:42",
   "latest": {
     "city": "嘉兴",
     "en": "jiaxing",
@@ -21,8 +21,83 @@
     "humidity": 22,
     "wind": 1,
     "dominant": "pm25",
-    "station_time": "2026-12-28 14:00:00"
+    "station_time": "2026-12-28 14:00:00",
+    "feed_source": "jiaxing",
+    "advice": {
+      "summary": "空气质量良好，大多数人群可正常户外运动",
+      "outdoor": "适宜运动",
+      "window": "可适当通风",
+      "mask": "一般无需",
+      "purifier": "敏感人群可选"
+    }
   },
+  "forecast_daily": [
+    {
+      "day": "2026-12-28",
+      "pm25": {
+        "avg": 134,
+        "min": 89,
+        "max": 161
+      },
+      "pm10": {
+        "avg": 45,
+        "min": 26,
+        "max": 61
+      }
+    },
+    {
+      "day": "2026-12-29",
+      "pm25": {
+        "avg": 179,
+        "min": 138,
+        "max": 218
+      },
+      "pm10": {
+        "avg": 79,
+        "min": 50,
+        "max": 106
+      }
+    },
+    {
+      "day": "2026-12-30",
+      "pm25": {
+        "avg": 171,
+        "min": 138,
+        "max": 234
+      },
+      "pm10": {
+        "avg": 71,
+        "min": 46,
+        "max": 114
+      }
+    },
+    {
+      "day": "2026-12-31",
+      "pm25": {
+        "avg": 172,
+        "min": 151,
+        "max": 196
+      },
+      "pm10": {
+        "avg": 71,
+        "min": 51,
+        "max": 93
+      }
+    },
+    {
+      "day": "2027-01-01",
+      "pm25": {
+        "avg": 83,
+        "min": 68,
+        "max": 156
+      },
+      "pm10": {
+        "avg": 28,
+        "min": 19,
+        "max": 58
+      }
+    }
+  ],
   "daily_30d": [
     {
       "date": "2026-12-28",
@@ -38,5 +113,6 @@
       "pm25": 72,
       "temp": 12
     }
-  ]
+  ],
+  "badge_svg_url": "https://yhyh0000.github.io/aqi-crawler/badges/jiaxing.svg"
 }

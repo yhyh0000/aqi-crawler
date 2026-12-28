@@ -2,7 +2,7 @@
   "city": "常州",
   "en": "changzhou",
   "region": "华东",
-  "update_time_bjt": "2026-12-28 15:33",
+  "update_time_bjt": "2026-12-28 15:42",
   "latest": {
     "city": "常州",
     "en": "changzhou",
@@ -21,8 +21,83 @@
     "humidity": 93,
     "wind": 0.5,
     "dominant": "pm25",
-    "station_time": "2026-12-28 14:00:00"
+    "station_time": "2026-12-28 14:00:00",
+    "feed_source": "changzhou",
+    "advice": {
+      "summary": "空气质量良好，大多数人群可正常户外运动",
+      "outdoor": "适宜运动",
+      "window": "可适当通风",
+      "mask": "一般无需",
+      "purifier": "敏感人群可选"
+    }
   },
+  "forecast_daily": [
+    {
+      "day": "2026-12-28",
+      "pm25": {
+        "avg": 116,
+        "min": 89,
+        "max": 138
+      },
+      "pm10": {
+        "avg": 38,
+        "min": 28,
+        "max": 46
+      }
+    },
+    {
+      "day": "2026-12-29",
+      "pm25": {
+        "avg": 156,
+        "min": 138,
+        "max": 174
+      },
+      "pm10": {
+        "avg": 59,
+        "min": 46,
+        "max": 73
+      }
+    },
+    {
+      "day": "2026-12-30",
+      "pm25": {
+        "avg": 204,
+        "min": 151,
+        "max": 252
+      },
+      "pm10": {
+        "avg": 91,
+        "min": 51,
+        "max": 123
+      }
+    },
+    {
+      "day": "2026-12-31",
+      "pm25": {
+        "avg": 163,
+        "min": 138,
+        "max": 174
+      },
+      "pm10": {
+        "avg": 63,
+        "min": 46,
+        "max": 73
+      }
+    },
+    {
+      "day": "2027-01-01",
+      "pm25": {
+        "avg": 66,
+        "min": 42,
+        "max": 120
+      },
+      "pm10": {
+        "avg": 19,
+        "min": 10,
+        "max": 46
+      }
+    }
+  ],
   "daily_30d": [
     {
       "date": "2026-12-28",
@@ -38,5 +113,6 @@
       "pm25": 87,
       "temp": 12
     }
-  ]
+  ],
+  "badge_svg_url": "https://yhyh0000.github.io/aqi-crawler/badges/changzhou.svg"
 }

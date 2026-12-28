@@ -2,7 +2,7 @@
   "city": "济南",
   "en": "jinan",
   "region": "华东",
-  "update_time_bjt": "2026-12-28 15:33",
+  "update_time_bjt": "2026-12-28 15:42",
   "latest": {
     "city": "济南",
     "en": "jinan",
@@ -12,17 +12,92 @@
     "level_key": "moderate",
     "icon": "🟡",
     "pm25": 87,
-    "pm10": 59,
-    "o3": 20.4,
-    "no2": 17.9,
-    "so2": 7.6,
+    "pm10": 61,
+    "o3": 22.4,
+    "no2": 17,
+    "so2": 9.2,
     "co": 0.1,
     "temp": 0,
     "humidity": 43,
     "wind": 7.7,
     "dominant": "pm25",
-    "station_time": "2026-12-28 14:00:00"
+    "station_time": "2026-12-28 15:00:00",
+    "feed_source": "jinan",
+    "advice": {
+      "summary": "空气质量良好，大多数人群可正常户外运动",
+      "outdoor": "适宜运动",
+      "window": "可适当通风",
+      "mask": "一般无需",
+      "purifier": "敏感人群可选"
+    }
   },
+  "forecast_daily": [
+    {
+      "day": "2026-12-28",
+      "pm25": {
+        "avg": 132,
+        "min": 89,
+        "max": 138
+      },
+      "pm10": {
+        "avg": 44,
+        "min": 28,
+        "max": 46
+      }
+    },
+    {
+      "day": "2026-12-29",
+      "pm25": {
+        "avg": 155,
+        "min": 138,
+        "max": 159
+      },
+      "pm10": {
+        "avg": 56,
+        "min": 46,
+        "max": 58
+      }
+    },
+    {
+      "day": "2026-12-30",
+      "pm25": {
+        "avg": 148,
+        "min": 138,
+        "max": 159
+      },
+      "pm10": {
+        "avg": 51,
+        "min": 46,
+        "max": 58
+      }
+    },
+    {
+      "day": "2026-12-31",
+      "pm25": {
+        "avg": 118,
+        "min": 39,
+        "max": 170
+      },
+      "pm10": {
+        "avg": 42,
+        "min": 10,
+        "max": 69
+      }
+    },
+    {
+      "day": "2027-01-01",
+      "pm25": {
+        "avg": 55,
+        "min": 21,
+        "max": 81
+      },
+      "pm10": {
+        "avg": 15,
+        "min": 1,
+        "max": 25
+      }
+    }
+  ],
   "daily_30d": [
     {
       "date": "2026-11-29",
@@ -560,5 +635,6 @@
       "pm25": 87,
       "temp": 0
     }
-  ]
+  ],
+  "badge_svg_url": "https://yhyh0000.github.io/aqi-crawler/badges/jinan.svg"
 }

@@ -2,7 +2,7 @@
   "city": "徐州",
   "en": "xuzhou",
   "region": "华东",
-  "update_time_bjt": "2026-12-28 15:33",
+  "update_time_bjt": "2026-12-28 15:42",
   "latest": {
     "city": "徐州",
     "en": "xuzhou",
@@ -21,8 +21,83 @@
     "humidity": 78.6,
     "wind": 0.1,
     "dominant": "pm25",
-    "station_time": "2026-12-28 14:00:00"
+    "station_time": "2026-12-28 14:00:00",
+    "feed_source": "xuzhou",
+    "advice": {
+      "summary": "轻度污染，儿童、老人及呼吸敏感人群应减少长时间户外剧烈运动",
+      "outdoor": "减少剧烈运动",
+      "window": "短时通风",
+      "mask": "敏感人群佩戴",
+      "purifier": "建议开启"
+    }
   },
+  "forecast_daily": [
+    {
+      "day": "2026-12-28",
+      "pm25": {
+        "avg": 150,
+        "min": 132,
+        "max": 159
+      },
+      "pm10": {
+        "avg": 52,
+        "min": 44,
+        "max": 58
+      }
+    },
+    {
+      "day": "2026-12-29",
+      "pm25": {
+        "avg": 151,
+        "min": 138,
+        "max": 165
+      },
+      "pm10": {
+        "avg": 54,
+        "min": 46,
+        "max": 64
+      }
+    },
+    {
+      "day": "2026-12-30",
+      "pm25": {
+        "avg": 157,
+        "min": 138,
+        "max": 159
+      },
+      "pm10": {
+        "avg": 56,
+        "min": 46,
+        "max": 58
+      }
+    },
+    {
+      "day": "2026-12-31",
+      "pm25": {
+        "avg": 151,
+        "min": 89,
+        "max": 174
+      },
+      "pm10": {
+        "avg": 58,
+        "min": 28,
+        "max": 73
+      }
+    },
+    {
+      "day": "2027-01-01",
+      "pm25": {
+        "avg": 64,
+        "min": 32,
+        "max": 89
+      },
+      "pm10": {
+        "avg": 18,
+        "min": 8,
+        "max": 28
+      }
+    }
+  ],
   "daily_30d": [
     {
       "date": "2026-12-28",
@@ -38,5 +113,6 @@
       "pm25": 147,
       "temp": 11.1
     }
-  ]
+  ],
+  "badge_svg_url": "https://yhyh0000.github.io/aqi-crawler/badges/xuzhou.svg"
 }

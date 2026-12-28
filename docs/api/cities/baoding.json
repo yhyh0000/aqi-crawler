@@ -2,33 +2,108 @@
   "city": "保定",
   "en": "baoding",
   "region": "华北",
-  "update_time_bjt": "2026-12-28 15:33",
+  "update_time_bjt": "2026-12-28 15:42",
   "latest": {
     "city": "保定",
     "en": "baoding",
     "region": "华北",
-    "aqi": 52,
+    "aqi": 51,
     "level": "良",
     "level_key": "moderate",
     "icon": "🟡",
-    "pm25": 34,
-    "pm10": 52,
-    "o3": 24.8,
-    "no2": 11,
+    "pm25": 50,
+    "pm10": 51,
+    "o3": 25.2,
+    "no2": 10.6,
     "so2": 2.1,
     "co": 3.7,
-    "temp": 6,
-    "humidity": 18,
+    "temp": 7,
+    "humidity": 17,
     "wind": 1.5,
     "dominant": "pm10",
-    "station_time": "2026-12-28 14:00:00"
+    "station_time": "2026-12-28 15:00:00",
+    "feed_source": "baoding",
+    "advice": {
+      "summary": "空气质量良好，大多数人群可正常户外运动",
+      "outdoor": "适宜运动",
+      "window": "可适当通风",
+      "mask": "一般无需",
+      "purifier": "敏感人群可选"
+    }
   },
+  "forecast_daily": [
+    {
+      "day": "2026-12-28",
+      "pm25": {
+        "avg": 88,
+        "min": 68,
+        "max": 118
+      },
+      "pm10": {
+        "avg": 28,
+        "min": 19,
+        "max": 39
+      }
+    },
+    {
+      "day": "2026-12-29",
+      "pm25": {
+        "avg": 141,
+        "min": 125,
+        "max": 152
+      },
+      "pm10": {
+        "avg": 49,
+        "min": 42,
+        "max": 57
+      }
+    },
+    {
+      "day": "2026-12-30",
+      "pm25": {
+        "avg": 158,
+        "min": 151,
+        "max": 159
+      },
+      "pm10": {
+        "avg": 58,
+        "min": 51,
+        "max": 64
+      }
+    },
+    {
+      "day": "2026-12-31",
+      "pm25": {
+        "avg": 60,
+        "min": 1,
+        "max": 159
+      },
+      "pm10": {
+        "avg": 19,
+        "min": 1,
+        "max": 62
+      }
+    },
+    {
+      "day": "2027-01-01",
+      "pm25": {
+        "avg": 61,
+        "min": 10,
+        "max": 68
+      },
+      "pm10": {
+        "avg": 17,
+        "min": 3,
+        "max": 19
+      }
+    }
+  ],
   "daily_30d": [
     {
       "date": "2026-12-28",
-      "aqi": 52,
-      "pm25": 34,
-      "temp": 6
+      "aqi": 51,
+      "pm25": 50,
+      "temp": 7
     }
   ],
   "hourly_recent": [
@@ -38,5 +113,6 @@
       "pm25": 34,
       "temp": 6
     }
-  ]
+  ],
+  "badge_svg_url": "https://yhyh0000.github.io/aqi-crawler/badges/baoding.svg"
 }

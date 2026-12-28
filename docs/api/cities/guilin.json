@@ -2,7 +2,7 @@
   "city": "桂林",
   "en": "guilin",
   "region": "华南",
-  "update_time_bjt": "2026-12-28 15:33",
+  "update_time_bjt": "2026-12-28 15:42",
   "latest": {
     "city": "桂林",
     "en": "guilin",
@@ -21,8 +21,83 @@
     "humidity": 43,
     "wind": 0.5,
     "dominant": "pm25",
-    "station_time": "2026-12-28 15:00:00"
+    "station_time": "2026-12-28 15:00:00",
+    "feed_source": "guilin",
+    "advice": {
+      "summary": "空气质量良好，大多数人群可正常户外运动",
+      "outdoor": "适宜运动",
+      "window": "可适当通风",
+      "mask": "一般无需",
+      "purifier": "敏感人群可选"
+    }
   },
+  "forecast_daily": [
+    {
+      "day": "2026-12-28",
+      "pm25": {
+        "avg": 72,
+        "min": 68,
+        "max": 89
+      },
+      "pm10": {
+        "avg": 21,
+        "min": 19,
+        "max": 28
+      }
+    },
+    {
+      "day": "2026-12-29",
+      "pm25": {
+        "avg": 89,
+        "min": 89,
+        "max": 89
+      },
+      "pm10": {
+        "avg": 28,
+        "min": 28,
+        "max": 28
+      }
+    },
+    {
+      "day": "2026-12-30",
+      "pm25": {
+        "avg": 120,
+        "min": 89,
+        "max": 174
+      },
+      "pm10": {
+        "avg": 44,
+        "min": 28,
+        "max": 73
+      }
+    },
+    {
+      "day": "2026-12-31",
+      "pm25": {
+        "avg": 162,
+        "min": 138,
+        "max": 185
+      },
+      "pm10": {
+        "avg": 64,
+        "min": 46,
+        "max": 83
+      }
+    },
+    {
+      "day": "2027-01-01",
+      "pm25": {
+        "avg": 80,
+        "min": 68,
+        "max": 120
+      },
+      "pm10": {
+        "avg": 25,
+        "min": 19,
+        "max": 40
+      }
+    }
+  ],
   "daily_30d": [
     {
       "date": "2026-12-28",
@@ -38,5 +113,6 @@
       "pm25": 99,
       "temp": 11
     }
-  ]
+  ],
+  "badge_svg_url": "https://yhyh0000.github.io/aqi-crawler/badges/guilin.svg"
 }
