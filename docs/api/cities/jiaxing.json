@@ -2,27 +2,41 @@
   "city": "嘉兴",
   "en": "jiaxing",
   "region": "华东",
-  "update_time_bjt": "2026-12-28 13:55",
+  "update_time_bjt": "2026-12-28 15:33",
   "latest": {
     "city": "嘉兴",
     "en": "jiaxing",
     "region": "华东",
-    "aqi": "停更",
-    "level": "停更",
-    "level_key": "offline",
-    "icon": "⚪",
-    "pm25": "-",
-    "pm10": "-",
-    "o3": "-",
-    "no2": "-",
-    "so2": "-",
-    "co": "-",
-    "temp": "-",
-    "humidity": "-",
-    "wind": "-",
-    "dominant": "-",
-    "station_time": ""
+    "aqi": 72,
+    "level": "良",
+    "level_key": "moderate",
+    "icon": "🟡",
+    "pm25": 72,
+    "pm10": 40,
+    "o3": 30.5,
+    "no2": 12.4,
+    "so2": 5.1,
+    "co": 4.6,
+    "temp": 12,
+    "humidity": 22,
+    "wind": 1,
+    "dominant": "pm25",
+    "station_time": "2026-12-28 14:00:00"
   },
-  "daily_30d": [],
-  "hourly_recent": []
+  "daily_30d": [
+    {
+      "date": "2026-12-28",
+      "aqi": 72,
+      "pm25": 72,
+      "temp": 12
+    }
+  ],
+  "hourly_recent": [
+    {
+      "t": "2026-12-28 15:33",
+      "aqi": 72,
+      "pm25": 72,
+      "temp": 12
+    }
+  ]
 }

@@ -2,7 +2,7 @@
   "city": "合肥",
   "en": "hefei",
   "region": "华东",
-  "update_time_bjt": "2026-12-28 13:55",
+  "update_time_bjt": "2026-12-28 15:33",
   "latest": {
     "city": "合肥",
     "en": "hefei",
@@ -12,16 +12,16 @@
     "level_key": "moderate",
     "icon": "🟡",
     "pm25": 93,
-    "pm10": 54,
-    "o3": 21.6,
-    "no2": "-",
-    "so2": "-",
-    "co": "-",
-    "temp": 11,
-    "humidity": 27,
-    "wind": 0.5,
-    "dominant": "-",
-    "station_time": ""
+    "pm10": 52,
+    "o3": 23.2,
+    "no2": 15.1,
+    "so2": 6.1,
+    "co": 2.8,
+    "temp": 12,
+    "humidity": 30,
+    "wind": 1.5,
+    "dominant": "pm25",
+    "station_time": "2026-12-28 15:00:00"
   },
   "daily_30d": [
     {
@@ -202,7 +202,7 @@
       "date": "2026-12-28",
       "aqi": 93,
       "pm25": 93,
-      "temp": 11
+      "temp": 12
     }
   ],
   "hourly_recent": [
@@ -553,6 +553,12 @@
       "aqi": 93,
       "pm25": 93,
       "temp": 11
+    },
+    {
+      "t": "2026-12-28 15:33",
+      "aqi": 93,
+      "pm25": 93,
+      "temp": 12
     }
   ]
 }

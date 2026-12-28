@@ -2,26 +2,26 @@
   "city": "乌鲁木齐",
   "en": "urumqi",
   "region": "西北",
-  "update_time_bjt": "2026-12-28 13:55",
+  "update_time_bjt": "2026-12-28 15:33",
   "latest": {
     "city": "乌鲁木齐",
     "en": "urumqi",
     "region": "西北",
-    "aqi": 182,
+    "aqi": 194,
     "level": "中度污染",
     "level_key": "unhealthy",
     "icon": "🔴",
-    "pm25": 182,
-    "pm10": 92,
-    "o3": 8.6,
-    "no2": "-",
-    "so2": "-",
-    "co": "-",
-    "temp": -22,
+    "pm25": 194,
+    "pm10": 109,
+    "o3": 12.2,
+    "no2": 33.4,
+    "so2": 2.6,
+    "co": 15.4,
+    "temp": -21,
     "humidity": 76,
-    "wind": 1.5,
-    "dominant": "-",
-    "station_time": ""
+    "wind": 0.5,
+    "dominant": "pm25",
+    "station_time": "2026-12-28 15:00:00"
   },
   "daily_30d": [
     {
@@ -200,9 +200,9 @@
     },
     {
       "date": "2026-12-28",
-      "aqi": 182,
-      "pm25": 182,
-      "temp": -22
+      "aqi": 194,
+      "pm25": 194,
+      "temp": -21
     }
   ],
   "hourly_recent": [
@@ -553,6 +553,12 @@
       "aqi": 182,
       "pm25": 182,
       "temp": -22
+    },
+    {
+      "t": "2026-12-28 15:33",
+      "aqi": 194,
+      "pm25": 194,
+      "temp": -21
     }
   ]
 }

@@ -2,7 +2,7 @@
   "city": "武汉",
   "en": "wuhan",
   "region": "华中",
-  "update_time_bjt": "2026-12-28 13:55",
+  "update_time_bjt": "2026-12-28 15:33",
   "latest": {
     "city": "武汉",
     "en": "wuhan",
@@ -12,16 +12,16 @@
     "level_key": "usg",
     "icon": "🟠",
     "pm25": 109,
-    "pm10": 52,
-    "o3": 18.7,
-    "no2": "-",
-    "so2": "-",
-    "co": "-",
-    "temp": 11,
-    "humidity": 37,
+    "pm10": 47,
+    "o3": 24,
+    "no2": 17.9,
+    "so2": 3.6,
+    "co": 5.5,
+    "temp": 12,
+    "humidity": 35,
     "wind": 1.5,
-    "dominant": "-",
-    "station_time": ""
+    "dominant": "pm25",
+    "station_time": "2026-12-28 14:00:00"
   },
   "daily_30d": [
     {
@@ -202,7 +202,7 @@
       "date": "2026-12-28",
       "aqi": 109,
       "pm25": 109,
-      "temp": 11
+      "temp": 12
     }
   ],
   "hourly_recent": [
@@ -553,6 +553,12 @@
       "aqi": 109,
       "pm25": 109,
       "temp": 11
+    },
+    {
+      "t": "2026-12-28 15:33",
+      "aqi": 109,
+      "pm25": 109,
+      "temp": 12
     }
   ]
 }

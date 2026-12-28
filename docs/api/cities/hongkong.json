@@ -2,26 +2,26 @@
   "city": "香港",
   "en": "hongkong",
   "region": "港澳台",
-  "update_time_bjt": "2026-12-28 13:55",
+  "update_time_bjt": "2026-12-28 15:33",
   "latest": {
     "city": "香港",
     "en": "hongkong",
     "region": "港澳台",
-    "aqi": 63,
+    "aqi": 65,
     "level": "良",
     "level_key": "moderate",
     "icon": "🟡",
-    "pm25": 63,
-    "pm10": 28,
-    "o3": 13.7,
-    "no2": "-",
-    "so2": "-",
-    "co": "-",
+    "pm25": 65,
+    "pm10": 29,
+    "o3": 11.9,
+    "no2": 38.2,
+    "so2": 3.8,
+    "co": 4.1,
     "temp": 15.5,
-    "humidity": 33,
-    "wind": 9,
-    "dominant": "-",
-    "station_time": ""
+    "humidity": 38,
+    "wind": 8,
+    "dominant": "pm25",
+    "station_time": "2026-12-28 14:00:00"
   },
   "daily_30d": [
     {
@@ -200,8 +200,8 @@
     },
     {
       "date": "2026-12-28",
-      "aqi": 63,
-      "pm25": 63,
+      "aqi": 65,
+      "pm25": 65,
       "temp": 15.5
     }
   ],
@@ -552,6 +552,12 @@
       "t": "2026-12-28 13:55",
       "aqi": 63,
       "pm25": 63,
+      "temp": 15.5
+    },
+    {
+      "t": "2026-12-28 15:33",
+      "aqi": 65,
+      "pm25": 65,
       "temp": 15.5
     }
   ]

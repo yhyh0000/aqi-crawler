@@ -2,26 +2,26 @@
   "city": "厦门",
   "en": "xiamen",
   "region": "华东",
-  "update_time_bjt": "2026-12-28 13:55",
+  "update_time_bjt": "2026-12-28 15:33",
   "latest": {
     "city": "厦门",
     "en": "xiamen",
     "region": "华东",
-    "aqi": 59,
+    "aqi": 74,
     "level": "良",
     "level_key": "moderate",
     "icon": "🟡",
-    "pm25": 59,
-    "pm10": 31,
-    "o3": 30.1,
-    "no2": "-",
-    "so2": "-",
-    "co": "-",
-    "temp": 15,
-    "humidity": 44,
-    "wind": 0.5,
-    "dominant": "-",
-    "station_time": ""
+    "pm25": 74,
+    "pm10": 43,
+    "o3": 24,
+    "no2": 16.5,
+    "so2": 2.1,
+    "co": 4.6,
+    "temp": 16,
+    "humidity": 48,
+    "wind": 1.5,
+    "dominant": "pm25",
+    "station_time": "2026-12-28 15:00:00"
   },
   "daily_30d": [
     {
@@ -200,9 +200,9 @@
     },
     {
       "date": "2026-12-28",
-      "aqi": 59,
-      "pm25": 59,
-      "temp": 15
+      "aqi": 74,
+      "pm25": 74,
+      "temp": 16
     }
   ],
   "hourly_recent": [
@@ -553,6 +553,12 @@
       "aqi": 59,
       "pm25": 59,
       "temp": 15
+    },
+    {
+      "t": "2026-12-28 15:33",
+      "aqi": 74,
+      "pm25": 74,
+      "temp": 16
     }
   ]
 }

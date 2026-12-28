@@ -2,26 +2,26 @@
   "city": "郑州",
   "en": "zhengzhou",
   "region": "华中",
-  "update_time_bjt": "2026-12-28 13:55",
+  "update_time_bjt": "2026-12-28 15:33",
   "latest": {
     "city": "郑州",
     "en": "zhengzhou",
     "region": "华中",
-    "aqi": 76,
+    "aqi": 68,
     "level": "良",
     "level_key": "moderate",
     "icon": "🟡",
-    "pm25": 76,
-    "pm10": 42,
-    "o3": 24,
-    "no2": "-",
-    "so2": "-",
-    "co": "-",
+    "pm25": 68,
+    "pm10": 37,
+    "o3": 28.5,
+    "no2": 8.7,
+    "so2": 5.1,
+    "co": 3.7,
     "temp": 10,
     "humidity": 13,
     "wind": 2.5,
-    "dominant": "-",
-    "station_time": ""
+    "dominant": "pm25",
+    "station_time": "2026-12-28 15:00:00"
   },
   "daily_30d": [
     {
@@ -200,8 +200,8 @@
     },
     {
       "date": "2026-12-28",
-      "aqi": 76,
-      "pm25": 76,
+      "aqi": 68,
+      "pm25": 68,
       "temp": 10
     }
   ],
@@ -552,6 +552,12 @@
       "t": "2026-12-28 13:55",
       "aqi": 76,
       "pm25": 76,
+      "temp": 10
+    },
+    {
+      "t": "2026-12-28 15:33",
+      "aqi": 68,
+      "pm25": 68,
       "temp": 10
     }
   ]

@@ -2,7 +2,7 @@
   "city": "南昌",
   "en": "nanchang",
   "region": "华东",
-  "update_time_bjt": "2026-12-28 13:55",
+  "update_time_bjt": "2026-12-28 15:33",
   "latest": {
     "city": "南昌",
     "en": "nanchang",
@@ -12,16 +12,16 @@
     "level_key": "moderate",
     "icon": "🟡",
     "pm25": 93,
-    "pm10": 41,
-    "o3": 28.9,
-    "no2": "-",
-    "so2": "-",
-    "co": "-",
+    "pm10": 44,
+    "o3": 33.8,
+    "no2": 8.7,
+    "so2": 6.6,
+    "co": 5.5,
     "temp": 2,
     "humidity": 100,
     "wind": 3.6,
-    "dominant": "-",
-    "station_time": ""
+    "dominant": "pm25",
+    "station_time": "2026-12-28 15:00:00"
   },
   "daily_30d": [
     {
@@ -550,6 +550,12 @@
     },
     {
       "t": "2026-12-28 13:55",
+      "aqi": 93,
+      "pm25": 93,
+      "temp": 2
+    },
+    {
+      "t": "2026-12-28 15:33",
       "aqi": 93,
       "pm25": 93,
       "temp": 2

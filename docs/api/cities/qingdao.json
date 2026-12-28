@@ -2,26 +2,26 @@
   "city": "青岛",
   "en": "qingdao",
   "region": "华东",
-  "update_time_bjt": "2026-12-28 13:55",
+  "update_time_bjt": "2026-12-28 15:33",
   "latest": {
     "city": "青岛",
     "en": "qingdao",
     "region": "华东",
-    "aqi": 91,
+    "aqi": 99,
     "level": "良",
     "level_key": "moderate",
     "icon": "🟡",
-    "pm25": 91,
-    "pm10": 54,
-    "o3": 27.3,
-    "no2": "-",
-    "so2": "-",
-    "co": "-",
+    "pm25": 99,
+    "pm10": 57,
+    "o3": 30.1,
+    "no2": 12.8,
+    "so2": 6.1,
+    "co": 0.1,
     "temp": 6,
-    "humidity": 24,
-    "wind": 1.5,
-    "dominant": "-",
-    "station_time": ""
+    "humidity": 26,
+    "wind": 3.6,
+    "dominant": "pm25",
+    "station_time": "2026-12-28 14:00:00"
   },
   "daily_30d": [
     {
@@ -200,8 +200,8 @@
     },
     {
       "date": "2026-12-28",
-      "aqi": 91,
-      "pm25": 91,
+      "aqi": 99,
+      "pm25": 99,
       "temp": 6
     }
   ],
@@ -552,6 +552,12 @@
       "t": "2026-12-28 13:55",
       "aqi": 91,
       "pm25": 91,
+      "temp": 6
+    },
+    {
+      "t": "2026-12-28 15:33",
+      "aqi": 99,
+      "pm25": 99,
       "temp": 6
     }
   ]

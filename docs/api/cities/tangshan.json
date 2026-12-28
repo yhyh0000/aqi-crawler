@@ -2,27 +2,41 @@
   "city": "唐山",
   "en": "tangshan",
   "region": "华北",
-  "update_time_bjt": "2026-12-28 13:55",
+  "update_time_bjt": "2026-12-28 15:33",
   "latest": {
     "city": "唐山",
     "en": "tangshan",
     "region": "华北",
-    "aqi": "停更",
-    "level": "停更",
-    "level_key": "offline",
-    "icon": "⚪",
-    "pm25": "-",
-    "pm10": "-",
-    "o3": "-",
-    "no2": "-",
-    "so2": "-",
-    "co": "-",
-    "temp": "-",
-    "humidity": "-",
-    "wind": "-",
-    "dominant": "-",
-    "station_time": ""
+    "aqi": 80,
+    "level": "良",
+    "level_key": "moderate",
+    "icon": "🟡",
+    "pm25": 80,
+    "pm10": 42,
+    "o3": 23.6,
+    "no2": 12.8,
+    "so2": 8.2,
+    "co": 7.3,
+    "temp": 5,
+    "humidity": 25,
+    "wind": 3.6,
+    "dominant": "pm25",
+    "station_time": "2026-12-28 13:00:00"
   },
-  "daily_30d": [],
-  "hourly_recent": []
+  "daily_30d": [
+    {
+      "date": "2026-12-28",
+      "aqi": 80,
+      "pm25": 80,
+      "temp": 5
+    }
+  ],
+  "hourly_recent": [
+    {
+      "t": "2026-12-28 15:33",
+      "aqi": 80,
+      "pm25": 80,
+      "temp": 5
+    }
+  ]
 }

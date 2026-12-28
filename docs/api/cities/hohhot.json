@@ -2,26 +2,26 @@
   "city": "呼和浩特",
   "en": "hohhot",
   "region": "华北",
-  "update_time_bjt": "2026-12-28 13:55",
+  "update_time_bjt": "2026-12-28 15:33",
   "latest": {
     "city": "呼和浩特",
     "en": "hohhot",
     "region": "华北",
-    "aqi": 114,
+    "aqi": 132,
     "level": "轻度污染",
     "level_key": "usg",
     "icon": "🟠",
-    "pm25": 114,
-    "pm10": 71,
-    "o3": 20.4,
-    "no2": "-",
-    "so2": "-",
-    "co": "-",
-    "temp": -10,
-    "humidity": 66,
-    "wind": 2.5,
-    "dominant": "-",
-    "station_time": ""
+    "pm25": 132,
+    "pm10": 68,
+    "o3": 22.8,
+    "no2": 6,
+    "so2": 4.6,
+    "co": 4.6,
+    "temp": -9,
+    "humidity": 61,
+    "wind": 1.5,
+    "dominant": "pm25",
+    "station_time": "2026-12-28 14:00:00"
   },
   "daily_30d": [
     {
@@ -200,9 +200,9 @@
     },
     {
       "date": "2026-12-28",
-      "aqi": 114,
-      "pm25": 114,
-      "temp": -10
+      "aqi": 132,
+      "pm25": 132,
+      "temp": -9
     }
   ],
   "hourly_recent": [
@@ -553,6 +553,12 @@
       "aqi": 114,
       "pm25": 114,
       "temp": -10
+    },
+    {
+      "t": "2026-12-28 15:33",
+      "aqi": 132,
+      "pm25": 132,
+      "temp": -9
     }
   ]
 }

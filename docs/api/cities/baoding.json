@@ -2,27 +2,41 @@
   "city": "保定",
   "en": "baoding",
   "region": "华北",
-  "update_time_bjt": "2026-12-28 13:55",
+  "update_time_bjt": "2026-12-28 15:33",
   "latest": {
     "city": "保定",
     "en": "baoding",
     "region": "华北",
-    "aqi": "停更",
-    "level": "停更",
-    "level_key": "offline",
-    "icon": "⚪",
-    "pm25": "-",
-    "pm10": "-",
-    "o3": "-",
-    "no2": "-",
-    "so2": "-",
-    "co": "-",
-    "temp": "-",
-    "humidity": "-",
-    "wind": "-",
-    "dominant": "-",
-    "station_time": ""
+    "aqi": 52,
+    "level": "良",
+    "level_key": "moderate",
+    "icon": "🟡",
+    "pm25": 34,
+    "pm10": 52,
+    "o3": 24.8,
+    "no2": 11,
+    "so2": 2.1,
+    "co": 3.7,
+    "temp": 6,
+    "humidity": 18,
+    "wind": 1.5,
+    "dominant": "pm10",
+    "station_time": "2026-12-28 14:00:00"
   },
-  "daily_30d": [],
-  "hourly_recent": []
+  "daily_30d": [
+    {
+      "date": "2026-12-28",
+      "aqi": 52,
+      "pm25": 34,
+      "temp": 6
+    }
+  ],
+  "hourly_recent": [
+    {
+      "t": "2026-12-28 15:33",
+      "aqi": 52,
+      "pm25": 34,
+      "temp": 6
+    }
+  ]
 }

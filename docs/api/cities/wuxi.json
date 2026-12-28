@@ -2,27 +2,41 @@
   "city": "无锡",
   "en": "wuxi",
   "region": "华东",
-  "update_time_bjt": "2026-12-28 13:55",
+  "update_time_bjt": "2026-12-28 15:33",
   "latest": {
     "city": "无锡",
     "en": "wuxi",
     "region": "华东",
-    "aqi": "停更",
-    "level": "停更",
-    "level_key": "offline",
-    "icon": "⚪",
-    "pm25": "-",
-    "pm10": "-",
-    "o3": "-",
-    "no2": "-",
-    "so2": "-",
-    "co": "-",
-    "temp": "-",
-    "humidity": "-",
-    "wind": "-",
-    "dominant": "-",
-    "station_time": ""
+    "aqi": 63,
+    "level": "良",
+    "level_key": "moderate",
+    "icon": "🟡",
+    "pm25": 63,
+    "pm10": 35,
+    "o3": 38.6,
+    "no2": 9.2,
+    "so2": 5.6,
+    "co": 4.6,
+    "temp": 12,
+    "humidity": 93,
+    "wind": 0.5,
+    "dominant": "pm25",
+    "station_time": "2026-12-28 14:00:00"
   },
-  "daily_30d": [],
-  "hourly_recent": []
+  "daily_30d": [
+    {
+      "date": "2026-12-28",
+      "aqi": 63,
+      "pm25": 63,
+      "temp": 12
+    }
+  ],
+  "hourly_recent": [
+    {
+      "t": "2026-12-28 15:33",
+      "aqi": 63,
+      "pm25": 63,
+      "temp": 12
+    }
+  ]
 }

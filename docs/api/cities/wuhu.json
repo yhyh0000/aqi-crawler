@@ -2,27 +2,41 @@
   "city": "芜湖",
   "en": "wuhu",
   "region": "华东",
-  "update_time_bjt": "2026-12-28 13:55",
+  "update_time_bjt": "2026-12-28 15:33",
   "latest": {
     "city": "芜湖",
     "en": "wuhu",
     "region": "华东",
-    "aqi": "停更",
-    "level": "停更",
-    "level_key": "offline",
-    "icon": "⚪",
-    "pm25": "-",
-    "pm10": "-",
-    "o3": "-",
-    "no2": "-",
-    "so2": "-",
-    "co": "-",
-    "temp": "-",
-    "humidity": "-",
-    "wind": "-",
-    "dominant": "-",
-    "station_time": ""
+    "aqi": 97,
+    "level": "良",
+    "level_key": "moderate",
+    "icon": "🟡",
+    "pm25": 97,
+    "pm10": 53,
+    "o3": 32.9,
+    "no2": 17.4,
+    "so2": 7.6,
+    "co": 9.1,
+    "temp": 12,
+    "humidity": 27,
+    "wind": 1.5,
+    "dominant": "pm25",
+    "station_time": "2026-12-28 15:00:00"
   },
-  "daily_30d": [],
-  "hourly_recent": []
+  "daily_30d": [
+    {
+      "date": "2026-12-28",
+      "aqi": 97,
+      "pm25": 97,
+      "temp": 12
+    }
+  ],
+  "hourly_recent": [
+    {
+      "t": "2026-12-28 15:33",
+      "aqi": 97,
+      "pm25": 97,
+      "temp": 12
+    }
+  ]
 }

@@ -2,26 +2,26 @@
   "city": "大连",
   "en": "dalian",
   "region": "东北",
-  "update_time_bjt": "2026-12-28 13:55",
+  "update_time_bjt": "2026-12-28 15:33",
   "latest": {
     "city": "大连",
     "en": "dalian",
     "region": "东北",
-    "aqi": 59,
+    "aqi": 55,
     "level": "良",
     "level_key": "moderate",
     "icon": "🟡",
-    "pm25": 59,
-    "pm10": 34,
-    "o3": 25.6,
-    "no2": "-",
-    "so2": "-",
-    "co": "-",
+    "pm25": 55,
+    "pm10": 31,
+    "o3": 27.3,
+    "no2": 4.2,
+    "so2": 6.1,
+    "co": 2.8,
     "temp": 1,
-    "humidity": 29,
-    "wind": 3.6,
-    "dominant": "-",
-    "station_time": ""
+    "humidity": 34,
+    "wind": 2.5,
+    "dominant": "pm25",
+    "station_time": "2026-12-28 15:00:00"
   },
   "daily_30d": [
     {
@@ -200,8 +200,8 @@
     },
     {
       "date": "2026-12-28",
-      "aqi": 59,
-      "pm25": 59,
+      "aqi": 55,
+      "pm25": 55,
       "temp": 1
     }
   ],
@@ -552,6 +552,12 @@
       "t": "2026-12-28 13:55",
       "aqi": 59,
       "pm25": 59,
+      "temp": 1
+    },
+    {
+      "t": "2026-12-28 15:33",
+      "aqi": 55,
+      "pm25": 55,
       "temp": 1
     }
   ]

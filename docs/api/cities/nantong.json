@@ -2,27 +2,41 @@
   "city": "南通",
   "en": "nantong",
   "region": "华东",
-  "update_time_bjt": "2026-12-28 13:55",
+  "update_time_bjt": "2026-12-28 15:33",
   "latest": {
     "city": "南通",
     "en": "nantong",
     "region": "华东",
-    "aqi": "停更",
-    "level": "停更",
-    "level_key": "offline",
-    "icon": "⚪",
-    "pm25": "-",
-    "pm10": "-",
-    "o3": "-",
-    "no2": "-",
-    "so2": "-",
-    "co": "-",
-    "temp": "-",
-    "humidity": "-",
-    "wind": "-",
-    "dominant": "-",
-    "station_time": ""
+    "aqi": 112,
+    "level": "轻度污染",
+    "level_key": "usg",
+    "icon": "🟠",
+    "pm25": 112,
+    "pm10": 66,
+    "o3": 24.4,
+    "no2": 25.2,
+    "so2": 10.7,
+    "co": 18.1,
+    "temp": 11,
+    "humidity": 25,
+    "wind": 2.5,
+    "dominant": "pm25",
+    "station_time": "2026-12-28 14:00:00"
   },
-  "daily_30d": [],
-  "hourly_recent": []
+  "daily_30d": [
+    {
+      "date": "2026-12-28",
+      "aqi": 112,
+      "pm25": 112,
+      "temp": 11
+    }
+  ],
+  "hourly_recent": [
+    {
+      "t": "2026-12-28 15:33",
+      "aqi": 112,
+      "pm25": 112,
+      "temp": 11
+    }
+  ]
 }

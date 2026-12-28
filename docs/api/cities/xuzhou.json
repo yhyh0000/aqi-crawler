@@ -2,27 +2,41 @@
   "city": "徐州",
   "en": "xuzhou",
   "region": "华东",
-  "update_time_bjt": "2026-12-28 13:55",
+  "update_time_bjt": "2026-12-28 15:33",
   "latest": {
     "city": "徐州",
     "en": "xuzhou",
     "region": "华东",
-    "aqi": "停更",
-    "level": "停更",
-    "level_key": "offline",
-    "icon": "⚪",
-    "pm25": "-",
-    "pm10": "-",
-    "o3": "-",
-    "no2": "-",
-    "so2": "-",
-    "co": "-",
-    "temp": "-",
-    "humidity": "-",
-    "wind": "-",
-    "dominant": "-",
-    "station_time": ""
+    "aqi": 147,
+    "level": "轻度污染",
+    "level_key": "usg",
+    "icon": "🟠",
+    "pm25": 147,
+    "pm10": 68,
+    "o3": 19.9,
+    "no2": 15.6,
+    "so2": 4.6,
+    "co": 7.3,
+    "temp": 11.1,
+    "humidity": 78.6,
+    "wind": 0.1,
+    "dominant": "pm25",
+    "station_time": "2026-12-28 14:00:00"
   },
-  "daily_30d": [],
-  "hourly_recent": []
+  "daily_30d": [
+    {
+      "date": "2026-12-28",
+      "aqi": 147,
+      "pm25": 147,
+      "temp": 11.1
+    }
+  ],
+  "hourly_recent": [
+    {
+      "t": "2026-12-28 15:33",
+      "aqi": 147,
+      "pm25": 147,
+      "temp": 11.1
+    }
+  ]
 }

@@ -2,27 +2,41 @@
   "city": "襄阳",
   "en": "xiangyang",
   "region": "华中",
-  "update_time_bjt": "2026-12-28 13:55",
+  "update_time_bjt": "2026-12-28 15:33",
   "latest": {
     "city": "襄阳",
     "en": "xiangyang",
     "region": "华中",
-    "aqi": "停更",
-    "level": "停更",
-    "level_key": "offline",
-    "icon": "⚪",
-    "pm25": "-",
-    "pm10": "-",
-    "o3": "-",
-    "no2": "-",
-    "so2": "-",
-    "co": "-",
-    "temp": "-",
-    "humidity": "-",
-    "wind": "-",
-    "dominant": "-",
-    "station_time": ""
+    "aqi": 117,
+    "level": "轻度污染",
+    "level_key": "usg",
+    "icon": "🟠",
+    "pm25": 117,
+    "pm10": 54,
+    "o3": 32.1,
+    "no2": 8.7,
+    "so2": 5.1,
+    "co": 6.4,
+    "temp": 14.6,
+    "humidity": 100,
+    "wind": 2,
+    "dominant": "pm25",
+    "station_time": "2026-12-28 14:00:00"
   },
-  "daily_30d": [],
-  "hourly_recent": []
+  "daily_30d": [
+    {
+      "date": "2026-12-28",
+      "aqi": 117,
+      "pm25": 117,
+      "temp": 14.6
+    }
+  ],
+  "hourly_recent": [
+    {
+      "t": "2026-12-28 15:33",
+      "aqi": 117,
+      "pm25": 117,
+      "temp": 14.6
+    }
+  ]
 }

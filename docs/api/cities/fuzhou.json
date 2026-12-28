@@ -2,7 +2,7 @@
   "city": "福州",
   "en": "fuzhou",
   "region": "华东",
-  "update_time_bjt": "2026-12-28 13:55",
+  "update_time_bjt": "2026-12-28 15:33",
   "latest": {
     "city": "福州",
     "en": "fuzhou",
@@ -13,15 +13,15 @@
     "icon": "🟡",
     "pm25": 76,
     "pm10": 30,
-    "o3": 28.9,
-    "no2": "-",
-    "so2": "-",
-    "co": "-",
-    "temp": 13,
-    "humidity": 58,
-    "wind": 2.5,
-    "dominant": "-",
-    "station_time": ""
+    "o3": 30.9,
+    "no2": 4.2,
+    "so2": 3.6,
+    "co": 6.4,
+    "temp": 14,
+    "humidity": 54,
+    "wind": 3.6,
+    "dominant": "pm25",
+    "station_time": "2026-12-28 14:00:00"
   },
   "daily_30d": [
     {
@@ -202,7 +202,7 @@
       "date": "2026-12-28",
       "aqi": 76,
       "pm25": 76,
-      "temp": 13
+      "temp": 14
     }
   ],
   "hourly_recent": [
@@ -553,6 +553,12 @@
       "aqi": 76,
       "pm25": 76,
       "temp": 13
+    },
+    {
+      "t": "2026-12-28 15:33",
+      "aqi": 76,
+      "pm25": 76,
+      "temp": 14
     }
   ]
 }

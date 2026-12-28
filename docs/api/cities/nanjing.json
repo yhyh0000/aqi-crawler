@@ -2,26 +2,26 @@
   "city": "南京",
   "en": "nanjing",
   "region": "华东",
-  "update_time_bjt": "2026-12-28 13:55",
+  "update_time_bjt": "2026-12-28 15:33",
   "latest": {
     "city": "南京",
     "en": "nanjing",
     "region": "华东",
-    "aqi": 91,
+    "aqi": 85,
     "level": "良",
     "level_key": "moderate",
     "icon": "🟡",
-    "pm25": 91,
+    "pm25": 85,
     "pm10": 52,
-    "o3": 23.6,
-    "no2": "-",
-    "so2": "-",
-    "co": "-",
-    "temp": 9,
-    "humidity": 34,
-    "wind": 5.6,
-    "dominant": "-",
-    "station_time": ""
+    "o3": 24.4,
+    "no2": 16,
+    "so2": 3.1,
+    "co": 2.8,
+    "temp": 11,
+    "humidity": 29,
+    "wind": 2.5,
+    "dominant": "pm25",
+    "station_time": "2026-12-28 14:00:00"
   },
   "daily_30d": [
     {
@@ -200,9 +200,9 @@
     },
     {
       "date": "2026-12-28",
-      "aqi": 91,
-      "pm25": 91,
-      "temp": 9
+      "aqi": 85,
+      "pm25": 85,
+      "temp": 11
     }
   ],
   "hourly_recent": [
@@ -553,6 +553,12 @@
       "aqi": 91,
       "pm25": 91,
       "temp": 9
+    },
+    {
+      "t": "2026-12-28 15:33",
+      "aqi": 85,
+      "pm25": 85,
+      "temp": 11
     }
   ]
 }

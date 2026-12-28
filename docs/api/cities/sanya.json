@@ -2,27 +2,41 @@
   "city": "三亚",
   "en": "sanya",
   "region": "华南",
-  "update_time_bjt": "2026-12-28 13:55",
+  "update_time_bjt": "2026-12-28 15:33",
   "latest": {
     "city": "三亚",
     "en": "sanya",
     "region": "华南",
-    "aqi": "停更",
-    "level": "停更",
-    "level_key": "offline",
-    "icon": "⚪",
-    "pm25": "-",
-    "pm10": "-",
-    "o3": "-",
-    "no2": "-",
-    "so2": "-",
-    "co": "-",
-    "temp": "-",
-    "humidity": "-",
-    "wind": "-",
-    "dominant": "-",
-    "station_time": ""
+    "aqi": 53,
+    "level": "良",
+    "level_key": "moderate",
+    "icon": "🟡",
+    "pm25": 53,
+    "pm10": 21,
+    "o3": 45.5,
+    "no2": 1.9,
+    "so2": 2.6,
+    "co": 4.3,
+    "temp": 24,
+    "humidity": 41,
+    "wind": 2.5,
+    "dominant": "pm25",
+    "station_time": "2026-12-28 15:00:00"
   },
-  "daily_30d": [],
-  "hourly_recent": []
+  "daily_30d": [
+    {
+      "date": "2026-12-28",
+      "aqi": 53,
+      "pm25": 53,
+      "temp": 24
+    }
+  ],
+  "hourly_recent": [
+    {
+      "t": "2026-12-28 15:33",
+      "aqi": 53,
+      "pm25": 53,
+      "temp": 24
+    }
+  ]
 }

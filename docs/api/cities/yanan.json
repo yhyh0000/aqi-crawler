@@ -2,27 +2,41 @@
   "city": "延安",
   "en": "yanan",
   "region": "西北",
-  "update_time_bjt": "2026-12-28 13:55",
+  "update_time_bjt": "2026-12-28 15:33",
   "latest": {
     "city": "延安",
     "en": "yanan",
     "region": "西北",
-    "aqi": "停更",
-    "level": "停更",
-    "level_key": "offline",
-    "icon": "⚪",
-    "pm25": "-",
-    "pm10": "-",
-    "o3": "-",
-    "no2": "-",
-    "so2": "-",
-    "co": "-",
-    "temp": "-",
-    "humidity": "-",
-    "wind": "-",
-    "dominant": "-",
-    "station_time": ""
+    "aqi": 53,
+    "level": "良",
+    "level_key": "moderate",
+    "icon": "🟡",
+    "pm25": 53,
+    "pm10": 32,
+    "o3": 33.3,
+    "no2": 8.3,
+    "so2": 5.1,
+    "co": 9,
+    "temp": 14.6,
+    "humidity": 30,
+    "wind": 4,
+    "dominant": "pm25",
+    "station_time": "2026-12-28 15:00:00"
   },
-  "daily_30d": [],
-  "hourly_recent": []
+  "daily_30d": [
+    {
+      "date": "2026-12-28",
+      "aqi": 53,
+      "pm25": 53,
+      "temp": 14.6
+    }
+  ],
+  "hourly_recent": [
+    {
+      "t": "2026-12-28 15:33",
+      "aqi": 53,
+      "pm25": 53,
+      "temp": 14.6
+    }
+  ]
 }

@@ -2,26 +2,26 @@
   "city": "石家庄",
   "en": "shijiazhuang",
   "region": "华北",
-  "update_time_bjt": "2026-12-28 13:55",
+  "update_time_bjt": "2026-12-28 15:33",
   "latest": {
     "city": "石家庄",
     "en": "shijiazhuang",
     "region": "华北",
-    "aqi": 74,
+    "aqi": 63,
     "level": "良",
     "level_key": "moderate",
     "icon": "🟡",
-    "pm25": 74,
-    "pm10": 55,
-    "o3": 19.1,
-    "no2": "-",
-    "so2": "-",
-    "co": "-",
+    "pm25": 63,
+    "pm10": 48,
+    "o3": 23.2,
+    "no2": 11.9,
+    "so2": 5.6,
+    "co": 5.5,
     "temp": 6,
-    "humidity": 20,
+    "humidity": 18,
     "wind": 1.5,
-    "dominant": "-",
-    "station_time": ""
+    "dominant": "pm25",
+    "station_time": "2026-12-28 14:00:00"
   },
   "daily_30d": [
     {
@@ -200,8 +200,8 @@
     },
     {
       "date": "2026-12-28",
-      "aqi": 74,
-      "pm25": 74,
+      "aqi": 63,
+      "pm25": 63,
       "temp": 6
     }
   ],
@@ -552,6 +552,12 @@
       "t": "2026-12-28 13:55",
       "aqi": 74,
       "pm25": 74,
+      "temp": 6
+    },
+    {
+      "t": "2026-12-28 15:33",
+      "aqi": 63,
+      "pm25": 63,
       "temp": 6
     }
   ]

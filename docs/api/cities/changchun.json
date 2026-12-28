@@ -2,26 +2,26 @@
   "city": "长春",
   "en": "changchun",
   "region": "东北",
-  "update_time_bjt": "2026-12-28 13:55",
+  "update_time_bjt": "2026-12-28 15:33",
   "latest": {
     "city": "长春",
     "en": "changchun",
     "region": "东北",
-    "aqi": 107,
-    "level": "轻度污染",
-    "level_key": "usg",
-    "icon": "🟠",
-    "pm25": 107,
-    "pm10": 51,
-    "o3": 20.8,
-    "no2": "-",
-    "so2": "-",
-    "co": "-",
+    "aqi": 63,
+    "level": "良",
+    "level_key": "moderate",
+    "icon": "🟡",
+    "pm25": 63,
+    "pm10": 33,
+    "o3": 22.4,
+    "no2": 4.6,
+    "so2": 4.1,
+    "co": 3.7,
     "temp": -8,
     "humidity": 48,
-    "wind": 2.5,
-    "dominant": "-",
-    "station_time": ""
+    "wind": 3.6,
+    "dominant": "pm25",
+    "station_time": "2026-12-28 15:00:00"
   },
   "daily_30d": [
     {
@@ -200,8 +200,8 @@
     },
     {
       "date": "2026-12-28",
-      "aqi": 107,
-      "pm25": 107,
+      "aqi": 63,
+      "pm25": 63,
       "temp": -8
     }
   ],
@@ -552,6 +552,12 @@
       "t": "2026-12-28 13:55",
       "aqi": 107,
       "pm25": 107,
+      "temp": -8
+    },
+    {
+      "t": "2026-12-28 15:33",
+      "aqi": 63,
+      "pm25": 63,
       "temp": -8
     }
   ]

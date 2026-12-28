@@ -2,26 +2,26 @@
   "city": "西安",
   "en": "xian",
   "region": "西北",
-  "update_time_bjt": "2026-12-28 13:55",
+  "update_time_bjt": "2026-12-28 15:33",
   "latest": {
     "city": "西安",
     "en": "xian",
     "region": "西北",
-    "aqi": 160,
+    "aqi": 166,
     "level": "中度污染",
     "level_key": "unhealthy",
     "icon": "🔴",
-    "pm25": 160,
-    "pm10": 65,
-    "o3": 13.9,
-    "no2": "-",
-    "so2": "-",
-    "co": "-",
-    "temp": 4,
-    "humidity": 44,
+    "pm25": 166,
+    "pm10": 85,
+    "o3": 18.7,
+    "no2": 25.2,
+    "so2": 3.1,
+    "co": 8.2,
+    "temp": 6,
+    "humidity": 38,
     "wind": 1.5,
-    "dominant": "-",
-    "station_time": ""
+    "dominant": "pm25",
+    "station_time": "2026-12-28 15:00:00"
   },
   "daily_30d": [
     {
@@ -200,9 +200,9 @@
     },
     {
       "date": "2026-12-28",
-      "aqi": 160,
-      "pm25": 160,
-      "temp": 4
+      "aqi": 166,
+      "pm25": 166,
+      "temp": 6
     }
   ],
   "hourly_recent": [
@@ -553,6 +553,12 @@
       "aqi": 160,
       "pm25": 160,
       "temp": 4
+    },
+    {
+      "t": "2026-12-28 15:33",
+      "aqi": 166,
+      "pm25": 166,
+      "temp": 6
     }
   ]
 }

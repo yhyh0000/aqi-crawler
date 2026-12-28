@@ -2,27 +2,41 @@
   "city": "绍兴",
   "en": "shaoxing",
   "region": "华东",
-  "update_time_bjt": "2026-12-28 13:55",
+  "update_time_bjt": "2026-12-28 15:33",
   "latest": {
     "city": "绍兴",
     "en": "shaoxing",
     "region": "华东",
-    "aqi": "停更",
-    "level": "停更",
-    "level_key": "offline",
-    "icon": "⚪",
-    "pm25": "-",
-    "pm10": "-",
-    "o3": "-",
-    "no2": "-",
-    "so2": "-",
-    "co": "-",
-    "temp": "-",
-    "humidity": "-",
-    "wind": "-",
-    "dominant": "-",
-    "station_time": ""
+    "aqi": 76,
+    "level": "良",
+    "level_key": "moderate",
+    "icon": "🟡",
+    "pm25": 76,
+    "pm10": 38,
+    "o3": 31.7,
+    "no2": 6.9,
+    "so2": 6.6,
+    "co": 6.4,
+    "temp": 12,
+    "humidity": 22,
+    "wind": 1,
+    "dominant": "pm25",
+    "station_time": "2026-12-28 14:00:00"
   },
-  "daily_30d": [],
-  "hourly_recent": []
+  "daily_30d": [
+    {
+      "date": "2026-12-28",
+      "aqi": 76,
+      "pm25": 76,
+      "temp": 12
+    }
+  ],
+  "hourly_recent": [
+    {
+      "t": "2026-12-28 15:33",
+      "aqi": 76,
+      "pm25": 76,
+      "temp": 12
+    }
+  ]
 }

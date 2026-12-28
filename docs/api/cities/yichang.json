@@ -2,27 +2,41 @@
   "city": "宜昌",
   "en": "yichang",
   "region": "华中",
-  "update_time_bjt": "2026-12-28 13:55",
+  "update_time_bjt": "2026-12-28 15:33",
   "latest": {
     "city": "宜昌",
     "en": "yichang",
     "region": "华中",
-    "aqi": "停更",
-    "level": "停更",
-    "level_key": "offline",
-    "icon": "⚪",
-    "pm25": "-",
-    "pm10": "-",
-    "o3": "-",
-    "no2": "-",
-    "so2": "-",
-    "co": "-",
-    "temp": "-",
-    "humidity": "-",
-    "wind": "-",
-    "dominant": "-",
-    "station_time": ""
+    "aqi": 151,
+    "level": "中度污染",
+    "level_key": "unhealthy",
+    "icon": "🔴",
+    "pm25": 151,
+    "pm10": 57,
+    "o3": 22.8,
+    "no2": 13.3,
+    "so2": 4.6,
+    "co": 7.3,
+    "temp": 15.2,
+    "humidity": 80.1,
+    "wind": 1,
+    "dominant": "pm25",
+    "station_time": "2026-12-28 14:00:00"
   },
-  "daily_30d": [],
-  "hourly_recent": []
+  "daily_30d": [
+    {
+      "date": "2026-12-28",
+      "aqi": 151,
+      "pm25": 151,
+      "temp": 15.2
+    }
+  ],
+  "hourly_recent": [
+    {
+      "t": "2026-12-28 15:33",
+      "aqi": 151,
+      "pm25": 151,
+      "temp": 15.2
+    }
+  ]
 }
