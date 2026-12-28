@@ -26,7 +26,7 @@ jobs:
         with:
           python-version: '3.11'
 
-      - name: Run AQI Crawler (72 cities + Hourly CSV + Public JSON API + README)
+      - name: Run AQI Crawler (72 cities + Forecast + Hourly CSV + Public API + SVG Badges)
         env:
           WAQI_TOKEN: ${{ secrets.WAQI_TOKEN }}
           GITHUB_REPOSITORY: ${{ github.repository }}
@@ -50,7 +50,7 @@ jobs:
         run: |
           git config user.name "AQI OpenData Bot"
           git config user.email "aqi-bot@users.noreply.github.com"
-          git add README.md data/ docs/api/ 2>/dev/null || true
+          git add README.md data/ docs/api/ docs/badges/ 2>/dev/null || true
           if git diff --staged --quiet; then
             echo "No changes to commit"
           else

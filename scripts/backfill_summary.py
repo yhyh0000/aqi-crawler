@@ -17,6 +17,7 @@ if ROOT not in sys.path:
 from aqi_crawler import (
     CSV_FIELDS,
     aqi_meta,
+    build_advice,
     build_summary_and_city_apis,
     clean_num,
     parse_aqi,
@@ -78,6 +79,8 @@ def backfill_all():
                 "wind": clean_num(item.get("wind")),
                 "dominant": item.get("dominant") or "-",
                 "station_time": "",
+                "advice": build_advice(aqi_num),
+                "forecast": [],
             }
             snapshot_rows.append(rec)
             by_month.setdefault(ym, []).append((upd, rec))
@@ -108,6 +111,8 @@ def backfill_all():
                             "wind": "-",
                             "dominant": "-",
                             "station_time": "",
+                            "advice": build_advice(0),
+                            "forecast": [],
                         }
                     )
             snapshot_rows.sort(key=lambda x: (x["aqi_num"] == 0, x["aqi_num"], x["city"]))

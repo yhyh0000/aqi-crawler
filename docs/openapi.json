@@ -1,0 +1,75 @@
+{
+  "openapi": "3.0.3",
+  "info": {
+    "title": "China Air Quality Open Data API",
+    "version": "2.1.0",
+    "description": "Free, token-less static JSON API providing real-time AQI, pollutants, weather, 3-5 day forecasts, and 30-day historical trends for 72 Chinese cities. Updated every 2 hours via GitHub Actions.",
+    "license": {
+      "name": "MIT",
+      "url": "https://github.com/yhyh0000/aqi-crawler/blob/main/LICENSE"
+    }
+  },
+  "servers": [
+    {
+      "url": "https://yhyh0000.github.io/aqi-crawler/api",
+      "description": "GitHub Pages Primary"
+    },
+    {
+      "url": "https://cdn.jsdelivr.net/gh/yhyh0000/aqi-crawler@main/docs/api",
+      "description": "jsDelivr Global CDN"
+    }
+  ],
+  "paths": {
+    "/latest.json": {
+      "get": {
+        "summary": "Get latest 72-city AQI snapshot and national stats",
+        "responses": {
+          "200": {
+            "description": "Latest AQI payload with stats, regional averages, and city array"
+          }
+        }
+      }
+    },
+    "/summary.json": {
+      "get": {
+        "summary": "Get 30-day national trend, cleanest/polluted top-10 rankings, and CSV list",
+        "responses": {
+          "200": { "description": "30-day summary payload" }
+        }
+      }
+    },
+    "/cities/{city}.json": {
+      "get": {
+        "summary": "Get single city real-time AQI, 3-5 day forecast, and 30-day trend",
+        "parameters": [
+          {
+            "name": "city",
+            "in": "path",
+            "required": true,
+            "schema": { "type": "string", "example": "beijing" },
+            "description": "Lowercase pinyin slug of the city (e.g. beijing, shanghai, guangzhou, shenzhen)"
+          }
+        ],
+        "responses": {
+          "200": { "description": "City detail payload" }
+        }
+      }
+    },
+    "/badges/{city}.json": {
+      "get": {
+        "summary": "Shields.io dynamic endpoint JSON for a city",
+        "parameters": [
+          {
+            "name": "city",
+            "in": "path",
+            "required": true,
+            "schema": { "type": "string", "example": "beijing" }
+          }
+        ],
+        "responses": {
+          "200": { "description": "Shields.io endpoint schema v1 JSON" }
+        }
+      }
+    }
+  }
+}

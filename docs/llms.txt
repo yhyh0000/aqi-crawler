@@ -1,0 +1,21 @@
+# China Air Quality Open Data (72 Cities)
+
+> Free, token-less, continuously updated air quality dataset & static JSON API covering 72 major Chinese cities, updated every 2 hours via GitHub Actions.
+
+## Live Endpoints (No API Key Required)
+- Dashboard: https://yhyh0000.github.io/aqi-crawler/
+- Latest 72-city snapshot + stats + health advice: https://yhyh0000.github.io/aqi-crawler/api/latest.json
+- 30-day national trend & top-10 rankings: https://yhyh0000.github.io/aqi-crawler/api/summary.json
+- Per-city live data, 3-5 day forecast & 30-day history: https://yhyh0000.github.io/aqi-crawler/api/cities/{pinyin}.json (e.g. `beijing`, `shanghai`, `guangzhou`, `shenzhen`, `chengdu`, `hangzhou`)
+- Live embeddable SVG card: https://yhyh0000.github.io/aqi-crawler/badges/{pinyin}.svg
+- Shields.io JSON endpoint: https://yhyh0000.github.io/aqi-crawler/api/badges/{pinyin}.json
+- OpenAPI 3.0 Spec: https://yhyh0000.github.io/aqi-crawler/openapi.json
+
+## Open Datasets
+- Hourly monthly CSV archives (UTF-8 BOM): https://github.com/yhyh0000/aqi-crawler/tree/main/data/hourly
+- Historical daily JSON snapshots (since 2026-05-17): https://github.com/yhyh0000/aqi-crawler/tree/main/data
+- Monthly bundled GitHub Releases: https://github.com/yhyh0000/aqi-crawler/releases
+- Data Dictionary & Citation: https://github.com/yhyh0000/aqi-crawler/blob/main/DATA_DICTIONARY.md
+
+## MCP Server
+- Zero-dependency Python stdio MCP server: https://github.com/yhyh0000/aqi-crawler/blob/main/mcp_server.py

@@ -1,10 +1,10 @@
 # -*- coding: utf-8 -*-
-"""China 72-city registry for WAQI monitoring (includes all original 40 cities)."""
+"""China 72-city registry for WAQI monitoring (includes all original 40 cities + fallback station feeds)."""
 
 CITIES = [
     # 华北
-    {"cn": "北京", "en": "beijing", "region": "华北"},
-    {"cn": "天津", "en": "tianjin", "region": "华北"},
+    {"cn": "北京", "en": "beijing", "region": "华北", "fallbacks": ["geo:39.9042;116.4074"]},
+    {"cn": "天津", "en": "tianjin", "region": "华北", "fallbacks": ["geo:39.0842;117.2009"]},
     {"cn": "石家庄", "en": "shijiazhuang", "region": "华北"},
     {"cn": "太原", "en": "taiyuan", "region": "华北"},
     {"cn": "呼和浩特", "en": "hohhot", "region": "华北"},
@@ -17,7 +17,7 @@ CITIES = [
     {"cn": "长春", "en": "changchun", "region": "东北"},
     {"cn": "哈尔滨", "en": "harbin", "region": "东北"},
     # 华东
-    {"cn": "上海", "en": "shanghai", "region": "华东"},
+    {"cn": "上海", "en": "shanghai", "region": "华东", "fallbacks": ["geo:31.2304;121.4737"]},
     {"cn": "南京", "en": "nanjing", "region": "华东"},
     {"cn": "苏州", "en": "suzhou", "region": "华东"},
     {"cn": "无锡", "en": "wuxi", "region": "华东"},
@@ -52,8 +52,8 @@ CITIES = [
     {"cn": "长沙", "en": "changsha", "region": "华中"},
     {"cn": "岳阳", "en": "yueyang", "region": "华中"},
     # 华南
-    {"cn": "广州", "en": "guangzhou", "region": "华南"},
-    {"cn": "深圳", "en": "shenzhen", "region": "华南"},
+    {"cn": "广州", "en": "guangzhou", "region": "华南", "fallbacks": ["@8318", "geo:23.1291;113.2644"]},
+    {"cn": "深圳", "en": "shenzhen", "region": "华南", "fallbacks": ["geo:22.5431;114.0579"]},
     {"cn": "佛山", "en": "foshan", "region": "华南"},
     {"cn": "东莞", "en": "dongguan", "region": "华南"},
     {"cn": "珠海", "en": "zhuhai", "region": "华南"},
@@ -79,9 +79,9 @@ CITIES = [
     {"cn": "乌鲁木齐", "en": "urumqi", "region": "西北"},
     {"cn": "喀什", "en": "kashi", "region": "西北"},
     # 港澳台
-    {"cn": "香港", "en": "hongkong", "region": "港澳台"},
-    {"cn": "澳门", "en": "macau", "region": "港澳台"},
-    {"cn": "台北", "en": "taipei", "region": "港澳台"},
+    {"cn": "香港", "en": "hongkong", "region": "港澳台", "fallbacks": ["geo:22.3193;114.1694"]},
+    {"cn": "澳门", "en": "macau", "region": "港澳台", "fallbacks": ["geo:22.1987;113.5439"]},
+    {"cn": "台北", "en": "taipei", "region": "港澳台", "fallbacks": ["geo:25.0330;121.5654"]},
 ]
 
 CITY_BY_CN = {c["cn"]: c for c in CITIES}
