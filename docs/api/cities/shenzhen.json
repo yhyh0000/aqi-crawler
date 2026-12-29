@@ -2,49 +2,36 @@
   "city": "深圳",
   "en": "shenzhen",
   "region": "华南",
-  "update_time_bjt": "2026-12-29 17:22",
+  "update_time_bjt": "2026-12-30 01:50",
   "latest": {
     "city": "深圳",
     "en": "shenzhen",
     "region": "华南",
-    "aqi": 142,
-    "level": "轻度污染",
-    "level_key": "usg",
-    "icon": "🟠",
-    "pm25": 142,
-    "pm10": 74,
-    "o3": 82.5,
-    "no2": 33.9,
-    "so2": 6.1,
-    "co": 8.2,
-    "temp": 20,
-    "humidity": 73,
-    "wind": 1,
+    "aqi": 170,
+    "level": "中度污染",
+    "level_key": "unhealthy",
+    "icon": "🔴",
+    "pm25": 170,
+    "pm10": 106,
+    "o3": 31.3,
+    "no2": 60.6,
+    "so2": 6.6,
+    "co": 12.7,
+    "temp": 17.2,
+    "humidity": 92.8,
+    "wind": 2.2,
     "dominant": "pm25",
-    "station_time": "2026-12-29 16:00:00",
+    "station_time": "2026-12-30 01:00:00",
     "feed_source": "shenzhen",
     "advice": {
-      "summary": "轻度污染，儿童、老人及呼吸敏感人群应减少长时间户外剧烈运动",
-      "outdoor": "减少剧烈运动",
-      "window": "短时通风",
-      "mask": "敏感人群佩戴",
-      "purifier": "建议开启"
+      "summary": "中度污染，外出建议佩戴防护口罩，尽量转为室内活动",
+      "outdoor": "不建议户外",
+      "window": "尽量关闭",
+      "mask": "建议佩戴 KN95",
+      "purifier": "建议中高档"
     }
   },
   "forecast_daily": [
-    {
-      "day": "2026-12-29",
-      "pm25": {
-        "avg": 95,
-        "min": 74,
-        "max": 101
-      },
-      "pm10": {
-        "avg": 41,
-        "min": 29,
-        "max": 46
-      }
-    },
     {
       "day": "2026-12-30",
       "pm25": {
@@ -99,12 +86,6 @@
     }
   ],
   "daily_30d": [
-    {
-      "date": "2026-11-30",
-      "aqi": 89,
-      "pm25": 89,
-      "temp": 22.7
-    },
     {
       "date": "2026-12-01",
       "aqi": 80,
@@ -278,6 +259,12 @@
       "aqi": 142,
       "pm25": 142,
       "temp": 20
+    },
+    {
+      "date": "2026-12-30",
+      "aqi": 170,
+      "pm25": 170,
+      "temp": 17.2
     }
   ],
   "hourly_recent": [
@@ -652,6 +639,12 @@
       "aqi": 142,
       "pm25": 142,
       "temp": 20
+    },
+    {
+      "t": "2026-12-30 01:50",
+      "aqi": 170,
+      "pm25": 170,
+      "temp": 17.2
     }
   ],
   "badge_svg_url": "https://yhyh0000.github.io/aqi-crawler/badges/shenzhen.svg"

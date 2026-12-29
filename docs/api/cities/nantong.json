@@ -2,49 +2,36 @@
   "city": "南通",
   "en": "nantong",
   "region": "华东",
-  "update_time_bjt": "2026-12-29 17:22",
+  "update_time_bjt": "2026-12-30 01:50",
   "latest": {
     "city": "南通",
     "en": "nantong",
     "region": "华东",
-    "aqi": 153,
-    "level": "中度污染",
-    "level_key": "unhealthy",
-    "icon": "🔴",
-    "pm25": 153,
-    "pm10": 65,
-    "o3": 41.9,
-    "no2": 9.2,
-    "so2": 4.6,
-    "co": 4.6,
-    "temp": 10.5,
-    "humidity": 38,
-    "wind": 3,
+    "aqi": 144,
+    "level": "轻度污染",
+    "level_key": "usg",
+    "icon": "🟠",
+    "pm25": 144,
+    "pm10": 66,
+    "o3": 13,
+    "no2": 18.3,
+    "so2": 3.1,
+    "co": 5.5,
+    "temp": 4,
+    "humidity": 83,
+    "wind": 1,
     "dominant": "pm25",
-    "station_time": "2026-12-29 16:00:00",
+    "station_time": "2026-12-30 01:00:00",
     "feed_source": "nantong",
     "advice": {
-      "summary": "中度污染，外出建议佩戴防护口罩，尽量转为室内活动",
-      "outdoor": "不建议户外",
-      "window": "尽量关闭",
-      "mask": "建议佩戴 KN95",
-      "purifier": "建议中高档"
+      "summary": "轻度污染，儿童、老人及呼吸敏感人群应减少长时间户外剧烈运动",
+      "outdoor": "减少剧烈运动",
+      "window": "短时通风",
+      "mask": "敏感人群佩戴",
+      "purifier": "建议开启"
     }
   },
   "forecast_daily": [
-    {
-      "day": "2026-12-29",
-      "pm25": {
-        "avg": 119,
-        "min": 91,
-        "max": 143
-      },
-      "pm10": {
-        "avg": 39,
-        "min": 29,
-        "max": 48
-      }
-    },
     {
       "day": "2026-12-30",
       "pm25": {
@@ -110,6 +97,12 @@
       "aqi": 153,
       "pm25": 153,
       "temp": 10.5
+    },
+    {
+      "date": "2026-12-30",
+      "aqi": 144,
+      "pm25": 144,
+      "temp": 4
     }
   ],
   "hourly_recent": [
@@ -136,6 +129,12 @@
       "aqi": 153,
       "pm25": 153,
       "temp": 10.5
+    },
+    {
+      "t": "2026-12-30 01:50",
+      "aqi": 144,
+      "pm25": 144,
+      "temp": 4
     }
   ],
   "badge_svg_url": "https://yhyh0000.github.io/aqi-crawler/badges/nantong.svg"

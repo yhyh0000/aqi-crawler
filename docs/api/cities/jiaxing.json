@@ -2,49 +2,36 @@
   "city": "嘉兴",
   "en": "jiaxing",
   "region": "华东",
-  "update_time_bjt": "2026-12-29 17:22",
+  "update_time_bjt": "2026-12-30 01:50",
   "latest": {
     "city": "嘉兴",
     "en": "jiaxing",
     "region": "华东",
-    "aqi": 97,
-    "level": "良",
-    "level_key": "moderate",
-    "icon": "🟡",
-    "pm25": 97,
-    "pm10": 49,
-    "o3": 27.3,
-    "no2": 23.4,
-    "so2": 7.1,
-    "co": 5.5,
-    "temp": 10.5,
-    "humidity": 43,
-    "wind": 3,
+    "aqi": 160,
+    "level": "中度污染",
+    "level_key": "unhealthy",
+    "icon": "🔴",
+    "pm25": 160,
+    "pm10": 76,
+    "o3": 20.4,
+    "no2": 19.7,
+    "so2": 6.6,
+    "co": 6.4,
+    "temp": 5,
+    "humidity": 93,
+    "wind": 1,
     "dominant": "pm25",
-    "station_time": "2026-12-29 16:00:00",
+    "station_time": "2026-12-30 01:00:00",
     "feed_source": "jiaxing",
     "advice": {
-      "summary": "空气质量良好，大多数人群可正常户外运动",
-      "outdoor": "适宜运动",
-      "window": "可适当通风",
-      "mask": "一般无需",
-      "purifier": "敏感人群可选"
+      "summary": "中度污染，外出建议佩戴防护口罩，尽量转为室内活动",
+      "outdoor": "不建议户外",
+      "window": "尽量关闭",
+      "mask": "建议佩戴 KN95",
+      "purifier": "建议中高档"
     }
   },
   "forecast_daily": [
-    {
-      "day": "2026-12-29",
-      "pm25": {
-        "avg": 179,
-        "min": 138,
-        "max": 218
-      },
-      "pm10": {
-        "avg": 79,
-        "min": 50,
-        "max": 106
-      }
-    },
     {
       "day": "2026-12-30",
       "pm25": {
@@ -110,6 +97,12 @@
       "aqi": 97,
       "pm25": 97,
       "temp": 10.5
+    },
+    {
+      "date": "2026-12-30",
+      "aqi": 160,
+      "pm25": 160,
+      "temp": 5
     }
   ],
   "hourly_recent": [
@@ -136,6 +129,12 @@
       "aqi": 97,
       "pm25": 97,
       "temp": 10.5
+    },
+    {
+      "t": "2026-12-30 01:50",
+      "aqi": 160,
+      "pm25": 160,
+      "temp": 5
     }
   ],
   "badge_svg_url": "https://yhyh0000.github.io/aqi-crawler/badges/jiaxing.svg"

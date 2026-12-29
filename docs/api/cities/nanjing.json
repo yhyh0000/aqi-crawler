@@ -2,49 +2,36 @@
   "city": "南京",
   "en": "nanjing",
   "region": "华东",
-  "update_time_bjt": "2026-12-29 17:22",
+  "update_time_bjt": "2026-12-30 01:50",
   "latest": {
     "city": "南京",
     "en": "nanjing",
     "region": "华东",
-    "aqi": 112,
-    "level": "轻度污染",
-    "level_key": "usg",
-    "icon": "🟠",
-    "pm25": 112,
-    "pm10": 54,
-    "o3": 35,
-    "no2": 14.2,
-    "so2": 3.1,
-    "co": 6.4,
-    "temp": 10,
-    "humidity": 37,
-    "wind": 3.6,
+    "aqi": 167,
+    "level": "中度污染",
+    "level_key": "unhealthy",
+    "icon": "🔴",
+    "pm25": 167,
+    "pm10": 82,
+    "o3": 17.1,
+    "no2": 17.9,
+    "so2": 3.6,
+    "co": 2.8,
+    "temp": 1,
+    "humidity": 93,
+    "wind": 1.5,
     "dominant": "pm25",
-    "station_time": "2026-12-29 16:00:00",
+    "station_time": "2026-12-30 01:00:00",
     "feed_source": "nanjing",
     "advice": {
-      "summary": "轻度污染，儿童、老人及呼吸敏感人群应减少长时间户外剧烈运动",
-      "outdoor": "减少剧烈运动",
-      "window": "短时通风",
-      "mask": "敏感人群佩戴",
-      "purifier": "建议开启"
+      "summary": "中度污染，外出建议佩戴防护口罩，尽量转为室内活动",
+      "outdoor": "不建议户外",
+      "window": "尽量关闭",
+      "mask": "建议佩戴 KN95",
+      "purifier": "建议中高档"
     }
   },
   "forecast_daily": [
-    {
-      "day": "2026-12-29",
-      "pm25": {
-        "avg": 152,
-        "min": 138,
-        "max": 159
-      },
-      "pm10": {
-        "avg": 53,
-        "min": 46,
-        "max": 58
-      }
-    },
     {
       "day": "2026-12-30",
       "pm25": {
@@ -99,12 +86,6 @@
     }
   ],
   "daily_30d": [
-    {
-      "date": "2026-11-30",
-      "aqi": 122,
-      "pm25": 122,
-      "temp": 8
-    },
     {
       "date": "2026-12-01",
       "aqi": 151,
@@ -278,6 +259,12 @@
       "aqi": 112,
       "pm25": 112,
       "temp": 10
+    },
+    {
+      "date": "2026-12-30",
+      "aqi": 167,
+      "pm25": 167,
+      "temp": 1
     }
   ],
   "hourly_recent": [
@@ -652,6 +639,12 @@
       "aqi": 112,
       "pm25": 112,
       "temp": 10
+    },
+    {
+      "t": "2026-12-30 01:50",
+      "aqi": 167,
+      "pm25": 167,
+      "temp": 1
     }
   ],
   "badge_svg_url": "https://yhyh0000.github.io/aqi-crawler/badges/nanjing.svg"

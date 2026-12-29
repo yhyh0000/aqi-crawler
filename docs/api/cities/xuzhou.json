@@ -2,49 +2,36 @@
   "city": "徐州",
   "en": "xuzhou",
   "region": "华东",
-  "update_time_bjt": "2026-12-29 17:22",
+  "update_time_bjt": "2026-12-30 01:50",
   "latest": {
     "city": "徐州",
     "en": "xuzhou",
     "region": "华东",
-    "aqi": 99,
-    "level": "良",
-    "level_key": "moderate",
-    "icon": "🟡",
-    "pm25": 99,
-    "pm10": 52,
-    "o3": 32.9,
-    "no2": 8.7,
-    "so2": 5.1,
+    "aqi": 137,
+    "level": "轻度污染",
+    "level_key": "usg",
+    "icon": "🟠",
+    "pm25": 137,
+    "pm10": 57,
+    "o3": 17.9,
+    "no2": 13.3,
+    "so2": 4.1,
     "co": 7.3,
     "temp": 11.1,
     "humidity": 78.6,
     "wind": 0.1,
     "dominant": "pm25",
-    "station_time": "2026-12-29 16:00:00",
+    "station_time": "2026-12-30 01:00:00",
     "feed_source": "xuzhou",
     "advice": {
-      "summary": "空气质量良好，大多数人群可正常户外运动",
-      "outdoor": "适宜运动",
-      "window": "可适当通风",
-      "mask": "一般无需",
-      "purifier": "敏感人群可选"
+      "summary": "轻度污染，儿童、老人及呼吸敏感人群应减少长时间户外剧烈运动",
+      "outdoor": "减少剧烈运动",
+      "window": "短时通风",
+      "mask": "敏感人群佩戴",
+      "purifier": "建议开启"
     }
   },
   "forecast_daily": [
-    {
-      "day": "2026-12-29",
-      "pm25": {
-        "avg": 151,
-        "min": 138,
-        "max": 165
-      },
-      "pm10": {
-        "avg": 54,
-        "min": 46,
-        "max": 64
-      }
-    },
     {
       "day": "2026-12-30",
       "pm25": {
@@ -110,6 +97,12 @@
       "aqi": 99,
       "pm25": 99,
       "temp": 11.1
+    },
+    {
+      "date": "2026-12-30",
+      "aqi": 137,
+      "pm25": 137,
+      "temp": 11.1
     }
   ],
   "hourly_recent": [
@@ -135,6 +128,12 @@
       "t": "2026-12-29 17:22",
       "aqi": 99,
       "pm25": 99,
+      "temp": 11.1
+    },
+    {
+      "t": "2026-12-30 01:50",
+      "aqi": 137,
+      "pm25": 137,
       "temp": 11.1
     }
   ],

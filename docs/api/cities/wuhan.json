@@ -2,26 +2,26 @@
   "city": "武汉",
   "en": "wuhan",
   "region": "华中",
-  "update_time_bjt": "2026-12-29 17:22",
+  "update_time_bjt": "2026-12-30 01:50",
   "latest": {
     "city": "武汉",
     "en": "wuhan",
     "region": "华中",
-    "aqi": 152,
+    "aqi": 155,
     "level": "中度污染",
     "level_key": "unhealthy",
     "icon": "🔴",
-    "pm25": 152,
-    "pm10": 55,
-    "o3": 19.5,
-    "no2": 23.8,
-    "so2": 7.6,
-    "co": 10.9,
-    "temp": 11,
-    "humidity": 43,
+    "pm25": 155,
+    "pm10": 64,
+    "o3": 1.7,
+    "no2": 38.4,
+    "so2": 4.6,
+    "co": 7.3,
+    "temp": 8,
+    "humidity": 53,
     "wind": 1.5,
     "dominant": "pm25",
-    "station_time": "2026-12-29 15:00:00",
+    "station_time": "2026-12-30 01:00:00",
     "feed_source": "wuhan",
     "advice": {
       "summary": "中度污染，外出建议佩戴防护口罩，尽量转为室内活动",
@@ -32,19 +32,6 @@
     }
   },
   "forecast_daily": [
-    {
-      "day": "2026-12-29",
-      "pm25": {
-        "avg": 152,
-        "min": 138,
-        "max": 159
-      },
-      "pm10": {
-        "avg": 54,
-        "min": 46,
-        "max": 58
-      }
-    },
     {
       "day": "2026-12-30",
       "pm25": {
@@ -99,12 +86,6 @@
     }
   ],
   "daily_30d": [
-    {
-      "date": "2026-11-30",
-      "aqi": 91,
-      "pm25": 91,
-      "temp": 15
-    },
     {
       "date": "2026-12-01",
       "aqi": 112,
@@ -278,6 +259,12 @@
       "aqi": 152,
       "pm25": 152,
       "temp": 11
+    },
+    {
+      "date": "2026-12-30",
+      "aqi": 155,
+      "pm25": 155,
+      "temp": 8
     }
   ],
   "hourly_recent": [
@@ -652,6 +639,12 @@
       "aqi": 152,
       "pm25": 152,
       "temp": 11
+    },
+    {
+      "t": "2026-12-30 01:50",
+      "aqi": 155,
+      "pm25": 155,
+      "temp": 8
     }
   ],
   "badge_svg_url": "https://yhyh0000.github.io/aqi-crawler/badges/wuhan.svg"

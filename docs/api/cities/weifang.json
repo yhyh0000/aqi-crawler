@@ -2,49 +2,36 @@
   "city": "潍坊",
   "en": "weifang",
   "region": "华东",
-  "update_time_bjt": "2026-12-29 17:22",
+  "update_time_bjt": "2026-12-30 01:50",
   "latest": {
     "city": "潍坊",
     "en": "weifang",
     "region": "华东",
-    "aqi": 72,
-    "level": "良",
-    "level_key": "moderate",
-    "icon": "🟡",
-    "pm25": 72,
-    "pm10": 44,
-    "o3": 31.3,
-    "no2": 10.1,
-    "so2": 4.1,
+    "aqi": 119,
+    "level": "轻度污染",
+    "level_key": "usg",
+    "icon": "🟠",
+    "pm25": 119,
+    "pm10": 57,
+    "o3": 12.2,
+    "no2": 20.2,
+    "so2": 3.6,
     "co": 0.1,
     "temp": 22.6,
     "humidity": 25.1,
     "wind": 2,
     "dominant": "pm25",
-    "station_time": "2026-12-29 14:00:00",
+    "station_time": "2026-12-30 00:00:00",
     "feed_source": "weifang",
     "advice": {
-      "summary": "空气质量良好，大多数人群可正常户外运动",
-      "outdoor": "适宜运动",
-      "window": "可适当通风",
-      "mask": "一般无需",
-      "purifier": "敏感人群可选"
+      "summary": "轻度污染，儿童、老人及呼吸敏感人群应减少长时间户外剧烈运动",
+      "outdoor": "减少剧烈运动",
+      "window": "短时通风",
+      "mask": "敏感人群佩戴",
+      "purifier": "建议开启"
     }
   },
   "forecast_daily": [
-    {
-      "day": "2026-12-29",
-      "pm25": {
-        "avg": 131,
-        "min": 89,
-        "max": 138
-      },
-      "pm10": {
-        "avg": 44,
-        "min": 28,
-        "max": 46
-      }
-    },
     {
       "day": "2026-12-30",
       "pm25": {
@@ -110,6 +97,12 @@
       "aqi": 72,
       "pm25": 72,
       "temp": 22.6
+    },
+    {
+      "date": "2026-12-30",
+      "aqi": 119,
+      "pm25": 119,
+      "temp": 22.6
     }
   ],
   "hourly_recent": [
@@ -135,6 +128,12 @@
       "t": "2026-12-29 17:22",
       "aqi": 72,
       "pm25": 72,
+      "temp": 22.6
+    },
+    {
+      "t": "2026-12-30 01:50",
+      "aqi": 119,
+      "pm25": 119,
       "temp": 22.6
     }
   ],

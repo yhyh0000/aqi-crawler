@@ -2,49 +2,36 @@
   "city": "芜湖",
   "en": "wuhu",
   "region": "华东",
-  "update_time_bjt": "2026-12-29 17:22",
+  "update_time_bjt": "2026-12-30 01:50",
   "latest": {
     "city": "芜湖",
     "en": "wuhu",
     "region": "华东",
-    "aqi": 142,
-    "level": "轻度污染",
-    "level_key": "usg",
-    "icon": "🟠",
-    "pm25": 142,
-    "pm10": 57,
-    "o3": 32.9,
-    "no2": 21.1,
-    "so2": 7.1,
-    "co": 6.4,
-    "temp": 10,
-    "humidity": 37,
-    "wind": 3.6,
+    "aqi": 160,
+    "level": "中度污染",
+    "level_key": "unhealthy",
+    "icon": "🔴",
+    "pm25": 160,
+    "pm10": 82,
+    "o3": 11.4,
+    "no2": 36.2,
+    "so2": 6.6,
+    "co": 10.9,
+    "temp": 1,
+    "humidity": 93,
+    "wind": 1.5,
     "dominant": "pm25",
-    "station_time": "2026-12-29 16:00:00",
+    "station_time": "2026-12-30 01:00:00",
     "feed_source": "wuhu",
     "advice": {
-      "summary": "轻度污染，儿童、老人及呼吸敏感人群应减少长时间户外剧烈运动",
-      "outdoor": "减少剧烈运动",
-      "window": "短时通风",
-      "mask": "敏感人群佩戴",
-      "purifier": "建议开启"
+      "summary": "中度污染，外出建议佩戴防护口罩，尽量转为室内活动",
+      "outdoor": "不建议户外",
+      "window": "尽量关闭",
+      "mask": "建议佩戴 KN95",
+      "purifier": "建议中高档"
     }
   },
   "forecast_daily": [
-    {
-      "day": "2026-12-29",
-      "pm25": {
-        "avg": 144,
-        "min": 104,
-        "max": 159
-      },
-      "pm10": {
-        "avg": 50,
-        "min": 34,
-        "max": 58
-      }
-    },
     {
       "day": "2026-12-30",
       "pm25": {
@@ -110,6 +97,12 @@
       "aqi": 142,
       "pm25": 142,
       "temp": 10
+    },
+    {
+      "date": "2026-12-30",
+      "aqi": 160,
+      "pm25": 160,
+      "temp": 1
     }
   ],
   "hourly_recent": [
@@ -136,6 +129,12 @@
       "aqi": 142,
       "pm25": 142,
       "temp": 10
+    },
+    {
+      "t": "2026-12-30 01:50",
+      "aqi": 160,
+      "pm25": 160,
+      "temp": 1
     }
   ],
   "badge_svg_url": "https://yhyh0000.github.io/aqi-crawler/badges/wuhu.svg"

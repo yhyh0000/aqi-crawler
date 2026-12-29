@@ -2,26 +2,26 @@
   "city": "香港",
   "en": "hongkong",
   "region": "港澳台",
-  "update_time_bjt": "2026-12-29 17:22",
+  "update_time_bjt": "2026-12-30 01:50",
   "latest": {
     "city": "香港",
     "en": "hongkong",
     "region": "港澳台",
-    "aqi": 91,
+    "aqi": 73,
     "level": "良",
     "level_key": "moderate",
     "icon": "🟡",
-    "pm25": 91,
-    "pm10": 52,
-    "o3": 6,
-    "no2": 65.6,
-    "so2": 6.1,
-    "co": 6.1,
-    "temp": 18.8,
-    "humidity": 42,
-    "wind": 10,
+    "pm25": 73,
+    "pm10": 29,
+    "o3": 13.7,
+    "no2": 36.6,
+    "so2": 3.6,
+    "co": 4.7,
+    "temp": 17.2,
+    "humidity": 69.5,
+    "wind": 4.5,
     "dominant": "pm25",
-    "station_time": "2026-12-29 16:00:00",
+    "station_time": "2026-12-30 01:00:00",
     "feed_source": "hongkong",
     "advice": {
       "summary": "空气质量良好，大多数人群可正常户外运动",
@@ -32,19 +32,6 @@
     }
   },
   "forecast_daily": [
-    {
-      "day": "2026-12-29",
-      "pm25": {
-        "avg": 78,
-        "min": 68,
-        "max": 110
-      },
-      "pm10": {
-        "avg": 46,
-        "min": 41,
-        "max": 46
-      }
-    },
     {
       "day": "2026-12-30",
       "pm25": {
@@ -99,12 +86,6 @@
     }
   ],
   "daily_30d": [
-    {
-      "date": "2026-11-30",
-      "aqi": 83,
-      "pm25": 83,
-      "temp": 22.7
-    },
     {
       "date": "2026-12-01",
       "aqi": 86,
@@ -278,6 +259,12 @@
       "aqi": 91,
       "pm25": 91,
       "temp": 18.8
+    },
+    {
+      "date": "2026-12-30",
+      "aqi": 73,
+      "pm25": 73,
+      "temp": 17.2
     }
   ],
   "hourly_recent": [
@@ -652,6 +639,12 @@
       "aqi": 91,
       "pm25": 91,
       "temp": 18.8
+    },
+    {
+      "t": "2026-12-30 01:50",
+      "aqi": 73,
+      "pm25": 73,
+      "temp": 17.2
     }
   ],
   "badge_svg_url": "https://yhyh0000.github.io/aqi-crawler/badges/hongkong.svg"

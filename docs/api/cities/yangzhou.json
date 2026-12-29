@@ -2,7 +2,7 @@
   "city": "扬州",
   "en": "yangzhou",
   "region": "华东",
-  "update_time_bjt": "2026-12-29 17:22",
+  "update_time_bjt": "2026-12-30 01:50",
   "latest": {
     "city": "扬州",
     "en": "yangzhou",
@@ -12,16 +12,16 @@
     "level_key": "unhealthy",
     "icon": "🔴",
     "pm25": 151,
-    "pm10": 75,
-    "o3": 36.2,
-    "no2": 13.3,
-    "so2": 6.1,
+    "pm10": 68,
+    "o3": 18.3,
+    "no2": 15.1,
+    "so2": 4.6,
     "co": 7.3,
-    "temp": 10,
-    "humidity": 37,
-    "wind": 3.6,
+    "temp": 1,
+    "humidity": 93,
+    "wind": 1.5,
     "dominant": "pm25",
-    "station_time": "2026-12-29 16:00:00",
+    "station_time": "2026-12-30 01:00:00",
     "feed_source": "yangzhou",
     "advice": {
       "summary": "中度污染，外出建议佩戴防护口罩，尽量转为室内活动",
@@ -32,19 +32,6 @@
     }
   },
   "forecast_daily": [
-    {
-      "day": "2026-12-29",
-      "pm25": {
-        "avg": 149,
-        "min": 138,
-        "max": 159
-      },
-      "pm10": {
-        "avg": 52,
-        "min": 46,
-        "max": 58
-      }
-    },
     {
       "day": "2026-12-30",
       "pm25": {
@@ -110,6 +97,12 @@
       "aqi": 151,
       "pm25": 151,
       "temp": 10
+    },
+    {
+      "date": "2026-12-30",
+      "aqi": 151,
+      "pm25": 151,
+      "temp": 1
     }
   ],
   "hourly_recent": [
@@ -136,6 +129,12 @@
       "aqi": 151,
       "pm25": 151,
       "temp": 10
+    },
+    {
+      "t": "2026-12-30 01:50",
+      "aqi": 151,
+      "pm25": 151,
+      "temp": 1
     }
   ],
   "badge_svg_url": "https://yhyh0000.github.io/aqi-crawler/badges/yangzhou.svg"

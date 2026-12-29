@@ -2,26 +2,26 @@
   "city": "兰州",
   "en": "lanzhou",
   "region": "西北",
-  "update_time_bjt": "2026-12-29 17:22",
+  "update_time_bjt": "2026-12-30 01:50",
   "latest": {
     "city": "兰州",
     "en": "lanzhou",
     "region": "西北",
-    "aqi": 186,
+    "aqi": 151,
     "level": "中度污染",
     "level_key": "unhealthy",
     "icon": "🔴",
-    "pm25": 186,
-    "pm10": 98,
-    "o3": 13.5,
-    "no2": 56.8,
-    "so2": 6.1,
-    "co": 19.9,
-    "temp": -1,
-    "humidity": 50,
-    "wind": 1.5,
+    "pm25": 151,
+    "pm10": 61,
+    "o3": 26.9,
+    "no2": 12.4,
+    "so2": 3.1,
+    "co": 9.1,
+    "temp": -10,
+    "humidity": 56,
+    "wind": 0.5,
     "dominant": "pm25",
-    "station_time": "2026-12-29 16:00:00",
+    "station_time": "2026-12-30 01:00:00",
     "feed_source": "lanzhou",
     "advice": {
       "summary": "中度污染，外出建议佩戴防护口罩，尽量转为室内活动",
@@ -32,19 +32,6 @@
     }
   },
   "forecast_daily": [
-    {
-      "day": "2026-12-29",
-      "pm25": {
-        "avg": 80,
-        "min": 68,
-        "max": 89
-      },
-      "pm10": {
-        "avg": 24,
-        "min": 19,
-        "max": 28
-      }
-    },
     {
       "day": "2026-12-30",
       "pm25": {
@@ -99,12 +86,6 @@
     }
   ],
   "daily_30d": [
-    {
-      "date": "2026-11-30",
-      "aqi": 239,
-      "pm25": 239,
-      "temp": 1
-    },
     {
       "date": "2026-12-01",
       "aqi": 167,
@@ -278,6 +259,12 @@
       "aqi": 186,
       "pm25": 186,
       "temp": -1
+    },
+    {
+      "date": "2026-12-30",
+      "aqi": 151,
+      "pm25": 151,
+      "temp": -10
     }
   ],
   "hourly_recent": [
@@ -652,6 +639,12 @@
       "aqi": 186,
       "pm25": 186,
       "temp": -1
+    },
+    {
+      "t": "2026-12-30 01:50",
+      "aqi": 151,
+      "pm25": 151,
+      "temp": -10
     }
   ],
   "badge_svg_url": "https://yhyh0000.github.io/aqi-crawler/badges/lanzhou.svg"

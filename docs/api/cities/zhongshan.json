@@ -2,26 +2,26 @@
   "city": "中山",
   "en": "zhongshan",
   "region": "华南",
-  "update_time_bjt": "2026-12-29 17:22",
+  "update_time_bjt": "2026-12-30 01:50",
   "latest": {
     "city": "中山",
     "en": "zhongshan",
     "region": "华南",
-    "aqi": 119,
+    "aqi": 137,
     "level": "轻度污染",
     "level_key": "usg",
     "icon": "🟠",
-    "pm25": 119,
-    "pm10": 56,
-    "o3": 24,
-    "no2": 28.4,
-    "so2": 2.6,
-    "co": 4.6,
-    "temp": 17.5,
-    "humidity": 51.5,
-    "wind": 5.1,
+    "pm25": 137,
+    "pm10": 62,
+    "o3": 0.9,
+    "no2": 40.3,
+    "so2": 5.1,
+    "co": 8.2,
+    "temp": 16,
+    "humidity": 67,
+    "wind": 0.5,
     "dominant": "pm25",
-    "station_time": "2026-12-29 16:00:00",
+    "station_time": "2026-12-30 01:00:00",
     "feed_source": "zhongshan",
     "advice": {
       "summary": "轻度污染，儿童、老人及呼吸敏感人群应减少长时间户外剧烈运动",
@@ -32,19 +32,6 @@
     }
   },
   "forecast_daily": [
-    {
-      "day": "2026-12-29",
-      "pm25": {
-        "avg": 140,
-        "min": 138,
-        "max": 146
-      },
-      "pm10": {
-        "avg": 50,
-        "min": 46,
-        "max": 58
-      }
-    },
     {
       "day": "2026-12-30",
       "pm25": {
@@ -110,6 +97,12 @@
       "aqi": 119,
       "pm25": 119,
       "temp": 17.5
+    },
+    {
+      "date": "2026-12-30",
+      "aqi": 137,
+      "pm25": 137,
+      "temp": 16
     }
   ],
   "hourly_recent": [
@@ -136,6 +129,12 @@
       "aqi": 119,
       "pm25": 119,
       "temp": 17.5
+    },
+    {
+      "t": "2026-12-30 01:50",
+      "aqi": 137,
+      "pm25": 137,
+      "temp": 16
     }
   ],
   "badge_svg_url": "https://yhyh0000.github.io/aqi-crawler/badges/zhongshan.svg"

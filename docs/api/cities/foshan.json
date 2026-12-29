@@ -2,49 +2,36 @@
   "city": "佛山",
   "en": "foshan",
   "region": "华南",
-  "update_time_bjt": "2026-12-29 17:22",
+  "update_time_bjt": "2026-12-30 01:50",
   "latest": {
     "city": "佛山",
     "en": "foshan",
     "region": "华南",
-    "aqi": 144,
-    "level": "轻度污染",
-    "level_key": "usg",
-    "icon": "🟠",
-    "pm25": 144,
-    "pm10": 68,
-    "o3": 13.9,
-    "no2": 34.3,
+    "aqi": 154,
+    "level": "中度污染",
+    "level_key": "unhealthy",
+    "icon": "🔴",
+    "pm25": 154,
+    "pm10": 70,
+    "o3": 0.9,
+    "no2": 39.8,
     "so2": 2.6,
-    "co": 7.3,
-    "temp": 17,
-    "humidity": 42,
+    "co": 10.9,
+    "temp": 15,
+    "humidity": 67,
     "wind": 0.5,
     "dominant": "pm25",
-    "station_time": "2026-12-29 16:00:00",
+    "station_time": "2026-12-30 01:00:00",
     "feed_source": "foshan",
     "advice": {
-      "summary": "轻度污染，儿童、老人及呼吸敏感人群应减少长时间户外剧烈运动",
-      "outdoor": "减少剧烈运动",
-      "window": "短时通风",
-      "mask": "敏感人群佩戴",
-      "purifier": "建议开启"
+      "summary": "中度污染，外出建议佩戴防护口罩，尽量转为室内活动",
+      "outdoor": "不建议户外",
+      "window": "尽量关闭",
+      "mask": "建议佩戴 KN95",
+      "purifier": "建议中高档"
     }
   },
   "forecast_daily": [
-    {
-      "day": "2026-12-29",
-      "pm25": {
-        "avg": 147,
-        "min": 138,
-        "max": 159
-      },
-      "pm10": {
-        "avg": 52,
-        "min": 46,
-        "max": 58
-      }
-    },
     {
       "day": "2026-12-30",
       "pm25": {
@@ -110,6 +97,12 @@
       "aqi": 144,
       "pm25": 144,
       "temp": 17
+    },
+    {
+      "date": "2026-12-30",
+      "aqi": 154,
+      "pm25": 154,
+      "temp": 15
     }
   ],
   "hourly_recent": [
@@ -136,6 +129,12 @@
       "aqi": 144,
       "pm25": 144,
       "temp": 17
+    },
+    {
+      "t": "2026-12-30 01:50",
+      "aqi": 154,
+      "pm25": 154,
+      "temp": 15
     }
   ],
   "badge_svg_url": "https://yhyh0000.github.io/aqi-crawler/badges/foshan.svg"

@@ -2,49 +2,36 @@
   "city": "哈尔滨",
   "en": "harbin",
   "region": "东北",
-  "update_time_bjt": "2026-12-29 17:22",
+  "update_time_bjt": "2026-12-30 01:50",
   "latest": {
     "city": "哈尔滨",
     "en": "harbin",
     "region": "东北",
-    "aqi": 61,
-    "level": "良",
-    "level_key": "moderate",
-    "icon": "🟡",
-    "pm25": 61,
-    "pm10": 33,
-    "o3": 19.5,
-    "no2": 8.3,
-    "so2": 5.1,
-    "co": 6.4,
-    "temp": -11,
-    "humidity": 56,
-    "wind": 1.5,
+    "aqi": 158,
+    "level": "中度污染",
+    "level_key": "unhealthy",
+    "icon": "🔴",
+    "pm25": 158,
+    "pm10": 67,
+    "o3": 5.7,
+    "no2": 18.3,
+    "so2": 6.6,
+    "co": 10,
+    "temp": -16,
+    "humidity": 71,
+    "wind": 0.5,
     "dominant": "pm25",
-    "station_time": "2026-12-29 16:00:00",
+    "station_time": "2026-12-30 01:00:00",
     "feed_source": "harbin",
     "advice": {
-      "summary": "空气质量良好，大多数人群可正常户外运动",
-      "outdoor": "适宜运动",
-      "window": "可适当通风",
-      "mask": "一般无需",
-      "purifier": "敏感人群可选"
+      "summary": "中度污染，外出建议佩戴防护口罩，尽量转为室内活动",
+      "outdoor": "不建议户外",
+      "window": "尽量关闭",
+      "mask": "建议佩戴 KN95",
+      "purifier": "建议中高档"
     }
   },
   "forecast_daily": [
-    {
-      "day": "2026-12-29",
-      "pm25": {
-        "avg": 78,
-        "min": 68,
-        "max": 89
-      },
-      "pm10": {
-        "avg": 24,
-        "min": 19,
-        "max": 28
-      }
-    },
     {
       "day": "2026-12-30",
       "pm25": {
@@ -99,12 +86,6 @@
     }
   ],
   "daily_30d": [
-    {
-      "date": "2026-11-30",
-      "aqi": 155,
-      "pm25": 155,
-      "temp": -6
-    },
     {
       "date": "2026-12-01",
       "aqi": 61,
@@ -278,6 +259,12 @@
       "aqi": 61,
       "pm25": 61,
       "temp": -11
+    },
+    {
+      "date": "2026-12-30",
+      "aqi": 158,
+      "pm25": 158,
+      "temp": -16
     }
   ],
   "hourly_recent": [
@@ -652,6 +639,12 @@
       "aqi": 61,
       "pm25": 61,
       "temp": -11
+    },
+    {
+      "t": "2026-12-30 01:50",
+      "aqi": 158,
+      "pm25": 158,
+      "temp": -16
     }
   ],
   "badge_svg_url": "https://yhyh0000.github.io/aqi-crawler/badges/harbin.svg"

@@ -2,49 +2,36 @@
   "city": "南宁",
   "en": "nanning",
   "region": "华南",
-  "update_time_bjt": "2026-12-29 17:22",
+  "update_time_bjt": "2026-12-30 01:50",
   "latest": {
     "city": "南宁",
     "en": "nanning",
     "region": "华南",
-    "aqi": 147,
-    "level": "轻度污染",
-    "level_key": "usg",
-    "icon": "🟠",
-    "pm25": 147,
-    "pm10": 55,
-    "o3": 43.1,
-    "no2": 14.2,
-    "so2": 4.6,
-    "co": 9.1,
-    "temp": 17,
-    "humidity": 45,
+    "aqi": 172,
+    "level": "中度污染",
+    "level_key": "unhealthy",
+    "icon": "🔴",
+    "pm25": 172,
+    "pm10": 77,
+    "o3": 16.7,
+    "no2": 14.7,
+    "so2": 3.6,
+    "co": 8.2,
+    "temp": 14,
+    "humidity": 71,
     "wind": 0.5,
     "dominant": "pm25",
-    "station_time": "2026-12-29 16:00:00",
+    "station_time": "2026-12-30 01:00:00",
     "feed_source": "nanning",
     "advice": {
-      "summary": "轻度污染，儿童、老人及呼吸敏感人群应减少长时间户外剧烈运动",
-      "outdoor": "减少剧烈运动",
-      "window": "短时通风",
-      "mask": "敏感人群佩戴",
-      "purifier": "建议开启"
+      "summary": "中度污染，外出建议佩戴防护口罩，尽量转为室内活动",
+      "outdoor": "不建议户外",
+      "window": "尽量关闭",
+      "mask": "建议佩戴 KN95",
+      "purifier": "建议中高档"
     }
   },
   "forecast_daily": [
-    {
-      "day": "2026-12-29",
-      "pm25": {
-        "avg": 114,
-        "min": 89,
-        "max": 123
-      },
-      "pm10": {
-        "avg": 44,
-        "min": 28,
-        "max": 46
-      }
-    },
     {
       "day": "2026-12-30",
       "pm25": {
@@ -99,12 +86,6 @@
     }
   ],
   "daily_30d": [
-    {
-      "date": "2026-11-30",
-      "aqi": 151,
-      "pm25": 151,
-      "temp": 20
-    },
     {
       "date": "2026-12-01",
       "aqi": 137,
@@ -278,6 +259,12 @@
       "aqi": 147,
       "pm25": 147,
       "temp": 17
+    },
+    {
+      "date": "2026-12-30",
+      "aqi": 172,
+      "pm25": 172,
+      "temp": 14
     }
   ],
   "hourly_recent": [
@@ -652,6 +639,12 @@
       "aqi": 147,
       "pm25": 147,
       "temp": 17
+    },
+    {
+      "t": "2026-12-30 01:50",
+      "aqi": 172,
+      "pm25": 172,
+      "temp": 14
     }
   ],
   "badge_svg_url": "https://yhyh0000.github.io/aqi-crawler/badges/nanning.svg"
