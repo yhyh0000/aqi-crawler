@@ -2,26 +2,26 @@
   "city": "惠州",
   "en": "huizhou",
   "region": "华南",
-  "update_time_bjt": "2026-12-29 09:43",
+  "update_time_bjt": "2026-12-29 17:22",
   "latest": {
     "city": "惠州",
     "en": "huizhou",
     "region": "华南",
-    "aqi": 70,
+    "aqi": 63,
     "level": "良",
     "level_key": "moderate",
     "icon": "🟡",
-    "pm25": 70,
+    "pm25": 63,
     "pm10": 30,
-    "o3": 15.5,
-    "no2": 8.3,
-    "so2": 8.7,
-    "co": 4.6,
-    "temp": 15.7,
-    "humidity": 63.1,
+    "o3": 37.8,
+    "no2": 6,
+    "so2": 5.1,
+    "co": 3.7,
+    "temp": 18.5,
+    "humidity": 68.1,
     "wind": 1,
     "dominant": "pm25",
-    "station_time": "2026-12-29 08:00:00",
+    "station_time": "2026-12-29 16:00:00",
     "feed_source": "huizhou",
     "advice": {
       "summary": "空气质量良好，大多数人群可正常户外运动",
@@ -107,9 +107,9 @@
     },
     {
       "date": "2026-12-29",
-      "aqi": 70,
-      "pm25": 70,
-      "temp": 15.7
+      "aqi": 63,
+      "pm25": 63,
+      "temp": 18.5
     }
   ],
   "hourly_recent": [
@@ -130,6 +130,12 @@
       "aqi": 70,
       "pm25": 70,
       "temp": 15.7
+    },
+    {
+      "t": "2026-12-29 17:22",
+      "aqi": 63,
+      "pm25": 63,
+      "temp": 18.5
     }
   ],
   "badge_svg_url": "https://yhyh0000.github.io/aqi-crawler/badges/huizhou.svg"

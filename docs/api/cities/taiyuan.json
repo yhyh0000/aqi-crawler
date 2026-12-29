@@ -2,26 +2,26 @@
   "city": "太原",
   "en": "taiyuan",
   "region": "华北",
-  "update_time_bjt": "2026-12-29 09:43",
+  "update_time_bjt": "2026-12-29 17:22",
   "latest": {
     "city": "太原",
     "en": "taiyuan",
     "region": "华北",
-    "aqi": 53,
+    "aqi": 65,
     "level": "良",
     "level_key": "moderate",
     "icon": "🟡",
-    "pm25": 53,
-    "pm10": 38,
-    "o3": 13,
-    "no2": 14.2,
-    "so2": 5.1,
-    "co": 4.6,
-    "temp": -6,
-    "humidity": 49,
-    "wind": 1.5,
+    "pm25": 65,
+    "pm10": 41,
+    "o3": 24.4,
+    "no2": 13.3,
+    "so2": 8.2,
+    "co": 5.5,
+    "temp": 4,
+    "humidity": 19,
+    "wind": 0.5,
     "dominant": "pm25",
-    "station_time": "2026-12-29 09:00:00",
+    "station_time": "2026-12-29 16:00:00",
     "feed_source": "taiyuan",
     "advice": {
       "summary": "空气质量良好，大多数人群可正常户外运动",
@@ -275,9 +275,9 @@
     },
     {
       "date": "2026-12-29",
-      "aqi": 53,
-      "pm25": 53,
-      "temp": -6
+      "aqi": 65,
+      "pm25": 65,
+      "temp": 4
     }
   ],
   "hourly_recent": [
@@ -646,6 +646,12 @@
       "aqi": 53,
       "pm25": 53,
       "temp": -6
+    },
+    {
+      "t": "2026-12-29 17:22",
+      "aqi": 65,
+      "pm25": 65,
+      "temp": 4
     }
   ],
   "badge_svg_url": "https://yhyh0000.github.io/aqi-crawler/badges/taiyuan.svg"

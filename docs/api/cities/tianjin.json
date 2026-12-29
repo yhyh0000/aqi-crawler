@@ -2,7 +2,7 @@
   "city": "天津",
   "en": "tianjin",
   "region": "华北",
-  "update_time_bjt": "2026-12-29 09:43",
+  "update_time_bjt": "2026-12-29 17:22",
   "latest": {
     "city": "天津",
     "en": "tianjin",
@@ -12,16 +12,16 @@
     "level_key": "usg",
     "icon": "🟠",
     "pm25": 102,
-    "pm10": 68,
-    "o3": 5.3,
-    "no2": 27.9,
-    "so2": 4.6,
-    "co": 6.4,
-    "temp": -1,
-    "humidity": 59,
+    "pm10": 58,
+    "o3": 22.4,
+    "no2": 13.8,
+    "so2": 3.1,
+    "co": 3.7,
+    "temp": 5,
+    "humidity": 23,
     "wind": 0.5,
     "dominant": "pm25",
-    "station_time": "2026-12-29 09:00:00",
+    "station_time": "2026-12-29 16:00:00",
     "feed_source": "tianjin",
     "advice": {
       "summary": "轻度污染，儿童、老人及呼吸敏感人群应减少长时间户外剧烈运动",
@@ -277,7 +277,7 @@
       "date": "2026-12-29",
       "aqi": 102,
       "pm25": 102,
-      "temp": -1
+      "temp": 5
     }
   ],
   "hourly_recent": [
@@ -646,6 +646,12 @@
       "aqi": 102,
       "pm25": 102,
       "temp": -1
+    },
+    {
+      "t": "2026-12-29 17:22",
+      "aqi": 102,
+      "pm25": 102,
+      "temp": 5
     }
   ],
   "badge_svg_url": "https://yhyh0000.github.io/aqi-crawler/badges/tianjin.svg"

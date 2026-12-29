@@ -2,33 +2,33 @@
   "city": "武汉",
   "en": "wuhan",
   "region": "华中",
-  "update_time_bjt": "2026-12-29 09:43",
+  "update_time_bjt": "2026-12-29 17:22",
   "latest": {
     "city": "武汉",
     "en": "wuhan",
     "region": "华中",
-    "aqi": 139,
-    "level": "轻度污染",
-    "level_key": "usg",
-    "icon": "🟠",
-    "pm25": 139,
+    "aqi": 152,
+    "level": "中度污染",
+    "level_key": "unhealthy",
+    "icon": "🔴",
+    "pm25": 152,
     "pm10": 55,
-    "o3": 13,
-    "no2": 19.2,
-    "so2": 3.1,
-    "co": 3.7,
-    "temp": 8,
-    "humidity": 57,
-    "wind": 2.5,
+    "o3": 19.5,
+    "no2": 23.8,
+    "so2": 7.6,
+    "co": 10.9,
+    "temp": 11,
+    "humidity": 43,
+    "wind": 1.5,
     "dominant": "pm25",
-    "station_time": "2026-12-29 09:00:00",
+    "station_time": "2026-12-29 15:00:00",
     "feed_source": "wuhan",
     "advice": {
-      "summary": "轻度污染，儿童、老人及呼吸敏感人群应减少长时间户外剧烈运动",
-      "outdoor": "减少剧烈运动",
-      "window": "短时通风",
-      "mask": "敏感人群佩戴",
-      "purifier": "建议开启"
+      "summary": "中度污染，外出建议佩戴防护口罩，尽量转为室内活动",
+      "outdoor": "不建议户外",
+      "window": "尽量关闭",
+      "mask": "建议佩戴 KN95",
+      "purifier": "建议中高档"
     }
   },
   "forecast_daily": [
@@ -275,9 +275,9 @@
     },
     {
       "date": "2026-12-29",
-      "aqi": 139,
-      "pm25": 139,
-      "temp": 8
+      "aqi": 152,
+      "pm25": 152,
+      "temp": 11
     }
   ],
   "hourly_recent": [
@@ -646,6 +646,12 @@
       "aqi": 139,
       "pm25": 139,
       "temp": 8
+    },
+    {
+      "t": "2026-12-29 17:22",
+      "aqi": 152,
+      "pm25": 152,
+      "temp": 11
     }
   ],
   "badge_svg_url": "https://yhyh0000.github.io/aqi-crawler/badges/wuhan.svg"

@@ -2,33 +2,33 @@
   "city": "上海",
   "en": "shanghai",
   "region": "华东",
-  "update_time_bjt": "2026-12-29 09:43",
+  "update_time_bjt": "2026-12-29 17:22",
   "latest": {
     "city": "上海",
     "en": "shanghai",
     "region": "华东",
-    "aqi": 132,
-    "level": "轻度污染",
-    "level_key": "usg",
-    "icon": "🟠",
-    "pm25": 132,
-    "pm10": 64,
-    "o3": 8.2,
-    "no2": 48,
-    "so2": 6.6,
-    "co": 11.8,
-    "temp": 9,
-    "humidity": 53,
-    "wind": 0.2,
+    "aqi": 153,
+    "level": "中度污染",
+    "level_key": "unhealthy",
+    "icon": "🔴",
+    "pm25": 153,
+    "pm10": 65,
+    "o3": 29.7,
+    "no2": 24.3,
+    "so2": 5.1,
+    "co": 6.4,
+    "temp": 10.5,
+    "humidity": 38,
+    "wind": 3,
     "dominant": "pm25",
-    "station_time": "2026-12-29 09:00:00",
+    "station_time": "2026-12-29 16:00:00",
     "feed_source": "shanghai",
     "advice": {
-      "summary": "轻度污染，儿童、老人及呼吸敏感人群应减少长时间户外剧烈运动",
-      "outdoor": "减少剧烈运动",
-      "window": "短时通风",
-      "mask": "敏感人群佩戴",
-      "purifier": "建议开启"
+      "summary": "中度污染，外出建议佩戴防护口罩，尽量转为室内活动",
+      "outdoor": "不建议户外",
+      "window": "尽量关闭",
+      "mask": "建议佩戴 KN95",
+      "purifier": "建议中高档"
     }
   },
   "forecast_daily": [
@@ -275,9 +275,9 @@
     },
     {
       "date": "2026-12-29",
-      "aqi": 132,
-      "pm25": 132,
-      "temp": 9
+      "aqi": 153,
+      "pm25": 153,
+      "temp": 10.5
     }
   ],
   "hourly_recent": [
@@ -646,6 +646,12 @@
       "aqi": 132,
       "pm25": 132,
       "temp": 9
+    },
+    {
+      "t": "2026-12-29 17:22",
+      "aqi": 153,
+      "pm25": 153,
+      "temp": 10.5
     }
   ],
   "badge_svg_url": "https://yhyh0000.github.io/aqi-crawler/badges/shanghai.svg"

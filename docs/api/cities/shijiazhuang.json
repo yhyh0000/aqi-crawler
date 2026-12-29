@@ -2,7 +2,7 @@
   "city": "石家庄",
   "en": "shijiazhuang",
   "region": "华北",
-  "update_time_bjt": "2026-12-29 09:43",
+  "update_time_bjt": "2026-12-29 17:22",
   "latest": {
     "city": "石家庄",
     "en": "shijiazhuang",
@@ -12,16 +12,16 @@
     "level_key": "moderate",
     "icon": "🟡",
     "pm25": 93,
-    "pm10": 69,
-    "o3": 2.9,
-    "no2": 25.2,
-    "so2": 3.6,
-    "co": 10,
-    "temp": -1,
-    "humidity": 59,
+    "pm10": 60,
+    "o3": 26.4,
+    "no2": 14.2,
+    "so2": 8.2,
+    "co": 8.2,
+    "temp": 7,
+    "humidity": 24,
     "wind": 1.5,
     "dominant": "pm25",
-    "station_time": "2026-12-29 09:00:00",
+    "station_time": "2026-12-29 16:00:00",
     "feed_source": "shijiazhuang",
     "advice": {
       "summary": "空气质量良好，大多数人群可正常户外运动",
@@ -277,7 +277,7 @@
       "date": "2026-12-29",
       "aqi": 93,
       "pm25": 93,
-      "temp": -1
+      "temp": 7
     }
   ],
   "hourly_recent": [
@@ -646,6 +646,12 @@
       "aqi": 93,
       "pm25": 93,
       "temp": -1
+    },
+    {
+      "t": "2026-12-29 17:22",
+      "aqi": 93,
+      "pm25": 93,
+      "temp": 7
     }
   ],
   "badge_svg_url": "https://yhyh0000.github.io/aqi-crawler/badges/shijiazhuang.svg"

@@ -2,7 +2,7 @@
   "city": "南京",
   "en": "nanjing",
   "region": "华东",
-  "update_time_bjt": "2026-12-29 09:43",
+  "update_time_bjt": "2026-12-29 17:22",
   "latest": {
     "city": "南京",
     "en": "nanjing",
@@ -12,16 +12,16 @@
     "level_key": "usg",
     "icon": "🟠",
     "pm25": 112,
-    "pm10": 56,
-    "o3": 3.7,
-    "no2": 48,
+    "pm10": 54,
+    "o3": 35,
+    "no2": 14.2,
     "so2": 3.1,
-    "co": 12.7,
-    "temp": 2,
-    "humidity": 93,
-    "wind": 0.5,
+    "co": 6.4,
+    "temp": 10,
+    "humidity": 37,
+    "wind": 3.6,
     "dominant": "pm25",
-    "station_time": "2026-12-29 09:00:00",
+    "station_time": "2026-12-29 16:00:00",
     "feed_source": "nanjing",
     "advice": {
       "summary": "轻度污染，儿童、老人及呼吸敏感人群应减少长时间户外剧烈运动",
@@ -277,7 +277,7 @@
       "date": "2026-12-29",
       "aqi": 112,
       "pm25": 112,
-      "temp": 2
+      "temp": 10
     }
   ],
   "hourly_recent": [
@@ -646,6 +646,12 @@
       "aqi": 112,
       "pm25": 112,
       "temp": 2
+    },
+    {
+      "t": "2026-12-29 17:22",
+      "aqi": 112,
+      "pm25": 112,
+      "temp": 10
     }
   ],
   "badge_svg_url": "https://yhyh0000.github.io/aqi-crawler/badges/nanjing.svg"

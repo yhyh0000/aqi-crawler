@@ -2,26 +2,26 @@
   "city": "成都",
   "en": "chengdu",
   "region": "西南",
-  "update_time_bjt": "2026-12-29 09:43",
+  "update_time_bjt": "2026-12-29 17:22",
   "latest": {
     "city": "成都",
     "en": "chengdu",
     "region": "西南",
-    "aqi": 165,
+    "aqi": 162,
     "level": "中度污染",
     "level_key": "unhealthy",
     "icon": "🔴",
-    "pm25": 165,
-    "pm10": 76,
-    "o3": 0.9,
-    "no2": 26.6,
-    "so2": 4.1,
-    "co": 10,
-    "temp": 4,
-    "humidity": 93,
-    "wind": 0.5,
+    "pm25": 162,
+    "pm10": 74,
+    "o3": 40.3,
+    "no2": 9.2,
+    "so2": 4.6,
+    "co": 6.4,
+    "temp": 13,
+    "humidity": 40,
+    "wind": 2.5,
     "dominant": "pm25",
-    "station_time": "2026-12-29 09:00:00",
+    "station_time": "2026-12-29 16:00:00",
     "feed_source": "chengdu",
     "advice": {
       "summary": "中度污染，外出建议佩戴防护口罩，尽量转为室内活动",
@@ -275,9 +275,9 @@
     },
     {
       "date": "2026-12-29",
-      "aqi": 165,
-      "pm25": 165,
-      "temp": 4
+      "aqi": 162,
+      "pm25": 162,
+      "temp": 13
     }
   ],
   "hourly_recent": [
@@ -634,6 +634,12 @@
       "aqi": 165,
       "pm25": 165,
       "temp": 4
+    },
+    {
+      "t": "2026-12-29 17:22",
+      "aqi": 162,
+      "pm25": 162,
+      "temp": 13
     }
   ],
   "badge_svg_url": "https://yhyh0000.github.io/aqi-crawler/badges/chengdu.svg"
