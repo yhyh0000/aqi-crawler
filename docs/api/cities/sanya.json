@@ -2,7 +2,7 @@
   "city": "三亚",
   "en": "sanya",
   "region": "华南",
-  "update_time_bjt": "2026-12-30 01:50",
+  "update_time_bjt": "2026-12-30 07:23",
   "latest": {
     "city": "三亚",
     "en": "sanya",
@@ -12,16 +12,16 @@
     "level_key": "moderate",
     "icon": "🟡",
     "pm25": 80,
-    "pm10": 25,
-    "o3": 27.3,
-    "no2": 6.9,
-    "so2": 1.1,
+    "pm10": 32,
+    "o3": 21.2,
+    "no2": 5.5,
+    "so2": 1.6,
     "co": 5.8,
-    "temp": 22,
-    "humidity": 78,
+    "temp": 20,
+    "humidity": 82,
     "wind": 0.5,
     "dominant": "pm25",
-    "station_time": "2026-12-30 01:00:00",
+    "station_time": "2026-12-30 06:00:00",
     "feed_source": "sanya",
     "advice": {
       "summary": "空气质量良好，大多数人群可正常户外运动",
@@ -35,53 +35,66 @@
     {
       "day": "2026-12-30",
       "pm25": {
-        "avg": 53,
-        "min": 42,
-        "max": 68
+        "avg": 73,
+        "min": 63,
+        "max": 89
       },
       "pm10": {
-        "avg": 20,
+        "avg": 27,
         "min": 19,
-        "max": 27
+        "max": 36
       }
     },
     {
       "day": "2026-12-31",
       "pm25": {
         "avg": 35,
-        "min": 25,
-        "max": 52
+        "min": 29,
+        "max": 59
       },
       "pm10": {
-        "avg": 13,
-        "min": 9,
+        "avg": 16,
+        "min": 10,
         "max": 19
       }
     },
     {
       "day": "2027-01-01",
       "pm25": {
-        "avg": 61,
-        "min": 29,
-        "max": 89
+        "avg": 100,
+        "min": 38,
+        "max": 152
       },
       "pm10": {
-        "avg": 21,
-        "min": 11,
-        "max": 36
+        "avg": 37,
+        "min": 15,
+        "max": 61
       }
     },
     {
       "day": "2027-01-02",
       "pm25": {
-        "avg": 76,
-        "min": 70,
-        "max": 89
+        "avg": 96,
+        "min": 68,
+        "max": 151
       },
       "pm10": {
-        "avg": 31,
-        "min": 30,
-        "max": 32
+        "avg": 42,
+        "min": 24,
+        "max": 60
+      }
+    },
+    {
+      "day": "2027-01-03",
+      "pm25": {
+        "avg": 138,
+        "min": 138,
+        "max": 138
+      },
+      "pm10": {
+        "avg": 50,
+        "min": 46,
+        "max": 53
       }
     }
   ],
@@ -102,7 +115,7 @@
       "date": "2026-12-30",
       "aqi": 80,
       "pm25": 80,
-      "temp": 22
+      "temp": 20
     }
   ],
   "hourly_recent": [
@@ -135,6 +148,12 @@
       "aqi": 80,
       "pm25": 80,
       "temp": 22
+    },
+    {
+      "t": "2026-12-30 07:23",
+      "aqi": 80,
+      "pm25": 80,
+      "temp": 20
     }
   ],
   "badge_svg_url": "https://yhyh0000.github.io/aqi-crawler/badges/sanya.svg"

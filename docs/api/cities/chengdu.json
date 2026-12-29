@@ -2,26 +2,26 @@
   "city": "成都",
   "en": "chengdu",
   "region": "西南",
-  "update_time_bjt": "2026-12-30 01:50",
+  "update_time_bjt": "2026-12-30 07:23",
   "latest": {
     "city": "成都",
     "en": "chengdu",
     "region": "西南",
-    "aqi": 171,
+    "aqi": 172,
     "level": "中度污染",
     "level_key": "unhealthy",
     "icon": "🔴",
-    "pm25": 171,
-    "pm10": 79,
-    "o3": 14.3,
-    "no2": 15.1,
+    "pm25": 172,
+    "pm10": 83,
+    "o3": 5.7,
+    "no2": 21.5,
     "so2": 4.1,
     "co": 7.3,
-    "temp": 6,
-    "humidity": 75,
-    "wind": 1.5,
+    "temp": 7,
+    "humidity": 70,
+    "wind": 0.5,
     "dominant": "pm25",
-    "station_time": "2026-12-30 01:00:00",
+    "station_time": "2026-12-30 06:00:00",
     "feed_source": "chengdu",
     "advice": {
       "summary": "中度污染，外出建议佩戴防护口罩，尽量转为室内活动",
@@ -35,12 +35,12 @@
     {
       "day": "2026-12-30",
       "pm25": {
-        "avg": 154,
+        "avg": 161,
         "min": 140,
         "max": 174
       },
       "pm10": {
-        "avg": 55,
+        "avg": 60,
         "min": 47,
         "max": 73
       }
@@ -48,31 +48,44 @@
     {
       "day": "2026-12-31",
       "pm25": {
-        "avg": 116,
+        "avg": 118,
         "min": 68,
-        "max": 159
+        "max": 169
       },
       "pm10": {
-        "avg": 38,
+        "avg": 40,
         "min": 19,
-        "max": 58
+        "max": 68
       }
     },
     {
       "day": "2027-01-01",
       "pm25": {
-        "avg": 81,
+        "avg": 98,
         "min": 68,
-        "max": 89
+        "max": 137
       },
       "pm10": {
-        "avg": 25,
+        "avg": 35,
         "min": 19,
-        "max": 28
+        "max": 46
       }
     },
     {
       "day": "2027-01-02",
+      "pm25": {
+        "avg": 138,
+        "min": 137,
+        "max": 138
+      },
+      "pm10": {
+        "avg": 46,
+        "min": 46,
+        "max": 46
+      }
+    },
+    {
+      "day": "2027-01-03",
       "pm25": {
         "avg": 121,
         "min": 89,
@@ -262,9 +275,9 @@
     },
     {
       "date": "2026-12-30",
-      "aqi": 171,
-      "pm25": 171,
-      "temp": 6
+      "aqi": 172,
+      "pm25": 172,
+      "temp": 7
     }
   ],
   "hourly_recent": [
@@ -633,6 +646,12 @@
       "aqi": 171,
       "pm25": 171,
       "temp": 6
+    },
+    {
+      "t": "2026-12-30 07:23",
+      "aqi": 172,
+      "pm25": 172,
+      "temp": 7
     }
   ],
   "badge_svg_url": "https://yhyh0000.github.io/aqi-crawler/badges/chengdu.svg"

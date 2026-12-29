@@ -2,86 +2,99 @@
   "city": "绍兴",
   "en": "shaoxing",
   "region": "华东",
-  "update_time_bjt": "2026-12-30 01:50",
+  "update_time_bjt": "2026-12-30 07:23",
   "latest": {
     "city": "绍兴",
     "en": "shaoxing",
     "region": "华东",
-    "aqi": 137,
-    "level": "轻度污染",
-    "level_key": "usg",
-    "icon": "🟠",
-    "pm25": 137,
-    "pm10": 61,
-    "o3": 5.7,
-    "no2": 22,
+    "aqi": 151,
+    "level": "中度污染",
+    "level_key": "unhealthy",
+    "icon": "🔴",
+    "pm25": 151,
+    "pm10": 62,
+    "o3": 0.5,
+    "no2": 23.8,
     "so2": 5.6,
-    "co": 6.4,
-    "temp": 5,
-    "humidity": 93,
-    "wind": 1,
+    "co": 7.3,
+    "temp": 6,
+    "humidity": 90,
+    "wind": 0.2,
     "dominant": "pm25",
-    "station_time": "2026-12-30 01:00:00",
+    "station_time": "2026-12-30 05:00:00",
     "feed_source": "shaoxing",
     "advice": {
-      "summary": "轻度污染，儿童、老人及呼吸敏感人群应减少长时间户外剧烈运动",
-      "outdoor": "减少剧烈运动",
-      "window": "短时通风",
-      "mask": "敏感人群佩戴",
-      "purifier": "建议开启"
+      "summary": "中度污染，外出建议佩戴防护口罩，尽量转为室内活动",
+      "outdoor": "不建议户外",
+      "window": "尽量关闭",
+      "mask": "建议佩戴 KN95",
+      "purifier": "建议中高档"
     }
   },
   "forecast_daily": [
     {
       "day": "2026-12-30",
       "pm25": {
-        "avg": 93,
+        "avg": 110,
         "min": 89,
-        "max": 138
+        "max": 147
       },
       "pm10": {
-        "avg": 30,
-        "min": 25,
-        "max": 46
+        "avg": 36,
+        "min": 28,
+        "max": 49
       }
     },
     {
       "day": "2026-12-31",
       "pm25": {
-        "avg": 157,
-        "min": 104,
-        "max": 174
+        "avg": 162,
+        "min": 138,
+        "max": 179
       },
       "pm10": {
-        "avg": 59,
-        "min": 34,
-        "max": 73
+        "avg": 63,
+        "min": 46,
+        "max": 78
       }
     },
     {
       "day": "2027-01-01",
       "pm25": {
-        "avg": 81,
-        "min": 42,
-        "max": 159
+        "avg": 79,
+        "min": 68,
+        "max": 155
       },
       "pm10": {
-        "avg": 30,
-        "min": 10,
-        "max": 58
+        "avg": 24,
+        "min": 19,
+        "max": 56
       }
     },
     {
       "day": "2027-01-02",
       "pm25": {
-        "avg": 78,
+        "avg": 79,
         "min": 68,
         "max": 89
       },
       "pm10": {
-        "avg": 21,
+        "avg": 23,
         "min": 19,
-        "max": 25
+        "max": 28
+      }
+    },
+    {
+      "day": "2027-01-03",
+      "pm25": {
+        "avg": 85,
+        "min": 68,
+        "max": 138
+      },
+      "pm10": {
+        "avg": 26,
+        "min": 19,
+        "max": 46
       }
     }
   ],
@@ -100,9 +113,9 @@
     },
     {
       "date": "2026-12-30",
-      "aqi": 137,
-      "pm25": 137,
-      "temp": 5
+      "aqi": 151,
+      "pm25": 151,
+      "temp": 6
     }
   ],
   "hourly_recent": [
@@ -135,6 +148,12 @@
       "aqi": 137,
       "pm25": 137,
       "temp": 5
+    },
+    {
+      "t": "2026-12-30 07:23",
+      "aqi": 151,
+      "pm25": 151,
+      "temp": 6
     }
   ],
   "badge_svg_url": "https://yhyh0000.github.io/aqi-crawler/badges/shaoxing.svg"

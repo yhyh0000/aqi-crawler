@@ -2,26 +2,26 @@
   "city": "青岛",
   "en": "qingdao",
   "region": "华东",
-  "update_time_bjt": "2026-12-30 01:50",
+  "update_time_bjt": "2026-12-30 07:23",
   "latest": {
     "city": "青岛",
     "en": "qingdao",
     "region": "华东",
-    "aqi": 36,
+    "aqi": 32,
     "level": "优",
     "level_key": "good",
     "icon": "🟢",
-    "pm25": 17,
-    "pm10": 11,
-    "o3": 35.8,
-    "no2": 5.1,
+    "pm25": 9,
+    "pm10": 13,
+    "o3": 31.7,
+    "no2": 7.4,
     "so2": 3.6,
     "co": 0.1,
-    "temp": -3,
-    "humidity": 79,
-    "wind": 1.5,
+    "temp": -5,
+    "humidity": 85,
+    "wind": 0.5,
     "dominant": "o3",
-    "station_time": "2026-12-30 00:00:00",
+    "station_time": "2026-12-30 06:00:00",
     "feed_source": "qingdao",
     "advice": {
       "summary": "空气清新，非常适宜各类户外活动与开窗通风",
@@ -35,38 +35,38 @@
     {
       "day": "2026-12-30",
       "pm25": {
-        "avg": 72,
-        "min": 30,
-        "max": 89
+        "avg": 40,
+        "min": 21,
+        "max": 68
       },
       "pm10": {
-        "avg": 25,
-        "min": 10,
-        "max": 46
+        "avg": 17,
+        "min": 7,
+        "max": 28
       }
     },
     {
       "day": "2026-12-31",
       "pm25": {
-        "avg": 102,
+        "avg": 81,
         "min": 21,
-        "max": 159
+        "max": 138
       },
       "pm10": {
-        "avg": 42,
+        "avg": 33,
         "min": 19,
-        "max": 58
+        "max": 46
       }
     },
     {
       "day": "2027-01-01",
       "pm25": {
-        "avg": 32,
+        "avg": 37,
         "min": 21,
-        "max": 42
+        "max": 68
       },
       "pm10": {
-        "avg": 16,
+        "avg": 18,
         "min": 10,
         "max": 19
       }
@@ -74,14 +74,27 @@
     {
       "day": "2027-01-02",
       "pm25": {
-        "avg": 64,
-        "min": 42,
+        "avg": 68,
+        "min": 68,
         "max": 68
       },
       "pm10": {
         "avg": 21,
-        "min": 14,
+        "min": 19,
         "max": 27
+      }
+    },
+    {
+      "day": "2027-01-03",
+      "pm25": {
+        "avg": 90,
+        "min": 68,
+        "max": 138
+      },
+      "pm10": {
+        "avg": 31,
+        "min": 19,
+        "max": 46
       }
     }
   ],
@@ -262,9 +275,9 @@
     },
     {
       "date": "2026-12-30",
-      "aqi": 36,
-      "pm25": 17,
-      "temp": -3
+      "aqi": 32,
+      "pm25": 9,
+      "temp": -5
     }
   ],
   "hourly_recent": [
@@ -645,6 +658,12 @@
       "aqi": 36,
       "pm25": 17,
       "temp": -3
+    },
+    {
+      "t": "2026-12-30 07:23",
+      "aqi": 32,
+      "pm25": 9,
+      "temp": -5
     }
   ],
   "badge_svg_url": "https://yhyh0000.github.io/aqi-crawler/badges/qingdao.svg"

@@ -2,26 +2,26 @@
   "city": "深圳",
   "en": "shenzhen",
   "region": "华南",
-  "update_time_bjt": "2026-12-30 01:50",
+  "update_time_bjt": "2026-12-30 07:23",
   "latest": {
     "city": "深圳",
     "en": "shenzhen",
     "region": "华南",
-    "aqi": 170,
+    "aqi": 155,
     "level": "中度污染",
     "level_key": "unhealthy",
     "icon": "🔴",
-    "pm25": 170,
-    "pm10": 106,
-    "o3": 31.3,
-    "no2": 60.6,
-    "so2": 6.6,
-    "co": 12.7,
-    "temp": 17.2,
-    "humidity": 92.8,
-    "wind": 2.2,
+    "pm25": 155,
+    "pm10": 78,
+    "o3": 26,
+    "no2": 44.8,
+    "so2": 5.1,
+    "co": 9.1,
+    "temp": 18.3,
+    "humidity": 87,
+    "wind": 3,
     "dominant": "pm25",
-    "station_time": "2026-12-30 01:00:00",
+    "station_time": "2026-12-30 06:00:00",
     "feed_source": "shenzhen",
     "advice": {
       "summary": "中度污染，外出建议佩戴防护口罩，尽量转为室内活动",
@@ -35,52 +35,65 @@
     {
       "day": "2026-12-30",
       "pm25": {
-        "avg": 105,
-        "min": 68,
+        "avg": 128,
+        "min": 90,
         "max": 138
       },
       "pm10": {
         "avg": 46,
-        "min": 29,
+        "min": 46,
         "max": 47
       }
     },
     {
       "day": "2026-12-31",
       "pm25": {
-        "avg": 204,
-        "min": 130,
-        "max": 252
+        "avg": 153,
+        "min": 90,
+        "max": 160
       },
       "pm10": {
-        "avg": 94,
-        "min": 51,
-        "max": 124
+        "avg": 61,
+        "min": 46,
+        "max": 74
       }
     },
     {
       "day": "2027-01-01",
       "pm25": {
-        "avg": 141,
+        "avg": 140,
         "min": 138,
         "max": 159
       },
       "pm10": {
         "avg": 47,
         "min": 46,
-        "max": 59
+        "max": 58
       }
     },
     {
       "day": "2027-01-02",
       "pm25": {
-        "avg": 96,
+        "avg": 118,
         "min": 89,
+        "max": 139
+      },
+      "pm10": {
+        "avg": 39,
+        "min": 28,
+        "max": 47
+      }
+    },
+    {
+      "day": "2027-01-03",
+      "pm25": {
+        "avg": 104,
+        "min": 68,
         "max": 138
       },
       "pm10": {
-        "avg": 31,
-        "min": 28,
+        "avg": 35,
+        "min": 22,
         "max": 46
       }
     }
@@ -262,9 +275,9 @@
     },
     {
       "date": "2026-12-30",
-      "aqi": 170,
-      "pm25": 170,
-      "temp": 17.2
+      "aqi": 155,
+      "pm25": 155,
+      "temp": 18.3
     }
   ],
   "hourly_recent": [
@@ -645,6 +658,12 @@
       "aqi": 170,
       "pm25": 170,
       "temp": 17.2
+    },
+    {
+      "t": "2026-12-30 07:23",
+      "aqi": 155,
+      "pm25": 155,
+      "temp": 18.3
     }
   ],
   "badge_svg_url": "https://yhyh0000.github.io/aqi-crawler/badges/shenzhen.svg"

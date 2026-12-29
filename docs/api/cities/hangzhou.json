@@ -2,86 +2,99 @@
   "city": "杭州",
   "en": "hangzhou",
   "region": "华东",
-  "update_time_bjt": "2026-12-30 01:50",
+  "update_time_bjt": "2026-12-30 07:23",
   "latest": {
     "city": "杭州",
     "en": "hangzhou",
     "region": "华东",
-    "aqi": 137,
-    "level": "轻度污染",
-    "level_key": "usg",
-    "icon": "🟠",
-    "pm25": 137,
-    "pm10": 58,
-    "o3": 3.3,
-    "no2": 17.4,
-    "so2": 5.1,
-    "co": 7.3,
-    "temp": 5,
-    "humidity": 93,
-    "wind": 1,
+    "aqi": 151,
+    "level": "中度污染",
+    "level_key": "unhealthy",
+    "icon": "🔴",
+    "pm25": 151,
+    "pm10": 67,
+    "o3": 1.3,
+    "no2": 22.9,
+    "so2": 4.6,
+    "co": 5.5,
+    "temp": 6,
+    "humidity": 90,
+    "wind": 0.2,
     "dominant": "pm25",
-    "station_time": "2026-12-30 01:00:00",
+    "station_time": "2026-12-30 05:00:00",
     "feed_source": "hangzhou",
     "advice": {
-      "summary": "轻度污染，儿童、老人及呼吸敏感人群应减少长时间户外剧烈运动",
-      "outdoor": "减少剧烈运动",
-      "window": "短时通风",
-      "mask": "敏感人群佩戴",
-      "purifier": "建议开启"
+      "summary": "中度污染，外出建议佩戴防护口罩，尽量转为室内活动",
+      "outdoor": "不建议户外",
+      "window": "尽量关闭",
+      "mask": "建议佩戴 KN95",
+      "purifier": "建议中高档"
     }
   },
   "forecast_daily": [
     {
       "day": "2026-12-30",
       "pm25": {
-        "avg": 160,
-        "min": 138,
-        "max": 169
+        "avg": 137,
+        "min": 116,
+        "max": 159
       },
       "pm10": {
-        "avg": 64,
-        "min": 46,
-        "max": 91
+        "avg": 46,
+        "min": 39,
+        "max": 58
       }
     },
     {
       "day": "2026-12-31",
       "pm25": {
-        "avg": 150,
+        "avg": 156,
         "min": 138,
-        "max": 159
+        "max": 175
       },
       "pm10": {
-        "avg": 52,
+        "avg": 57,
         "min": 46,
-        "max": 58
+        "max": 73
       }
     },
     {
       "day": "2027-01-01",
       "pm25": {
-        "avg": 80,
-        "min": 42,
+        "avg": 78,
+        "min": 60,
         "max": 159
       },
       "pm10": {
-        "avg": 27,
-        "min": 11,
+        "avg": 24,
+        "min": 19,
         "max": 58
       }
     },
     {
       "day": "2027-01-02",
       "pm25": {
-        "avg": 79,
+        "avg": 87,
         "min": 68,
-        "max": 89
+        "max": 116
       },
       "pm10": {
-        "avg": 27,
+        "avg": 30,
         "min": 19,
-        "max": 28
+        "max": 39
+      }
+    },
+    {
+      "day": "2027-01-03",
+      "pm25": {
+        "avg": 94,
+        "min": 68,
+        "max": 116
+      },
+      "pm10": {
+        "avg": 31,
+        "min": 19,
+        "max": 39
       }
     }
   ],
@@ -262,9 +275,9 @@
     },
     {
       "date": "2026-12-30",
-      "aqi": 137,
-      "pm25": 137,
-      "temp": 5
+      "aqi": 151,
+      "pm25": 151,
+      "temp": 6
     }
   ],
   "hourly_recent": [
@@ -645,6 +658,12 @@
       "aqi": 137,
       "pm25": 137,
       "temp": 5
+    },
+    {
+      "t": "2026-12-30 07:23",
+      "aqi": 151,
+      "pm25": 151,
+      "temp": 6
     }
   ],
   "badge_svg_url": "https://yhyh0000.github.io/aqi-crawler/badges/hangzhou.svg"
