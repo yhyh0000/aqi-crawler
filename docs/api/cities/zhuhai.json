@@ -2,33 +2,33 @@
   "city": "珠海",
   "en": "zhuhai",
   "region": "华南",
-  "update_time_bjt": "2026-12-29 00:13",
+  "update_time_bjt": "2026-12-29 09:43",
   "latest": {
     "city": "珠海",
     "en": "zhuhai",
     "region": "华南",
-    "aqi": 137,
-    "level": "轻度污染",
-    "level_key": "usg",
-    "icon": "🟠",
-    "pm25": 137,
-    "pm10": 68,
-    "o3": 15.9,
-    "no2": 34.8,
-    "so2": 5.6,
+    "aqi": 91,
+    "level": "良",
+    "level_key": "moderate",
+    "icon": "🟡",
+    "pm25": 91,
+    "pm10": 47,
+    "o3": 11.4,
+    "no2": 23.8,
+    "so2": 7.1,
     "co": 4.6,
     "temp": 15,
     "humidity": 58,
-    "wind": 4.1,
+    "wind": 5.1,
     "dominant": "pm25",
-    "station_time": "2026-12-28 23:00:00",
+    "station_time": "2026-12-29 09:00:00",
     "feed_source": "zhuhai",
     "advice": {
-      "summary": "轻度污染，儿童、老人及呼吸敏感人群应减少长时间户外剧烈运动",
-      "outdoor": "减少剧烈运动",
-      "window": "短时通风",
-      "mask": "敏感人群佩戴",
-      "purifier": "建议开启"
+      "summary": "空气质量良好，大多数人群可正常户外运动",
+      "outdoor": "适宜运动",
+      "window": "可适当通风",
+      "mask": "一般无需",
+      "purifier": "敏感人群可选"
     }
   },
   "forecast_daily": [
@@ -107,8 +107,8 @@
     },
     {
       "date": "2026-12-29",
-      "aqi": 137,
-      "pm25": 137,
+      "aqi": 91,
+      "pm25": 91,
       "temp": 15
     }
   ],
@@ -123,6 +123,12 @@
       "t": "2026-12-29 00:13",
       "aqi": 137,
       "pm25": 137,
+      "temp": 15
+    },
+    {
+      "t": "2026-12-29 09:43",
+      "aqi": 91,
+      "pm25": 91,
       "temp": 15
     }
   ],

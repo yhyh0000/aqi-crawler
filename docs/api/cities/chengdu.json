@@ -2,33 +2,33 @@
   "city": "成都",
   "en": "chengdu",
   "region": "西南",
-  "update_time_bjt": "2026-12-29 00:13",
+  "update_time_bjt": "2026-12-29 09:43",
   "latest": {
     "city": "成都",
     "en": "chengdu",
     "region": "西南",
-    "aqi": 5,
-    "level": "优",
-    "level_key": "good",
-    "icon": "🟢",
-    "pm25": 152,
-    "pm10": 64,
-    "o3": 4.5,
-    "no2": 30.2,
-    "so2": 3.6,
-    "co": 6.4,
-    "temp": 7,
-    "humidity": 65,
+    "aqi": 165,
+    "level": "中度污染",
+    "level_key": "unhealthy",
+    "icon": "🔴",
+    "pm25": 165,
+    "pm10": 76,
+    "o3": 0.9,
+    "no2": 26.6,
+    "so2": 4.1,
+    "co": 10,
+    "temp": 4,
+    "humidity": 93,
     "wind": 0.5,
-    "dominant": "o3",
-    "station_time": "2026-12-28 23:00:00",
+    "dominant": "pm25",
+    "station_time": "2026-12-29 09:00:00",
     "feed_source": "chengdu",
     "advice": {
-      "summary": "空气清新，非常适宜各类户外活动与开窗通风",
-      "outdoor": "非常适宜",
-      "window": "建议开窗",
-      "mask": "无需佩戴",
-      "purifier": "无需开启"
+      "summary": "中度污染，外出建议佩戴防护口罩，尽量转为室内活动",
+      "outdoor": "不建议户外",
+      "window": "尽量关闭",
+      "mask": "建议佩戴 KN95",
+      "purifier": "建议中高档"
     }
   },
   "forecast_daily": [
@@ -275,9 +275,9 @@
     },
     {
       "date": "2026-12-29",
-      "aqi": 5,
-      "pm25": 152,
-      "temp": 7
+      "aqi": 165,
+      "pm25": 165,
+      "temp": 4
     }
   ],
   "hourly_recent": [
@@ -628,6 +628,12 @@
       "aqi": 5,
       "pm25": 152,
       "temp": 7
+    },
+    {
+      "t": "2026-12-29 09:43",
+      "aqi": 165,
+      "pm25": 165,
+      "temp": 4
     }
   ],
   "badge_svg_url": "https://yhyh0000.github.io/aqi-crawler/badges/chengdu.svg"

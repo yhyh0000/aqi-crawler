@@ -2,33 +2,33 @@
   "city": "拉萨",
   "en": "lhasa",
   "region": "西南",
-  "update_time_bjt": "2026-12-29 00:13",
+  "update_time_bjt": "2026-12-29 09:43",
   "latest": {
     "city": "拉萨",
     "en": "lhasa",
     "region": "西南",
-    "aqi": 76,
-    "level": "良",
-    "level_key": "moderate",
-    "icon": "🟡",
-    "pm25": 76,
-    "pm10": 63,
-    "o3": 5.7,
-    "no2": 39.4,
-    "so2": 3.1,
-    "co": 14.5,
+    "aqi": 39,
+    "level": "优",
+    "level_key": "good",
+    "icon": "🟢",
+    "pm25": 25,
+    "pm10": 39,
+    "o3": 10.6,
+    "no2": 25.6,
+    "so2": 2.1,
+    "co": 10.9,
     "temp": 12,
     "humidity": 10,
     "wind": 6.6,
-    "dominant": "pm25",
-    "station_time": "2026-12-28 23:00:00",
+    "dominant": "pm10",
+    "station_time": "2026-12-29 09:00:00",
     "feed_source": "lhasa",
     "advice": {
-      "summary": "空气质量良好，大多数人群可正常户外运动",
-      "outdoor": "适宜运动",
-      "window": "可适当通风",
-      "mask": "一般无需",
-      "purifier": "敏感人群可选"
+      "summary": "空气清新，非常适宜各类户外活动与开窗通风",
+      "outdoor": "非常适宜",
+      "window": "建议开窗",
+      "mask": "无需佩戴",
+      "purifier": "无需开启"
     }
   },
   "forecast_daily": [
@@ -275,8 +275,8 @@
     },
     {
       "date": "2026-12-29",
-      "aqi": 76,
-      "pm25": 76,
+      "aqi": 39,
+      "pm25": 25,
       "temp": 12
     }
   ],
@@ -639,6 +639,12 @@
       "t": "2026-12-29 00:13",
       "aqi": 76,
       "pm25": 76,
+      "temp": 12
+    },
+    {
+      "t": "2026-12-29 09:43",
+      "aqi": 39,
+      "pm25": 25,
       "temp": 12
     }
   ],

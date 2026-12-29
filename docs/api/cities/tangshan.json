@@ -2,33 +2,33 @@
   "city": "唐山",
   "en": "tangshan",
   "region": "华北",
-  "update_time_bjt": "2026-12-29 00:13",
+  "update_time_bjt": "2026-12-29 09:43",
   "latest": {
     "city": "唐山",
     "en": "tangshan",
     "region": "华北",
-    "aqi": 85,
-    "level": "良",
-    "level_key": "moderate",
-    "icon": "🟡",
-    "pm25": 85,
-    "pm10": 52,
-    "o3": 7.8,
-    "no2": 24.7,
-    "so2": 7.6,
-    "co": 6.4,
+    "aqi": 117,
+    "level": "轻度污染",
+    "level_key": "usg",
+    "icon": "🟠",
+    "pm25": 117,
+    "pm10": 65,
+    "o3": 6.5,
+    "no2": 31.1,
+    "so2": 7.1,
+    "co": 8.2,
     "temp": -1,
-    "humidity": 47,
-    "wind": 1.5,
+    "humidity": 59,
+    "wind": 0.5,
     "dominant": "pm25",
-    "station_time": "2026-12-28 23:00:00",
+    "station_time": "2026-12-29 09:00:00",
     "feed_source": "tangshan",
     "advice": {
-      "summary": "空气质量良好，大多数人群可正常户外运动",
-      "outdoor": "适宜运动",
-      "window": "可适当通风",
-      "mask": "一般无需",
-      "purifier": "敏感人群可选"
+      "summary": "轻度污染，儿童、老人及呼吸敏感人群应减少长时间户外剧烈运动",
+      "outdoor": "减少剧烈运动",
+      "window": "短时通风",
+      "mask": "敏感人群佩戴",
+      "purifier": "建议开启"
     }
   },
   "forecast_daily": [
@@ -107,8 +107,8 @@
     },
     {
       "date": "2026-12-29",
-      "aqi": 85,
-      "pm25": 85,
+      "aqi": 117,
+      "pm25": 117,
       "temp": -1
     }
   ],
@@ -123,6 +123,12 @@
       "t": "2026-12-29 00:13",
       "aqi": 85,
       "pm25": 85,
+      "temp": -1
+    },
+    {
+      "t": "2026-12-29 09:43",
+      "aqi": 117,
+      "pm25": 117,
       "temp": -1
     }
   ],

@@ -2,26 +2,26 @@
   "city": "绵阳",
   "en": "mianyang",
   "region": "西南",
-  "update_time_bjt": "2026-12-29 00:13",
+  "update_time_bjt": "2026-12-29 09:43",
   "latest": {
     "city": "绵阳",
     "en": "mianyang",
     "region": "西南",
-    "aqi": 169,
+    "aqi": 177,
     "level": "中度污染",
     "level_key": "unhealthy",
     "icon": "🔴",
-    "pm25": 169,
-    "pm10": 93,
-    "o3": 5.3,
-    "no2": 30.2,
+    "pm25": 177,
+    "pm10": 94,
+    "o3": 9.8,
+    "no2": 16,
     "so2": 6.1,
-    "co": 4.6,
+    "co": 8.2,
     "temp": 20,
     "humidity": 44.1,
     "wind": 3,
     "dominant": "pm25",
-    "station_time": "2026-12-28 23:00:00",
+    "station_time": "2026-12-29 09:00:00",
     "feed_source": "mianyang",
     "advice": {
       "summary": "中度污染，外出建议佩戴防护口罩，尽量转为室内活动",
@@ -107,8 +107,8 @@
     },
     {
       "date": "2026-12-29",
-      "aqi": 169,
-      "pm25": 169,
+      "aqi": 177,
+      "pm25": 177,
       "temp": 20
     }
   ],
@@ -123,6 +123,12 @@
       "t": "2026-12-29 00:13",
       "aqi": 169,
       "pm25": 169,
+      "temp": 20
+    },
+    {
+      "t": "2026-12-29 09:43",
+      "aqi": 177,
+      "pm25": 177,
       "temp": 20
     }
   ],

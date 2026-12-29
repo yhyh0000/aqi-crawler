@@ -2,26 +2,26 @@
   "city": "南通",
   "en": "nantong",
   "region": "华东",
-  "update_time_bjt": "2026-12-29 00:13",
+  "update_time_bjt": "2026-12-29 09:43",
   "latest": {
     "city": "南通",
     "en": "nantong",
     "region": "华东",
-    "aqi": 155,
+    "aqi": 161,
     "level": "中度污染",
     "level_key": "unhealthy",
     "icon": "🔴",
-    "pm25": 155,
-    "pm10": 70,
-    "o3": 0.9,
-    "no2": 43.5,
-    "so2": 4.1,
-    "co": 16.3,
-    "temp": 3,
-    "humidity": 64.5,
-    "wind": 0.5,
+    "pm25": 161,
+    "pm10": 96,
+    "o3": 1.7,
+    "no2": 39.4,
+    "so2": 5.6,
+    "co": 18.1,
+    "temp": 9,
+    "humidity": 53,
+    "wind": 0.2,
     "dominant": "pm25",
-    "station_time": "2026-12-28 23:00:00",
+    "station_time": "2026-12-29 09:00:00",
     "feed_source": "nantong",
     "advice": {
       "summary": "中度污染，外出建议佩戴防护口罩，尽量转为室内活动",
@@ -107,9 +107,9 @@
     },
     {
       "date": "2026-12-29",
-      "aqi": 155,
-      "pm25": 155,
-      "temp": 3
+      "aqi": 161,
+      "pm25": 161,
+      "temp": 9
     }
   ],
   "hourly_recent": [
@@ -124,6 +124,12 @@
       "aqi": 155,
       "pm25": 155,
       "temp": 3
+    },
+    {
+      "t": "2026-12-29 09:43",
+      "aqi": 161,
+      "pm25": 161,
+      "temp": 9
     }
   ],
   "badge_svg_url": "https://yhyh0000.github.io/aqi-crawler/badges/nantong.svg"

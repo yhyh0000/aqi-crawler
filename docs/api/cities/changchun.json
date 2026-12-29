@@ -2,26 +2,26 @@
   "city": "长春",
   "en": "changchun",
   "region": "东北",
-  "update_time_bjt": "2026-12-29 00:13",
+  "update_time_bjt": "2026-12-29 09:43",
   "latest": {
     "city": "长春",
     "en": "changchun",
     "region": "东北",
-    "aqi": 93,
+    "aqi": 95,
     "level": "良",
     "level_key": "moderate",
     "icon": "🟡",
-    "pm25": 93,
-    "pm10": 39,
-    "o3": 15.9,
-    "no2": 13.3,
-    "so2": 7.1,
+    "pm25": 95,
+    "pm10": 31,
+    "o3": 13.9,
+    "no2": 10.6,
+    "so2": 10.7,
     "co": 5.5,
-    "temp": -11,
-    "humidity": 66,
-    "wind": 4.6,
+    "temp": -12,
+    "humidity": 60,
+    "wind": 2.5,
     "dominant": "pm25",
-    "station_time": "2026-12-28 23:00:00",
+    "station_time": "2026-12-29 09:00:00",
     "feed_source": "changchun",
     "advice": {
       "summary": "空气质量良好，大多数人群可正常户外运动",
@@ -275,9 +275,9 @@
     },
     {
       "date": "2026-12-29",
-      "aqi": 93,
-      "pm25": 93,
-      "temp": -11
+      "aqi": 95,
+      "pm25": 95,
+      "temp": -12
     }
   ],
   "hourly_recent": [
@@ -640,6 +640,12 @@
       "aqi": 93,
       "pm25": 93,
       "temp": -11
+    },
+    {
+      "t": "2026-12-29 09:43",
+      "aqi": 95,
+      "pm25": 95,
+      "temp": -12
     }
   ],
   "badge_svg_url": "https://yhyh0000.github.io/aqi-crawler/badges/changchun.svg"

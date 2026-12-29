@@ -2,33 +2,33 @@
   "city": "太原",
   "en": "taiyuan",
   "region": "华北",
-  "update_time_bjt": "2026-12-29 00:13",
+  "update_time_bjt": "2026-12-29 09:43",
   "latest": {
     "city": "太原",
     "en": "taiyuan",
     "region": "华北",
-    "aqi": 34,
-    "level": "优",
-    "level_key": "good",
-    "icon": "🟢",
-    "pm25": 34,
-    "pm10": 29,
-    "o3": 26,
-    "no2": 7.8,
-    "so2": 4.6,
-    "co": 2.8,
-    "temp": -4,
-    "humidity": 38,
-    "wind": 0.5,
+    "aqi": 53,
+    "level": "良",
+    "level_key": "moderate",
+    "icon": "🟡",
+    "pm25": 53,
+    "pm10": 38,
+    "o3": 13,
+    "no2": 14.2,
+    "so2": 5.1,
+    "co": 4.6,
+    "temp": -6,
+    "humidity": 49,
+    "wind": 1.5,
     "dominant": "pm25",
-    "station_time": "2026-12-28 23:00:00",
+    "station_time": "2026-12-29 09:00:00",
     "feed_source": "taiyuan",
     "advice": {
-      "summary": "空气清新，非常适宜各类户外活动与开窗通风",
-      "outdoor": "非常适宜",
-      "window": "建议开窗",
-      "mask": "无需佩戴",
-      "purifier": "无需开启"
+      "summary": "空气质量良好，大多数人群可正常户外运动",
+      "outdoor": "适宜运动",
+      "window": "可适当通风",
+      "mask": "一般无需",
+      "purifier": "敏感人群可选"
     }
   },
   "forecast_daily": [
@@ -275,9 +275,9 @@
     },
     {
       "date": "2026-12-29",
-      "aqi": 34,
-      "pm25": 34,
-      "temp": -4
+      "aqi": 53,
+      "pm25": 53,
+      "temp": -6
     }
   ],
   "hourly_recent": [
@@ -640,6 +640,12 @@
       "aqi": 34,
       "pm25": 34,
       "temp": -4
+    },
+    {
+      "t": "2026-12-29 09:43",
+      "aqi": 53,
+      "pm25": 53,
+      "temp": -6
     }
   ],
   "badge_svg_url": "https://yhyh0000.github.io/aqi-crawler/badges/taiyuan.svg"

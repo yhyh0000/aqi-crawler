@@ -2,26 +2,26 @@
   "city": "沈阳",
   "en": "shenyang",
   "region": "东北",
-  "update_time_bjt": "2026-12-29 00:13",
+  "update_time_bjt": "2026-12-29 09:43",
   "latest": {
     "city": "沈阳",
     "en": "shenyang",
     "region": "东北",
-    "aqi": 142,
+    "aqi": 114,
     "level": "轻度污染",
     "level_key": "usg",
     "icon": "🟠",
-    "pm25": 142,
-    "pm10": 66,
-    "o3": 1.7,
-    "no2": 25.2,
+    "pm25": 114,
+    "pm10": 52,
+    "o3": 5.3,
+    "no2": 25.6,
     "so2": 11.7,
-    "co": 12.7,
-    "temp": -15,
-    "humidity": 84,
+    "co": 11.8,
+    "temp": -12,
+    "humidity": 78,
     "wind": 0.5,
     "dominant": "pm25",
-    "station_time": "2026-12-28 23:00:00",
+    "station_time": "2026-12-29 09:00:00",
     "feed_source": "shenyang",
     "advice": {
       "summary": "轻度污染，儿童、老人及呼吸敏感人群应减少长时间户外剧烈运动",
@@ -275,9 +275,9 @@
     },
     {
       "date": "2026-12-29",
-      "aqi": 142,
-      "pm25": 142,
-      "temp": -15
+      "aqi": 114,
+      "pm25": 114,
+      "temp": -12
     }
   ],
   "hourly_recent": [
@@ -640,6 +640,12 @@
       "aqi": 142,
       "pm25": 142,
       "temp": -15
+    },
+    {
+      "t": "2026-12-29 09:43",
+      "aqi": 114,
+      "pm25": 114,
+      "temp": -12
     }
   ],
   "badge_svg_url": "https://yhyh0000.github.io/aqi-crawler/badges/shenyang.svg"

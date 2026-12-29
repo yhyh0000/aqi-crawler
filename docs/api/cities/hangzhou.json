@@ -2,26 +2,26 @@
   "city": "杭州",
   "en": "hangzhou",
   "region": "华东",
-  "update_time_bjt": "2026-12-29 00:13",
+  "update_time_bjt": "2026-12-29 09:43",
   "latest": {
     "city": "杭州",
     "en": "hangzhou",
     "region": "华东",
-    "aqi": 99,
+    "aqi": 95,
     "level": "良",
     "level_key": "moderate",
     "icon": "🟡",
-    "pm25": 99,
-    "pm10": 53,
-    "o3": 1.7,
-    "no2": 20.6,
-    "so2": 7.6,
+    "pm25": 95,
+    "pm10": 45,
+    "o3": 6.1,
+    "no2": 15.1,
+    "so2": 4.6,
     "co": 6.4,
-    "temp": 2.5,
-    "humidity": 71.5,
-    "wind": 0.2,
+    "temp": 5,
+    "humidity": 70,
+    "wind": 1.5,
     "dominant": "pm25",
-    "station_time": "2026-12-28 23:00:00",
+    "station_time": "2026-12-29 09:00:00",
     "feed_source": "hangzhou",
     "advice": {
       "summary": "空气质量良好，大多数人群可正常户外运动",
@@ -275,9 +275,9 @@
     },
     {
       "date": "2026-12-29",
-      "aqi": 99,
-      "pm25": 99,
-      "temp": 2.5
+      "aqi": 95,
+      "pm25": 95,
+      "temp": 5
     }
   ],
   "hourly_recent": [
@@ -640,6 +640,12 @@
       "aqi": 99,
       "pm25": 99,
       "temp": 2.5
+    },
+    {
+      "t": "2026-12-29 09:43",
+      "aqi": 95,
+      "pm25": 95,
+      "temp": 5
     }
   ],
   "badge_svg_url": "https://yhyh0000.github.io/aqi-crawler/badges/hangzhou.svg"

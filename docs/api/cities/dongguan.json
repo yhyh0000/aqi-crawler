@@ -2,26 +2,26 @@
   "city": "东莞",
   "en": "dongguan",
   "region": "华南",
-  "update_time_bjt": "2026-12-29 00:13",
+  "update_time_bjt": "2026-12-29 09:43",
   "latest": {
     "city": "东莞",
     "en": "dongguan",
     "region": "华南",
-    "aqi": 104,
+    "aqi": 109,
     "level": "轻度污染",
     "level_key": "usg",
     "icon": "🟠",
-    "pm25": 104,
-    "pm10": 61,
-    "o3": 7.8,
-    "no2": 29.8,
-    "so2": 3.6,
-    "co": 9.1,
-    "temp": 12.5,
-    "humidity": 43,
-    "wind": 2,
+    "pm25": 109,
+    "pm10": 55,
+    "o3": 3.7,
+    "no2": 23.8,
+    "so2": 4.6,
+    "co": 6.4,
+    "temp": 13,
+    "humidity": 45,
+    "wind": 3,
     "dominant": "pm25",
-    "station_time": "2026-12-28 23:00:00",
+    "station_time": "2026-12-29 08:00:00",
     "feed_source": "dongguan",
     "advice": {
       "summary": "轻度污染，儿童、老人及呼吸敏感人群应减少长时间户外剧烈运动",
@@ -107,9 +107,9 @@
     },
     {
       "date": "2026-12-29",
-      "aqi": 104,
-      "pm25": 104,
-      "temp": 12.5
+      "aqi": 109,
+      "pm25": 109,
+      "temp": 13
     }
   ],
   "hourly_recent": [
@@ -124,6 +124,12 @@
       "aqi": 104,
       "pm25": 104,
       "temp": 12.5
+    },
+    {
+      "t": "2026-12-29 09:43",
+      "aqi": 109,
+      "pm25": 109,
+      "temp": 13
     }
   ],
   "badge_svg_url": "https://yhyh0000.github.io/aqi-crawler/badges/dongguan.svg"

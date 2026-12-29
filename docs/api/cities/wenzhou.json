@@ -2,33 +2,33 @@
   "city": "温州",
   "en": "wenzhou",
   "region": "华东",
-  "update_time_bjt": "2026-12-29 00:13",
+  "update_time_bjt": "2026-12-29 09:43",
   "latest": {
     "city": "温州",
     "en": "wenzhou",
     "region": "华东",
-    "aqi": 95,
-    "level": "良",
-    "level_key": "moderate",
-    "icon": "🟡",
-    "pm25": 95,
-    "pm10": 57,
-    "o3": 19.1,
-    "no2": 18.3,
-    "so2": 4.6,
-    "co": 6.4,
+    "aqi": 107,
+    "level": "轻度污染",
+    "level_key": "usg",
+    "icon": "🟠",
+    "pm25": 107,
+    "pm10": 61,
+    "o3": 9,
+    "no2": 24.3,
+    "so2": 5.1,
+    "co": 7.3,
     "temp": 17,
     "humidity": 72,
     "wind": 2.5,
     "dominant": "pm25",
-    "station_time": "2026-12-28 23:00:00",
+    "station_time": "2026-12-29 09:00:00",
     "feed_source": "wenzhou",
     "advice": {
-      "summary": "空气质量良好，大多数人群可正常户外运动",
-      "outdoor": "适宜运动",
-      "window": "可适当通风",
-      "mask": "一般无需",
-      "purifier": "敏感人群可选"
+      "summary": "轻度污染，儿童、老人及呼吸敏感人群应减少长时间户外剧烈运动",
+      "outdoor": "减少剧烈运动",
+      "window": "短时通风",
+      "mask": "敏感人群佩戴",
+      "purifier": "建议开启"
     }
   },
   "forecast_daily": [
@@ -107,8 +107,8 @@
     },
     {
       "date": "2026-12-29",
-      "aqi": 95,
-      "pm25": 95,
+      "aqi": 107,
+      "pm25": 107,
       "temp": 17
     }
   ],
@@ -123,6 +123,12 @@
       "t": "2026-12-29 00:13",
       "aqi": 95,
       "pm25": 95,
+      "temp": 17
+    },
+    {
+      "t": "2026-12-29 09:43",
+      "aqi": 107,
+      "pm25": 107,
       "temp": 17
     }
   ],
