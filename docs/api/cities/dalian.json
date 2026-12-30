@@ -2,26 +2,26 @@
   "city": "大连",
   "en": "dalian",
   "region": "东北",
-  "update_time_bjt": "2026-12-30 07:23",
+  "update_time_bjt": "2026-12-30 13:57",
   "latest": {
     "city": "大连",
     "en": "dalian",
     "region": "东北",
-    "aqi": 97,
+    "aqi": 55,
     "level": "良",
     "level_key": "moderate",
     "icon": "🟡",
-    "pm25": 97,
-    "pm10": 50,
-    "o3": 25.2,
-    "no2": 6.4,
-    "so2": 5.6,
-    "co": 5.5,
-    "temp": 2,
-    "humidity": 64,
-    "wind": 1.5,
+    "pm25": 55,
+    "pm10": 26,
+    "o3": 31.3,
+    "no2": 4.2,
+    "so2": 4.6,
+    "co": 1.9,
+    "temp": 7,
+    "humidity": 48,
+    "wind": 3.6,
     "dominant": "pm25",
-    "station_time": "2026-12-30 06:00:00",
+    "station_time": "2026-12-30 13:00:00",
     "feed_source": "dalian",
     "advice": {
       "summary": "空气质量良好，大多数人群可正常户外运动",
@@ -275,9 +275,9 @@
     },
     {
       "date": "2026-12-30",
-      "aqi": 97,
-      "pm25": 97,
-      "temp": 2
+      "aqi": 55,
+      "pm25": 55,
+      "temp": 7
     }
   ],
   "hourly_recent": [
@@ -664,6 +664,12 @@
       "aqi": 97,
       "pm25": 97,
       "temp": 2
+    },
+    {
+      "t": "2026-12-30 13:57",
+      "aqi": 55,
+      "pm25": 55,
+      "temp": 7
     }
   ],
   "badge_svg_url": "https://yhyh0000.github.io/aqi-crawler/badges/dalian.svg"

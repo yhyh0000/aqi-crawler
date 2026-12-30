@@ -2,33 +2,33 @@
   "city": "延安",
   "en": "yanan",
   "region": "西北",
-  "update_time_bjt": "2026-12-30 07:23",
+  "update_time_bjt": "2026-12-30 13:57",
   "latest": {
     "city": "延安",
     "en": "yanan",
     "region": "西北",
-    "aqi": 104,
-    "level": "轻度污染",
-    "level_key": "usg",
-    "icon": "🟠",
-    "pm25": 104,
-    "pm10": 44,
-    "o3": 3.7,
-    "no2": 23.8,
-    "so2": 3.6,
-    "co": 11.8,
+    "aqi": 80,
+    "level": "良",
+    "level_key": "moderate",
+    "icon": "🟡",
+    "pm25": 80,
+    "pm10": 60,
+    "o3": 32.1,
+    "no2": 10.1,
+    "so2": 6.1,
+    "co": 10.1,
     "temp": 14.6,
     "humidity": 30,
     "wind": 4,
     "dominant": "pm25",
-    "station_time": "2026-12-30 06:00:00",
+    "station_time": "2026-12-30 13:00:00",
     "feed_source": "yanan",
     "advice": {
-      "summary": "轻度污染，儿童、老人及呼吸敏感人群应减少长时间户外剧烈运动",
-      "outdoor": "减少剧烈运动",
-      "window": "短时通风",
-      "mask": "敏感人群佩戴",
-      "purifier": "建议开启"
+      "summary": "空气质量良好，大多数人群可正常户外运动",
+      "outdoor": "适宜运动",
+      "window": "可适当通风",
+      "mask": "一般无需",
+      "purifier": "敏感人群可选"
     }
   },
   "forecast_daily": [
@@ -113,8 +113,8 @@
     },
     {
       "date": "2026-12-30",
-      "aqi": 104,
-      "pm25": 104,
+      "aqi": 80,
+      "pm25": 80,
       "temp": 14.6
     }
   ],
@@ -153,6 +153,12 @@
       "t": "2026-12-30 07:23",
       "aqi": 104,
       "pm25": 104,
+      "temp": 14.6
+    },
+    {
+      "t": "2026-12-30 13:57",
+      "aqi": 80,
+      "pm25": 80,
       "temp": 14.6
     }
   ],

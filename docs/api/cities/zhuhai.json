@@ -2,26 +2,26 @@
   "city": "珠海",
   "en": "zhuhai",
   "region": "华南",
-  "update_time_bjt": "2026-12-30 07:23",
+  "update_time_bjt": "2026-12-30 13:57",
   "latest": {
     "city": "珠海",
     "en": "zhuhai",
     "region": "华南",
-    "aqi": 157,
+    "aqi": 165,
     "level": "中度污染",
     "level_key": "unhealthy",
     "icon": "🔴",
-    "pm25": 157,
-    "pm10": 85,
-    "o3": 2.5,
-    "no2": 49.4,
-    "so2": 10.7,
-    "co": 8.2,
-    "temp": 16,
-    "humidity": 74.5,
-    "wind": 2,
+    "pm25": 165,
+    "pm10": 98,
+    "o3": 17.1,
+    "no2": 51.4,
+    "so2": 8.7,
+    "co": 5.5,
+    "temp": 19,
+    "humidity": 82,
+    "wind": 2.5,
     "dominant": "pm25",
-    "station_time": "2026-12-30 06:00:00",
+    "station_time": "2026-12-30 13:00:00",
     "feed_source": "zhuhai",
     "advice": {
       "summary": "中度污染，外出建议佩戴防护口罩，尽量转为室内活动",
@@ -113,9 +113,9 @@
     },
     {
       "date": "2026-12-30",
-      "aqi": 157,
-      "pm25": 157,
-      "temp": 16
+      "aqi": 165,
+      "pm25": 165,
+      "temp": 19
     }
   ],
   "hourly_recent": [
@@ -154,6 +154,12 @@
       "aqi": 157,
       "pm25": 157,
       "temp": 16
+    },
+    {
+      "t": "2026-12-30 13:57",
+      "aqi": 165,
+      "pm25": 165,
+      "temp": 19
     }
   ],
   "badge_svg_url": "https://yhyh0000.github.io/aqi-crawler/badges/zhuhai.svg"

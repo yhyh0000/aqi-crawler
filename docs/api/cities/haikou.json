@@ -2,26 +2,26 @@
   "city": "海口",
   "en": "haikou",
   "region": "华南",
-  "update_time_bjt": "2026-12-30 07:23",
+  "update_time_bjt": "2026-12-30 13:57",
   "latest": {
     "city": "海口",
     "en": "haikou",
     "region": "华南",
-    "aqi": 91,
+    "aqi": 89,
     "level": "良",
     "level_key": "moderate",
     "icon": "🟡",
-    "pm25": 91,
-    "pm10": 39,
-    "o3": 20.4,
-    "no2": 12.4,
+    "pm25": 89,
+    "pm10": 52,
+    "o3": 54.5,
+    "no2": 8.3,
     "so2": 2.6,
     "co": 4.6,
-    "temp": 18,
-    "humidity": 93,
-    "wind": 0.5,
+    "temp": 25,
+    "humidity": 69,
+    "wind": 1.5,
     "dominant": "pm25",
-    "station_time": "2026-12-30 06:00:00",
+    "station_time": "2026-12-30 13:00:00",
     "feed_source": "haikou",
     "advice": {
       "summary": "空气质量良好，大多数人群可正常户外运动",
@@ -275,9 +275,9 @@
     },
     {
       "date": "2026-12-30",
-      "aqi": 91,
-      "pm25": 91,
-      "temp": 18
+      "aqi": 89,
+      "pm25": 89,
+      "temp": 25
     }
   ],
   "hourly_recent": [
@@ -664,6 +664,12 @@
       "aqi": 91,
       "pm25": 91,
       "temp": 18
+    },
+    {
+      "t": "2026-12-30 13:57",
+      "aqi": 89,
+      "pm25": 89,
+      "temp": 25
     }
   ],
   "badge_svg_url": "https://yhyh0000.github.io/aqi-crawler/badges/haikou.svg"

@@ -2,26 +2,26 @@
   "city": "宁波",
   "en": "ningbo",
   "region": "华东",
-  "update_time_bjt": "2026-12-30 07:23",
+  "update_time_bjt": "2026-12-30 13:57",
   "latest": {
     "city": "宁波",
     "en": "ningbo",
     "region": "华东",
-    "aqi": 153,
+    "aqi": 154,
     "level": "中度污染",
     "level_key": "unhealthy",
     "icon": "🔴",
-    "pm25": 153,
-    "pm10": 73,
-    "o3": 0.9,
-    "no2": 34.8,
-    "so2": 4.6,
+    "pm25": 154,
+    "pm10": 77,
+    "o3": 4.5,
+    "no2": 32,
+    "so2": 4.1,
     "co": 9.1,
-    "temp": 7,
-    "humidity": 75,
-    "wind": 0.5,
+    "temp": 12,
+    "humidity": 66,
+    "wind": 2.5,
     "dominant": "pm25",
-    "station_time": "2026-12-30 05:00:00",
+    "station_time": "2026-12-30 13:00:00",
     "feed_source": "ningbo",
     "advice": {
       "summary": "中度污染，外出建议佩戴防护口罩，尽量转为室内活动",
@@ -275,9 +275,9 @@
     },
     {
       "date": "2026-12-30",
-      "aqi": 153,
-      "pm25": 153,
-      "temp": 7
+      "aqi": 154,
+      "pm25": 154,
+      "temp": 12
     }
   ],
   "hourly_recent": [
@@ -664,6 +664,12 @@
       "aqi": 153,
       "pm25": 153,
       "temp": 7
+    },
+    {
+      "t": "2026-12-30 13:57",
+      "aqi": 154,
+      "pm25": 154,
+      "temp": 12
     }
   ],
   "badge_svg_url": "https://yhyh0000.github.io/aqi-crawler/badges/ningbo.svg"

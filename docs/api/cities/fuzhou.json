@@ -2,7 +2,7 @@
   "city": "福州",
   "en": "fuzhou",
   "region": "华东",
-  "update_time_bjt": "2026-12-30 07:23",
+  "update_time_bjt": "2026-12-30 13:57",
   "latest": {
     "city": "福州",
     "en": "fuzhou",
@@ -12,16 +12,16 @@
     "level_key": "moderate",
     "icon": "🟡",
     "pm25": 57,
-    "pm10": 17,
-    "o3": 17.1,
-    "no2": 2.8,
-    "so2": 2.6,
+    "pm10": 21,
+    "o3": 20.8,
+    "no2": 3.7,
+    "so2": 2.1,
     "co": 6.4,
-    "temp": 12,
-    "humidity": 93,
+    "temp": 15,
+    "humidity": 87,
     "wind": 2.5,
     "dominant": "pm25",
-    "station_time": "2026-12-30 06:00:00",
+    "station_time": "2026-12-30 13:00:00",
     "feed_source": "fuzhou",
     "advice": {
       "summary": "空气质量良好，大多数人群可正常户外运动",
@@ -277,7 +277,7 @@
       "date": "2026-12-30",
       "aqi": 57,
       "pm25": 57,
-      "temp": 12
+      "temp": 15
     }
   ],
   "hourly_recent": [
@@ -664,6 +664,12 @@
       "aqi": 57,
       "pm25": 57,
       "temp": 12
+    },
+    {
+      "t": "2026-12-30 13:57",
+      "aqi": 57,
+      "pm25": 57,
+      "temp": 15
     }
   ],
   "badge_svg_url": "https://yhyh0000.github.io/aqi-crawler/badges/fuzhou.svg"

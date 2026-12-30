@@ -2,26 +2,26 @@
   "city": "北京",
   "en": "beijing",
   "region": "华北",
-  "update_time_bjt": "2026-12-30 07:23",
+  "update_time_bjt": "2026-12-30 13:57",
   "latest": {
     "city": "北京",
     "en": "beijing",
     "region": "华北",
-    "aqi": 114,
+    "aqi": 132,
     "level": "轻度污染",
     "level_key": "usg",
     "icon": "🟠",
-    "pm25": 114,
-    "pm10": 60,
-    "o3": 0.9,
-    "no2": 30.7,
-    "so2": 2.1,
-    "co": 9.1,
-    "temp": -7,
-    "humidity": 79,
-    "wind": 1.5,
+    "pm25": 132,
+    "pm10": 71,
+    "o3": 9.4,
+    "no2": 24.7,
+    "so2": 4.1,
+    "co": 8.2,
+    "temp": 2,
+    "humidity": 34,
+    "wind": 0.5,
     "dominant": "pm25",
-    "station_time": "2026-12-30 07:00:00",
+    "station_time": "2026-12-30 13:00:00",
     "feed_source": "beijing",
     "advice": {
       "summary": "轻度污染，儿童、老人及呼吸敏感人群应减少长时间户外剧烈运动",
@@ -275,9 +275,9 @@
     },
     {
       "date": "2026-12-30",
-      "aqi": 114,
-      "pm25": 114,
-      "temp": -7
+      "aqi": 132,
+      "pm25": 132,
+      "temp": 2
     }
   ],
   "hourly_recent": [
@@ -664,6 +664,12 @@
       "aqi": 114,
       "pm25": 114,
       "temp": -7
+    },
+    {
+      "t": "2026-12-30 13:57",
+      "aqi": 132,
+      "pm25": 132,
+      "temp": 2
     }
   ],
   "badge_svg_url": "https://yhyh0000.github.io/aqi-crawler/badges/beijing.svg"

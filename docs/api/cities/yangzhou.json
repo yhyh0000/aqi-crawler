@@ -2,33 +2,33 @@
   "city": "扬州",
   "en": "yangzhou",
   "region": "华东",
-  "update_time_bjt": "2026-12-30 07:23",
+  "update_time_bjt": "2026-12-30 13:57",
   "latest": {
     "city": "扬州",
     "en": "yangzhou",
     "region": "华东",
-    "aqi": 154,
-    "level": "中度污染",
-    "level_key": "unhealthy",
-    "icon": "🔴",
-    "pm25": 154,
-    "pm10": 70,
-    "o3": 13.5,
-    "no2": 17,
-    "so2": 5.1,
-    "co": 9.1,
-    "temp": 1,
-    "humidity": 93,
-    "wind": 0.5,
+    "aqi": 127,
+    "level": "轻度污染",
+    "level_key": "usg",
+    "icon": "🟠",
+    "pm25": 127,
+    "pm10": 63,
+    "o3": 9.4,
+    "no2": 28.8,
+    "so2": 5.6,
+    "co": 8.2,
+    "temp": 8,
+    "humidity": 70,
+    "wind": 1.5,
     "dominant": "pm25",
-    "station_time": "2026-12-30 05:00:00",
+    "station_time": "2026-12-30 13:00:00",
     "feed_source": "yangzhou",
     "advice": {
-      "summary": "中度污染，外出建议佩戴防护口罩，尽量转为室内活动",
-      "outdoor": "不建议户外",
-      "window": "尽量关闭",
-      "mask": "建议佩戴 KN95",
-      "purifier": "建议中高档"
+      "summary": "轻度污染，儿童、老人及呼吸敏感人群应减少长时间户外剧烈运动",
+      "outdoor": "减少剧烈运动",
+      "window": "短时通风",
+      "mask": "敏感人群佩戴",
+      "purifier": "建议开启"
     }
   },
   "forecast_daily": [
@@ -113,9 +113,9 @@
     },
     {
       "date": "2026-12-30",
-      "aqi": 154,
-      "pm25": 154,
-      "temp": 1
+      "aqi": 127,
+      "pm25": 127,
+      "temp": 8
     }
   ],
   "hourly_recent": [
@@ -154,6 +154,12 @@
       "aqi": 154,
       "pm25": 154,
       "temp": 1
+    },
+    {
+      "t": "2026-12-30 13:57",
+      "aqi": 127,
+      "pm25": 127,
+      "temp": 8
     }
   ],
   "badge_svg_url": "https://yhyh0000.github.io/aqi-crawler/badges/yangzhou.svg"

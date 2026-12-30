@@ -2,26 +2,26 @@
   "city": "洛阳",
   "en": "luoyang",
   "region": "华中",
-  "update_time_bjt": "2026-12-30 07:23",
+  "update_time_bjt": "2026-12-30 13:57",
   "latest": {
     "city": "洛阳",
     "en": "luoyang",
     "region": "华中",
-    "aqi": 175,
+    "aqi": 183,
     "level": "中度污染",
     "level_key": "unhealthy",
     "icon": "🔴",
-    "pm25": 175,
-    "pm10": 94,
-    "o3": 22,
-    "no2": 13.8,
-    "so2": 7.6,
-    "co": 6.4,
-    "temp": 16.6,
-    "humidity": 25.3,
-    "wind": 3,
+    "pm25": 183,
+    "pm10": 104,
+    "o3": 25.6,
+    "no2": 17.4,
+    "so2": 8.7,
+    "co": 7.3,
+    "temp": 9.1,
+    "humidity": 41.5,
+    "wind": 6.5,
     "dominant": "pm25",
-    "station_time": "2026-12-30 06:00:00",
+    "station_time": "2026-12-30 13:00:00",
     "feed_source": "luoyang",
     "advice": {
       "summary": "中度污染，外出建议佩戴防护口罩，尽量转为室内活动",
@@ -113,9 +113,9 @@
     },
     {
       "date": "2026-12-30",
-      "aqi": 175,
-      "pm25": 175,
-      "temp": 16.6
+      "aqi": 183,
+      "pm25": 183,
+      "temp": 9.1
     }
   ],
   "hourly_recent": [
@@ -154,6 +154,12 @@
       "aqi": 175,
       "pm25": 175,
       "temp": 16.6
+    },
+    {
+      "t": "2026-12-30 13:57",
+      "aqi": 183,
+      "pm25": 183,
+      "temp": 9.1
     }
   ],
   "badge_svg_url": "https://yhyh0000.github.io/aqi-crawler/badges/luoyang.svg"

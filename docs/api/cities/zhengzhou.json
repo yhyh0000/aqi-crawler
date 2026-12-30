@@ -2,26 +2,26 @@
   "city": "郑州",
   "en": "zhengzhou",
   "region": "华中",
-  "update_time_bjt": "2026-12-30 07:23",
+  "update_time_bjt": "2026-12-30 13:57",
   "latest": {
     "city": "郑州",
     "en": "zhengzhou",
     "region": "华中",
-    "aqi": 174,
+    "aqi": 179,
     "level": "中度污染",
     "level_key": "unhealthy",
     "icon": "🔴",
-    "pm25": 174,
-    "pm10": 84,
-    "o3": 22.8,
-    "no2": 14.2,
-    "so2": 3.6,
-    "co": 3.7,
-    "temp": 2,
-    "humidity": 69,
-    "wind": 1.5,
+    "pm25": 179,
+    "pm10": 95,
+    "o3": 18.7,
+    "no2": 19.2,
+    "so2": 4.1,
+    "co": 4.6,
+    "temp": 5,
+    "humidity": 65,
+    "wind": 0.5,
     "dominant": "pm25",
-    "station_time": "2026-12-30 06:00:00",
+    "station_time": "2026-12-30 13:00:00",
     "feed_source": "zhengzhou",
     "advice": {
       "summary": "中度污染，外出建议佩戴防护口罩，尽量转为室内活动",
@@ -275,9 +275,9 @@
     },
     {
       "date": "2026-12-30",
-      "aqi": 174,
-      "pm25": 174,
-      "temp": 2
+      "aqi": 179,
+      "pm25": 179,
+      "temp": 5
     }
   ],
   "hourly_recent": [
@@ -664,6 +664,12 @@
       "aqi": 174,
       "pm25": 174,
       "temp": 2
+    },
+    {
+      "t": "2026-12-30 13:57",
+      "aqi": 179,
+      "pm25": 179,
+      "temp": 5
     }
   ],
   "badge_svg_url": "https://yhyh0000.github.io/aqi-crawler/badges/zhengzhou.svg"

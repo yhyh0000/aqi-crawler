@@ -2,26 +2,26 @@
   "city": "三亚",
   "en": "sanya",
   "region": "华南",
-  "update_time_bjt": "2026-12-30 07:23",
+  "update_time_bjt": "2026-12-30 13:57",
   "latest": {
     "city": "三亚",
     "en": "sanya",
     "region": "华南",
-    "aqi": 80,
+    "aqi": 53,
     "level": "良",
     "level_key": "moderate",
     "icon": "🟡",
-    "pm25": 80,
-    "pm10": 32,
-    "o3": 21.2,
-    "no2": 5.5,
-    "so2": 1.6,
-    "co": 5.8,
-    "temp": 20,
-    "humidity": 82,
-    "wind": 0.5,
+    "pm25": 53,
+    "pm10": 11,
+    "o3": 41.5,
+    "no2": 1.9,
+    "so2": 2.6,
+    "co": 4.4,
+    "temp": 28,
+    "humidity": 51,
+    "wind": 2.5,
     "dominant": "pm25",
-    "station_time": "2026-12-30 06:00:00",
+    "station_time": "2026-12-30 13:00:00",
     "feed_source": "sanya",
     "advice": {
       "summary": "空气质量良好，大多数人群可正常户外运动",
@@ -113,9 +113,9 @@
     },
     {
       "date": "2026-12-30",
-      "aqi": 80,
-      "pm25": 80,
-      "temp": 20
+      "aqi": 53,
+      "pm25": 53,
+      "temp": 28
     }
   ],
   "hourly_recent": [
@@ -154,6 +154,12 @@
       "aqi": 80,
       "pm25": 80,
       "temp": 20
+    },
+    {
+      "t": "2026-12-30 13:57",
+      "aqi": 53,
+      "pm25": 53,
+      "temp": 28
     }
   ],
   "badge_svg_url": "https://yhyh0000.github.io/aqi-crawler/badges/sanya.svg"

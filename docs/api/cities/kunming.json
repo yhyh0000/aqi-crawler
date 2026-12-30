@@ -2,33 +2,33 @@
   "city": "昆明",
   "en": "kunming",
   "region": "西南",
-  "update_time_bjt": "2026-12-30 07:23",
+  "update_time_bjt": "2026-12-30 13:57",
   "latest": {
     "city": "昆明",
     "en": "kunming",
     "region": "西南",
-    "aqi": 61,
-    "level": "良",
-    "level_key": "moderate",
-    "icon": "🟡",
-    "pm25": 61,
-    "pm10": 17,
-    "o3": 26.9,
-    "no2": 4.2,
-    "so2": 3.6,
-    "co": 5.5,
-    "temp": 10,
-    "humidity": 61,
-    "wind": 5.6,
+    "aqi": 38,
+    "level": "优",
+    "level_key": "good",
+    "icon": "🟢",
+    "pm25": 38,
+    "pm10": 31,
+    "o3": 37,
+    "no2": 2.8,
+    "so2": 1.6,
+    "co": 3.7,
+    "temp": 19,
+    "humidity": 24,
+    "wind": 9.7,
     "dominant": "pm25",
-    "station_time": "2026-12-30 06:00:00",
+    "station_time": "2026-12-30 13:00:00",
     "feed_source": "kunming",
     "advice": {
-      "summary": "空气质量良好，大多数人群可正常户外运动",
-      "outdoor": "适宜运动",
-      "window": "可适当通风",
-      "mask": "一般无需",
-      "purifier": "敏感人群可选"
+      "summary": "空气清新，非常适宜各类户外活动与开窗通风",
+      "outdoor": "非常适宜",
+      "window": "建议开窗",
+      "mask": "无需佩戴",
+      "purifier": "无需开启"
     }
   },
   "forecast_daily": [
@@ -275,9 +275,9 @@
     },
     {
       "date": "2026-12-30",
-      "aqi": 61,
-      "pm25": 61,
-      "temp": 10
+      "aqi": 38,
+      "pm25": 38,
+      "temp": 19
     }
   ],
   "hourly_recent": [
@@ -664,6 +664,12 @@
       "aqi": 61,
       "pm25": 61,
       "temp": 10
+    },
+    {
+      "t": "2026-12-30 13:57",
+      "aqi": 38,
+      "pm25": 38,
+      "temp": 19
     }
   ],
   "badge_svg_url": "https://yhyh0000.github.io/aqi-crawler/badges/kunming.svg"

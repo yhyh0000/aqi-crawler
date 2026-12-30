@@ -2,26 +2,26 @@
   "city": "青岛",
   "en": "qingdao",
   "region": "华东",
-  "update_time_bjt": "2026-12-30 07:23",
+  "update_time_bjt": "2026-12-30 13:57",
   "latest": {
     "city": "青岛",
     "en": "qingdao",
     "region": "华东",
-    "aqi": 32,
+    "aqi": 42,
     "level": "优",
     "level_key": "good",
     "icon": "🟢",
-    "pm25": 9,
-    "pm10": 13,
-    "o3": 31.7,
-    "no2": 7.4,
-    "so2": 3.6,
+    "pm25": 42,
+    "pm10": 20,
+    "o3": 33.3,
+    "no2": 5.5,
+    "so2": 4.6,
     "co": 0.1,
-    "temp": -5,
-    "humidity": 85,
-    "wind": 0.5,
-    "dominant": "o3",
-    "station_time": "2026-12-30 06:00:00",
+    "temp": 8,
+    "humidity": 61,
+    "wind": 4.6,
+    "dominant": "pm25",
+    "station_time": "2026-12-30 13:00:00",
     "feed_source": "qingdao",
     "advice": {
       "summary": "空气清新，非常适宜各类户外活动与开窗通风",
@@ -275,9 +275,9 @@
     },
     {
       "date": "2026-12-30",
-      "aqi": 32,
-      "pm25": 9,
-      "temp": -5
+      "aqi": 42,
+      "pm25": 42,
+      "temp": 8
     }
   ],
   "hourly_recent": [
@@ -664,6 +664,12 @@
       "aqi": 32,
       "pm25": 9,
       "temp": -5
+    },
+    {
+      "t": "2026-12-30 13:57",
+      "aqi": 42,
+      "pm25": 42,
+      "temp": 8
     }
   ],
   "badge_svg_url": "https://yhyh0000.github.io/aqi-crawler/badges/qingdao.svg"

@@ -2,26 +2,26 @@
   "city": "武汉",
   "en": "wuhan",
   "region": "华中",
-  "update_time_bjt": "2026-12-30 07:23",
+  "update_time_bjt": "2026-12-30 13:57",
   "latest": {
     "city": "武汉",
     "en": "wuhan",
     "region": "华中",
-    "aqi": 157,
+    "aqi": 158,
     "level": "中度污染",
     "level_key": "unhealthy",
     "icon": "🔴",
-    "pm25": 157,
-    "pm10": 65,
-    "o3": 1.7,
-    "no2": 33.9,
+    "pm25": 158,
+    "pm10": 61,
+    "o3": 13,
+    "no2": 25.6,
     "so2": 4.1,
-    "co": 6.4,
-    "temp": 7,
-    "humidity": 65,
+    "co": 7.3,
+    "temp": 10,
+    "humidity": 57,
     "wind": 1.5,
     "dominant": "pm25",
-    "station_time": "2026-12-30 05:00:00",
+    "station_time": "2026-12-30 13:00:00",
     "feed_source": "wuhan",
     "advice": {
       "summary": "中度污染，外出建议佩戴防护口罩，尽量转为室内活动",
@@ -275,9 +275,9 @@
     },
     {
       "date": "2026-12-30",
-      "aqi": 157,
-      "pm25": 157,
-      "temp": 7
+      "aqi": 158,
+      "pm25": 158,
+      "temp": 10
     }
   ],
   "hourly_recent": [
@@ -664,6 +664,12 @@
       "aqi": 157,
       "pm25": 157,
       "temp": 7
+    },
+    {
+      "t": "2026-12-30 13:57",
+      "aqi": 158,
+      "pm25": 158,
+      "temp": 10
     }
   ],
   "badge_svg_url": "https://yhyh0000.github.io/aqi-crawler/badges/wuhan.svg"

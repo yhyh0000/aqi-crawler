@@ -2,33 +2,33 @@
   "city": "乌鲁木齐",
   "en": "urumqi",
   "region": "西北",
-  "update_time_bjt": "2026-12-30 07:23",
+  "update_time_bjt": "2026-12-30 13:57",
   "latest": {
     "city": "乌鲁木齐",
     "en": "urumqi",
     "region": "西北",
-    "aqi": 236,
-    "level": "重度污染",
-    "level_key": "very_unhealthy",
-    "icon": "🟣",
-    "pm25": 236,
-    "pm10": 167,
-    "o3": 1.3,
-    "no2": 45.7,
+    "aqi": 182,
+    "level": "中度污染",
+    "level_key": "unhealthy",
+    "icon": "🔴",
+    "pm25": 182,
+    "pm10": 101,
+    "o3": 5.7,
+    "no2": 33.9,
     "so2": 3.1,
     "co": 20.8,
-    "temp": -22,
-    "humidity": 76,
-    "wind": 1.5,
+    "temp": -18,
+    "humidity": 84,
+    "wind": 0.5,
     "dominant": "pm25",
-    "station_time": "2026-12-30 06:00:00",
+    "station_time": "2026-12-30 13:00:00",
     "feed_source": "urumqi",
     "advice": {
-      "summary": "重度及以上污染，避免户外停留，紧闭门窗并持续开启空气净化器",
-      "outdoor": "避免外出",
-      "window": "紧闭门窗",
-      "mask": "必须佩戴 KN95",
-      "purifier": "强力持续开启"
+      "summary": "中度污染，外出建议佩戴防护口罩，尽量转为室内活动",
+      "outdoor": "不建议户外",
+      "window": "尽量关闭",
+      "mask": "建议佩戴 KN95",
+      "purifier": "建议中高档"
     }
   },
   "forecast_daily": [
@@ -275,9 +275,9 @@
     },
     {
       "date": "2026-12-30",
-      "aqi": 236,
-      "pm25": 236,
-      "temp": -22
+      "aqi": 182,
+      "pm25": 182,
+      "temp": -18
     }
   ],
   "hourly_recent": [
@@ -664,6 +664,12 @@
       "aqi": 236,
       "pm25": 236,
       "temp": -22
+    },
+    {
+      "t": "2026-12-30 13:57",
+      "aqi": 182,
+      "pm25": 182,
+      "temp": -18
     }
   ],
   "badge_svg_url": "https://yhyh0000.github.io/aqi-crawler/badges/urumqi.svg"
