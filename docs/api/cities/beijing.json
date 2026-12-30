@@ -2,33 +2,33 @@
   "city": "北京",
   "en": "beijing",
   "region": "华北",
-  "update_time_bjt": "2026-12-30 13:57",
+  "update_time_bjt": "2026-12-30 22:01",
   "latest": {
     "city": "北京",
     "en": "beijing",
     "region": "华北",
-    "aqi": 132,
-    "level": "轻度污染",
-    "level_key": "usg",
-    "icon": "🟠",
-    "pm25": 132,
-    "pm10": 71,
-    "o3": 9.4,
-    "no2": 24.7,
-    "so2": 4.1,
-    "co": 8.2,
-    "temp": 2,
-    "humidity": 34,
+    "aqi": 162,
+    "level": "中度污染",
+    "level_key": "unhealthy",
+    "icon": "🔴",
+    "pm25": 162,
+    "pm10": 78,
+    "o3": 1.3,
+    "no2": 38.4,
+    "so2": 3.1,
+    "co": 9.1,
+    "temp": -2,
+    "humidity": 58,
     "wind": 0.5,
     "dominant": "pm25",
-    "station_time": "2026-12-30 13:00:00",
+    "station_time": "2026-12-30 21:00:00",
     "feed_source": "beijing",
     "advice": {
-      "summary": "轻度污染，儿童、老人及呼吸敏感人群应减少长时间户外剧烈运动",
-      "outdoor": "减少剧烈运动",
-      "window": "短时通风",
-      "mask": "敏感人群佩戴",
-      "purifier": "建议开启"
+      "summary": "中度污染，外出建议佩戴防护口罩，尽量转为室内活动",
+      "outdoor": "不建议户外",
+      "window": "尽量关闭",
+      "mask": "建议佩戴 KN95",
+      "purifier": "建议中高档"
     }
   },
   "forecast_daily": [
@@ -275,9 +275,9 @@
     },
     {
       "date": "2026-12-30",
-      "aqi": 132,
-      "pm25": 132,
-      "temp": 2
+      "aqi": 162,
+      "pm25": 162,
+      "temp": -2
     }
   ],
   "hourly_recent": [
@@ -670,6 +670,12 @@
       "aqi": 132,
       "pm25": 132,
       "temp": 2
+    },
+    {
+      "t": "2026-12-30 22:01",
+      "aqi": 162,
+      "pm25": 162,
+      "temp": -2
     }
   ],
   "badge_svg_url": "https://yhyh0000.github.io/aqi-crawler/badges/beijing.svg"

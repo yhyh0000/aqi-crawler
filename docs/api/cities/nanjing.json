@@ -2,26 +2,26 @@
   "city": "南京",
   "en": "nanjing",
   "region": "华东",
-  "update_time_bjt": "2026-12-30 13:57",
+  "update_time_bjt": "2026-12-30 22:01",
   "latest": {
     "city": "南京",
     "en": "nanjing",
     "region": "华东",
-    "aqi": 162,
+    "aqi": 167,
     "level": "中度污染",
     "level_key": "unhealthy",
     "icon": "🔴",
-    "pm25": 162,
-    "pm10": 70,
-    "o3": 16.3,
-    "no2": 18.3,
-    "so2": 3.1,
-    "co": 3.7,
-    "temp": 8,
-    "humidity": 70,
-    "wind": 1.5,
+    "pm25": 167,
+    "pm10": 82,
+    "o3": 4.5,
+    "no2": 29.3,
+    "so2": 3.6,
+    "co": 9.1,
+    "temp": 6,
+    "humidity": 100,
+    "wind": 0.5,
     "dominant": "pm25",
-    "station_time": "2026-12-30 13:00:00",
+    "station_time": "2026-12-30 21:00:00",
     "feed_source": "nanjing",
     "advice": {
       "summary": "中度污染，外出建议佩戴防护口罩，尽量转为室内活动",
@@ -275,9 +275,9 @@
     },
     {
       "date": "2026-12-30",
-      "aqi": 162,
-      "pm25": 162,
-      "temp": 8
+      "aqi": 167,
+      "pm25": 167,
+      "temp": 6
     }
   ],
   "hourly_recent": [
@@ -670,6 +670,12 @@
       "aqi": 162,
       "pm25": 162,
       "temp": 8
+    },
+    {
+      "t": "2026-12-30 22:01",
+      "aqi": 167,
+      "pm25": 167,
+      "temp": 6
     }
   ],
   "badge_svg_url": "https://yhyh0000.github.io/aqi-crawler/badges/nanjing.svg"

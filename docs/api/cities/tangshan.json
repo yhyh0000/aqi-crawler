@@ -2,26 +2,26 @@
   "city": "唐山",
   "en": "tangshan",
   "region": "华北",
-  "update_time_bjt": "2026-12-30 13:57",
+  "update_time_bjt": "2026-12-30 22:01",
   "latest": {
     "city": "唐山",
     "en": "tangshan",
     "region": "华北",
-    "aqi": 172,
+    "aqi": 185,
     "level": "中度污染",
     "level_key": "unhealthy",
     "icon": "🔴",
-    "pm25": 172,
-    "pm10": 85,
-    "o3": 19.5,
-    "no2": 33.9,
-    "so2": 13.7,
-    "co": 12.7,
-    "temp": 5,
-    "humidity": 52,
-    "wind": 2.5,
+    "pm25": 185,
+    "pm10": 111,
+    "o3": 0.9,
+    "no2": 46.2,
+    "so2": 11.2,
+    "co": 14.5,
+    "temp": -1,
+    "humidity": 74,
+    "wind": 3.6,
     "dominant": "pm25",
-    "station_time": "2026-12-30 13:00:00",
+    "station_time": "2026-12-30 19:00:00",
     "feed_source": "tangshan",
     "advice": {
       "summary": "中度污染，外出建议佩戴防护口罩，尽量转为室内活动",
@@ -113,9 +113,9 @@
     },
     {
       "date": "2026-12-30",
-      "aqi": 172,
-      "pm25": 172,
-      "temp": 5
+      "aqi": 185,
+      "pm25": 185,
+      "temp": -1
     }
   ],
   "hourly_recent": [
@@ -160,6 +160,12 @@
       "aqi": 172,
       "pm25": 172,
       "temp": 5
+    },
+    {
+      "t": "2026-12-30 22:01",
+      "aqi": 185,
+      "pm25": 185,
+      "temp": -1
     }
   ],
   "badge_svg_url": "https://yhyh0000.github.io/aqi-crawler/badges/tangshan.svg"

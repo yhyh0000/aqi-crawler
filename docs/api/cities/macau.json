@@ -2,7 +2,7 @@
   "city": "澳门",
   "en": "macau",
   "region": "港澳台",
-  "update_time_bjt": "2026-12-30 13:57",
+  "update_time_bjt": "2026-12-30 22:01",
   "latest": {
     "city": "澳门",
     "en": "macau",
@@ -12,16 +12,16 @@
     "level_key": "unhealthy",
     "icon": "🔴",
     "pm25": 165,
-    "pm10": 98,
-    "o3": 17.1,
-    "no2": 51.4,
-    "so2": 8.7,
-    "co": 5.5,
+    "pm10": 103,
+    "o3": 22,
+    "no2": 52.5,
+    "so2": 5.1,
+    "co": 12.7,
     "temp": 19,
-    "humidity": 82,
-    "wind": 2.5,
+    "humidity": 88,
+    "wind": 0.5,
     "dominant": "pm25",
-    "station_time": "2026-12-30 13:00:00",
+    "station_time": "2026-12-30 21:00:00",
     "feed_source": "macau",
     "advice": {
       "summary": "中度污染，外出建议佩戴防护口罩，尽量转为室内活动",
@@ -667,6 +667,12 @@
     },
     {
       "t": "2026-12-30 13:57",
+      "aqi": 165,
+      "pm25": 165,
+      "temp": 19
+    },
+    {
+      "t": "2026-12-30 22:01",
       "aqi": 165,
       "pm25": 165,
       "temp": 19

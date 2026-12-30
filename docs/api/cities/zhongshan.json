@@ -2,26 +2,26 @@
   "city": "中山",
   "en": "zhongshan",
   "region": "华南",
-  "update_time_bjt": "2026-12-30 13:57",
+  "update_time_bjt": "2026-12-30 22:01",
   "latest": {
     "city": "中山",
     "en": "zhongshan",
     "region": "华南",
-    "aqi": 168,
+    "aqi": 171,
     "level": "中度污染",
     "level_key": "unhealthy",
     "icon": "🔴",
-    "pm25": 168,
-    "pm10": 94,
-    "o3": 7,
-    "no2": 63.8,
-    "so2": 3.6,
-    "co": 9.1,
+    "pm25": 171,
+    "pm10": 91,
+    "o3": 0.5,
+    "no2": 67.5,
+    "so2": 1.6,
+    "co": 11.8,
     "temp": 19,
-    "humidity": 68,
-    "wind": 2.5,
+    "humidity": 72,
+    "wind": 0.5,
     "dominant": "pm25",
-    "station_time": "2026-12-30 13:00:00",
+    "station_time": "2026-12-30 21:00:00",
     "feed_source": "zhongshan",
     "advice": {
       "summary": "中度污染，外出建议佩戴防护口罩，尽量转为室内活动",
@@ -113,8 +113,8 @@
     },
     {
       "date": "2026-12-30",
-      "aqi": 168,
-      "pm25": 168,
+      "aqi": 171,
+      "pm25": 171,
       "temp": 19
     }
   ],
@@ -159,6 +159,12 @@
       "t": "2026-12-30 13:57",
       "aqi": 168,
       "pm25": 168,
+      "temp": 19
+    },
+    {
+      "t": "2026-12-30 22:01",
+      "aqi": 171,
+      "pm25": 171,
       "temp": 19
     }
   ],

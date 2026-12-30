@@ -2,26 +2,26 @@
   "city": "天津",
   "en": "tianjin",
   "region": "华北",
-  "update_time_bjt": "2026-12-30 13:57",
+  "update_time_bjt": "2026-12-30 22:01",
   "latest": {
     "city": "天津",
     "en": "tianjin",
     "region": "华北",
-    "aqi": 177,
+    "aqi": 190,
     "level": "中度污染",
     "level_key": "unhealthy",
     "icon": "🔴",
-    "pm25": 177,
-    "pm10": 97,
-    "o3": 17.5,
-    "no2": 20.6,
-    "so2": 6.1,
-    "co": 6.4,
-    "temp": 5,
-    "humidity": 52,
-    "wind": 2.5,
+    "pm25": 190,
+    "pm10": 102,
+    "o3": 0.9,
+    "no2": 40.3,
+    "so2": 4.6,
+    "co": 9.1,
+    "temp": -0.5,
+    "humidity": 69,
+    "wind": 1,
     "dominant": "pm25",
-    "station_time": "2026-12-30 13:00:00",
+    "station_time": "2026-12-30 21:00:00",
     "feed_source": "tianjin",
     "advice": {
       "summary": "中度污染，外出建议佩戴防护口罩，尽量转为室内活动",
@@ -275,9 +275,9 @@
     },
     {
       "date": "2026-12-30",
-      "aqi": 177,
-      "pm25": 177,
-      "temp": 5
+      "aqi": 190,
+      "pm25": 190,
+      "temp": -0.5
     }
   ],
   "hourly_recent": [
@@ -670,6 +670,12 @@
       "aqi": 177,
       "pm25": 177,
       "temp": 5
+    },
+    {
+      "t": "2026-12-30 22:01",
+      "aqi": 190,
+      "pm25": 190,
+      "temp": -0.5
     }
   ],
   "badge_svg_url": "https://yhyh0000.github.io/aqi-crawler/badges/tianjin.svg"

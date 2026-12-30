@@ -2,26 +2,26 @@
   "city": "合肥",
   "en": "hefei",
   "region": "华东",
-  "update_time_bjt": "2026-12-30 13:57",
+  "update_time_bjt": "2026-12-30 22:01",
   "latest": {
     "city": "合肥",
     "en": "hefei",
     "region": "华东",
-    "aqi": 158,
+    "aqi": 168,
     "level": "中度污染",
     "level_key": "unhealthy",
     "icon": "🔴",
-    "pm25": 158,
-    "pm10": 69,
-    "o3": 12.2,
-    "no2": 21.5,
+    "pm25": 168,
+    "pm10": 81,
+    "o3": 0.5,
+    "no2": 35.7,
     "so2": 6.1,
-    "co": 6.4,
-    "temp": 8,
-    "humidity": 61,
-    "wind": 1.5,
+    "co": 7.3,
+    "temp": 7,
+    "humidity": 75,
+    "wind": 0.5,
     "dominant": "pm25",
-    "station_time": "2026-12-30 13:00:00",
+    "station_time": "2026-12-30 21:00:00",
     "feed_source": "hefei",
     "advice": {
       "summary": "中度污染，外出建议佩戴防护口罩，尽量转为室内活动",
@@ -275,9 +275,9 @@
     },
     {
       "date": "2026-12-30",
-      "aqi": 158,
-      "pm25": 158,
-      "temp": 8
+      "aqi": 168,
+      "pm25": 168,
+      "temp": 7
     }
   ],
   "hourly_recent": [
@@ -670,6 +670,12 @@
       "aqi": 158,
       "pm25": 158,
       "temp": 8
+    },
+    {
+      "t": "2026-12-30 22:01",
+      "aqi": 168,
+      "pm25": 168,
+      "temp": 7
     }
   ],
   "badge_svg_url": "https://yhyh0000.github.io/aqi-crawler/badges/hefei.svg"

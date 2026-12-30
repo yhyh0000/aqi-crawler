@@ -2,26 +2,26 @@
   "city": "东莞",
   "en": "dongguan",
   "region": "华南",
-  "update_time_bjt": "2026-12-30 13:57",
+  "update_time_bjt": "2026-12-30 22:01",
   "latest": {
     "city": "东莞",
     "en": "dongguan",
     "region": "华南",
-    "aqi": 158,
+    "aqi": 163,
     "level": "中度污染",
     "level_key": "unhealthy",
     "icon": "🔴",
-    "pm25": 158,
-    "pm10": 87,
-    "o3": 10.2,
-    "no2": 43,
-    "so2": 7.1,
-    "co": 11.8,
+    "pm25": 163,
+    "pm10": 92,
+    "o3": 7.8,
+    "no2": 43.5,
+    "so2": 2.6,
+    "co": 14.5,
     "temp": 19,
-    "humidity": 68,
-    "wind": 2.5,
+    "humidity": 72,
+    "wind": 0.5,
     "dominant": "pm25",
-    "station_time": "2026-12-30 12:00:00",
+    "station_time": "2026-12-30 21:00:00",
     "feed_source": "dongguan",
     "advice": {
       "summary": "中度污染，外出建议佩戴防护口罩，尽量转为室内活动",
@@ -113,8 +113,8 @@
     },
     {
       "date": "2026-12-30",
-      "aqi": 158,
-      "pm25": 158,
+      "aqi": 163,
+      "pm25": 163,
       "temp": 19
     }
   ],
@@ -159,6 +159,12 @@
       "t": "2026-12-30 13:57",
       "aqi": 158,
       "pm25": 158,
+      "temp": 19
+    },
+    {
+      "t": "2026-12-30 22:01",
+      "aqi": 163,
+      "pm25": 163,
       "temp": 19
     }
   ],

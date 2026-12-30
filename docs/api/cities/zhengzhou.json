@@ -2,26 +2,26 @@
   "city": "郑州",
   "en": "zhengzhou",
   "region": "华中",
-  "update_time_bjt": "2026-12-30 13:57",
+  "update_time_bjt": "2026-12-30 22:01",
   "latest": {
     "city": "郑州",
     "en": "zhengzhou",
     "region": "华中",
-    "aqi": 179,
+    "aqi": 189,
     "level": "中度污染",
     "level_key": "unhealthy",
     "icon": "🔴",
-    "pm25": 179,
-    "pm10": 95,
-    "o3": 18.7,
-    "no2": 19.2,
-    "so2": 4.1,
-    "co": 4.6,
+    "pm25": 189,
+    "pm10": 98,
+    "o3": 6.5,
+    "no2": 31.6,
+    "so2": 5.1,
+    "co": 6.4,
     "temp": 5,
-    "humidity": 65,
+    "humidity": 70,
     "wind": 0.5,
     "dominant": "pm25",
-    "station_time": "2026-12-30 13:00:00",
+    "station_time": "2026-12-30 21:00:00",
     "feed_source": "zhengzhou",
     "advice": {
       "summary": "中度污染，外出建议佩戴防护口罩，尽量转为室内活动",
@@ -275,8 +275,8 @@
     },
     {
       "date": "2026-12-30",
-      "aqi": 179,
-      "pm25": 179,
+      "aqi": 189,
+      "pm25": 189,
       "temp": 5
     }
   ],
@@ -669,6 +669,12 @@
       "t": "2026-12-30 13:57",
       "aqi": 179,
       "pm25": 179,
+      "temp": 5
+    },
+    {
+      "t": "2026-12-30 22:01",
+      "aqi": 189,
+      "pm25": 189,
       "temp": 5
     }
   ],

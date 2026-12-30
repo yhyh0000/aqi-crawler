@@ -2,33 +2,33 @@
   "city": "赣州",
   "en": "ganzhou",
   "region": "华东",
-  "update_time_bjt": "2026-12-30 13:57",
+  "update_time_bjt": "2026-12-30 22:01",
   "latest": {
     "city": "赣州",
     "en": "ganzhou",
     "region": "华东",
-    "aqi": 97,
-    "level": "良",
-    "level_key": "moderate",
-    "icon": "🟡",
-    "pm25": 97,
-    "pm10": 52,
-    "o3": 15.5,
-    "no2": 15.1,
-    "so2": 1.6,
-    "co": 9.1,
+    "aqi": 122,
+    "level": "轻度污染",
+    "level_key": "usg",
+    "icon": "🟠",
+    "pm25": 122,
+    "pm10": 64,
+    "o3": 4.1,
+    "no2": 20.6,
+    "so2": 3.1,
+    "co": 10,
     "temp": 18.6,
     "humidity": 89.3,
     "wind": 1,
     "dominant": "pm25",
-    "station_time": "2026-12-30 13:00:00",
+    "station_time": "2026-12-30 21:00:00",
     "feed_source": "ganzhou",
     "advice": {
-      "summary": "空气质量良好，大多数人群可正常户外运动",
-      "outdoor": "适宜运动",
-      "window": "可适当通风",
-      "mask": "一般无需",
-      "purifier": "敏感人群可选"
+      "summary": "轻度污染，儿童、老人及呼吸敏感人群应减少长时间户外剧烈运动",
+      "outdoor": "减少剧烈运动",
+      "window": "短时通风",
+      "mask": "敏感人群佩戴",
+      "purifier": "建议开启"
     }
   },
   "forecast_daily": [
@@ -113,8 +113,8 @@
     },
     {
       "date": "2026-12-30",
-      "aqi": 97,
-      "pm25": 97,
+      "aqi": 122,
+      "pm25": 122,
       "temp": 18.6
     }
   ],
@@ -159,6 +159,12 @@
       "t": "2026-12-30 13:57",
       "aqi": 97,
       "pm25": 97,
+      "temp": 18.6
+    },
+    {
+      "t": "2026-12-30 22:01",
+      "aqi": 122,
+      "pm25": 122,
       "temp": 18.6
     }
   ],
