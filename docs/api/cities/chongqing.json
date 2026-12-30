@@ -2,26 +2,26 @@
   "city": "重庆",
   "en": "chongqing",
   "region": "西南",
-  "update_time_bjt": "2026-12-30 22:01",
+  "update_time_bjt": "2026-12-31 07:53",
   "latest": {
     "city": "重庆",
     "en": "chongqing",
     "region": "西南",
-    "aqi": 158,
+    "aqi": 152,
     "level": "中度污染",
     "level_key": "unhealthy",
     "icon": "🔴",
-    "pm25": 158,
-    "pm10": 72,
-    "o3": 1.7,
-    "no2": 25.2,
-    "so2": 3.1,
-    "co": 6.4,
-    "temp": 9,
-    "humidity": 81,
-    "wind": 2.5,
+    "pm25": 152,
+    "pm10": 63,
+    "o3": 6.1,
+    "no2": 11.5,
+    "so2": 2.6,
+    "co": 5.5,
+    "temp": 7,
+    "humidity": 100,
+    "wind": 1.5,
     "dominant": "pm25",
-    "station_time": "2026-12-30 21:00:00",
+    "station_time": "2026-12-31 07:00:00",
     "feed_source": "chongqing",
     "advice": {
       "summary": "中度污染，外出建议佩戴防护口罩，尽量转为室内活动",
@@ -33,37 +33,24 @@
   },
   "forecast_daily": [
     {
-      "day": "2026-12-30",
-      "pm25": {
-        "avg": 179,
-        "min": 173,
-        "max": 185
-      },
-      "pm10": {
-        "avg": 77,
-        "min": 72,
-        "max": 83
-      }
-    },
-    {
       "day": "2026-12-31",
       "pm25": {
-        "avg": 148,
+        "avg": 142,
         "min": 138,
-        "max": 174
+        "max": 168
       },
       "pm10": {
-        "avg": 52,
+        "avg": 48,
         "min": 46,
-        "max": 73
+        "max": 67
       }
     },
     {
       "day": "2027-01-01",
       "pm25": {
-        "avg": 138,
+        "avg": 139,
         "min": 138,
-        "max": 138
+        "max": 156
       },
       "pm10": {
         "avg": 46,
@@ -74,20 +61,20 @@
     {
       "day": "2027-01-02",
       "pm25": {
-        "avg": 138,
+        "avg": 143,
         "min": 138,
-        "max": 138
+        "max": 157
       },
       "pm10": {
-        "avg": 46,
+        "avg": 49,
         "min": 46,
-        "max": 46
+        "max": 56
       }
     },
     {
       "day": "2027-01-03",
       "pm25": {
-        "avg": 148,
+        "avg": 149,
         "min": 138,
         "max": 159
       },
@@ -96,15 +83,22 @@
         "min": 46,
         "max": 58
       }
+    },
+    {
+      "day": "2027-01-04",
+      "pm25": {
+        "avg": 154,
+        "min": 138,
+        "max": 171
+      },
+      "pm10": {
+        "avg": 57,
+        "min": 46,
+        "max": 70
+      }
     }
   ],
   "daily_30d": [
-    {
-      "date": "2026-12-01",
-      "aqi": 165,
-      "pm25": 165,
-      "temp": 15
-    },
     {
       "date": "2026-12-02",
       "aqi": 174,
@@ -278,6 +272,12 @@
       "aqi": 158,
       "pm25": 158,
       "temp": 9
+    },
+    {
+      "date": "2026-12-31",
+      "aqi": 152,
+      "pm25": 152,
+      "temp": 7
     }
   ],
   "hourly_recent": [
@@ -676,6 +676,12 @@
       "aqi": 158,
       "pm25": 158,
       "temp": 9
+    },
+    {
+      "t": "2026-12-31 07:53",
+      "aqi": 152,
+      "pm25": 152,
+      "temp": 7
     }
   ],
   "badge_svg_url": "https://yhyh0000.github.io/aqi-crawler/badges/chongqing.svg"

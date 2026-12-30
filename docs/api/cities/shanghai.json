@@ -2,84 +2,71 @@
   "city": "上海",
   "en": "shanghai",
   "region": "华东",
-  "update_time_bjt": "2026-12-30 22:01",
+  "update_time_bjt": "2026-12-31 07:53",
   "latest": {
     "city": "上海",
     "en": "shanghai",
     "region": "华东",
-    "aqi": 112,
-    "level": "轻度污染",
-    "level_key": "usg",
-    "icon": "🟠",
-    "pm25": 112,
-    "pm10": 57,
-    "o3": 4.5,
-    "no2": 39.4,
-    "so2": 3.1,
-    "co": 9.1,
-    "temp": 10,
-    "humidity": 87,
-    "wind": 1.5,
+    "aqi": 159,
+    "level": "中度污染",
+    "level_key": "unhealthy",
+    "icon": "🔴",
+    "pm25": 159,
+    "pm10": 69,
+    "o3": 3.3,
+    "no2": 36.6,
+    "so2": 6.1,
+    "co": 13.6,
+    "temp": 9,
+    "humidity": 81,
+    "wind": 2.5,
     "dominant": "pm25",
-    "station_time": "2026-12-30 21:00:00",
+    "station_time": "2026-12-31 07:00:00",
     "feed_source": "shanghai",
     "advice": {
-      "summary": "轻度污染，儿童、老人及呼吸敏感人群应减少长时间户外剧烈运动",
-      "outdoor": "减少剧烈运动",
-      "window": "短时通风",
-      "mask": "敏感人群佩戴",
-      "purifier": "建议开启"
+      "summary": "中度污染，外出建议佩戴防护口罩，尽量转为室内活动",
+      "outdoor": "不建议户外",
+      "window": "尽量关闭",
+      "mask": "建议佩戴 KN95",
+      "purifier": "建议中高档"
     }
   },
   "forecast_daily": [
     {
-      "day": "2026-12-30",
+      "day": "2026-12-31",
       "pm25": {
-        "avg": 177,
+        "avg": 193,
         "min": 138,
         "max": 252
       },
       "pm10": {
-        "avg": 80,
-        "min": 46,
-        "max": 123
-      }
-    },
-    {
-      "day": "2026-12-31",
-      "pm25": {
-        "avg": 189,
-        "min": 89,
-        "max": 252
-      },
-      "pm10": {
-        "avg": 87,
-        "min": 46,
+        "avg": 85,
+        "min": 47,
         "max": 123
       }
     },
     {
       "day": "2027-01-01",
       "pm25": {
-        "avg": 122,
+        "avg": 114,
         "min": 68,
-        "max": 174
+        "max": 159
       },
       "pm10": {
-        "avg": 45,
+        "avg": 43,
         "min": 19,
-        "max": 73
+        "max": 58
       }
     },
     {
       "day": "2027-01-02",
       "pm25": {
-        "avg": 161,
-        "min": 125,
+        "avg": 165,
+        "min": 127,
         "max": 174
       },
       "pm10": {
-        "avg": 62,
+        "avg": 64,
         "min": 42,
         "max": 73
       }
@@ -87,24 +74,31 @@
     {
       "day": "2027-01-03",
       "pm25": {
-        "avg": 171,
+        "avg": 182,
         "min": 138,
-        "max": 230
+        "max": 252
       },
       "pm10": {
-        "avg": 70,
+        "avg": 77,
+        "min": 46,
+        "max": 123
+      }
+    },
+    {
+      "day": "2027-01-04",
+      "pm25": {
+        "avg": 185,
+        "min": 138,
+        "max": 252
+      },
+      "pm10": {
+        "avg": 77,
         "min": 46,
         "max": 112
       }
     }
   ],
   "daily_30d": [
-    {
-      "date": "2026-12-01",
-      "aqi": 152,
-      "pm25": 152,
-      "temp": 23.5
-    },
     {
       "date": "2026-12-02",
       "aqi": 53,
@@ -278,6 +272,12 @@
       "aqi": 112,
       "pm25": 112,
       "temp": 10
+    },
+    {
+      "date": "2026-12-31",
+      "aqi": 159,
+      "pm25": 159,
+      "temp": 9
     }
   ],
   "hourly_recent": [
@@ -676,6 +676,12 @@
       "aqi": 112,
       "pm25": 112,
       "temp": 10
+    },
+    {
+      "t": "2026-12-31 07:53",
+      "aqi": 159,
+      "pm25": 159,
+      "temp": 9
     }
   ],
   "badge_svg_url": "https://yhyh0000.github.io/aqi-crawler/badges/shanghai.svg"

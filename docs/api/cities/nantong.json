@@ -2,99 +2,99 @@
   "city": "南通",
   "en": "nantong",
   "region": "华东",
-  "update_time_bjt": "2026-12-30 22:01",
+  "update_time_bjt": "2026-12-31 07:53",
   "latest": {
     "city": "南通",
     "en": "nantong",
     "region": "华东",
-    "aqi": 85,
-    "level": "良",
-    "level_key": "moderate",
-    "icon": "🟡",
-    "pm25": 85,
-    "pm10": 54,
-    "o3": 5.3,
-    "no2": 26.1,
-    "so2": 3.1,
-    "co": 4.6,
-    "temp": 10,
-    "humidity": 87,
-    "wind": 1.5,
+    "aqi": 175,
+    "level": "中度污染",
+    "level_key": "unhealthy",
+    "icon": "🔴",
+    "pm25": 175,
+    "pm10": 89,
+    "o3": 0.5,
+    "no2": 28.4,
+    "so2": 4.6,
+    "co": 7.3,
+    "temp": 9,
+    "humidity": 81,
+    "wind": 2.5,
     "dominant": "pm25",
-    "station_time": "2026-12-30 21:00:00",
+    "station_time": "2026-12-31 07:00:00",
     "feed_source": "nantong",
     "advice": {
-      "summary": "空气质量良好，大多数人群可正常户外运动",
-      "outdoor": "适宜运动",
-      "window": "可适当通风",
-      "mask": "一般无需",
-      "purifier": "敏感人群可选"
+      "summary": "中度污染，外出建议佩戴防护口罩，尽量转为室内活动",
+      "outdoor": "不建议户外",
+      "window": "尽量关闭",
+      "mask": "建议佩戴 KN95",
+      "purifier": "建议中高档"
     }
   },
   "forecast_daily": [
     {
-      "day": "2026-12-30",
-      "pm25": {
-        "avg": 137,
-        "min": 77,
-        "max": 159
-      },
-      "pm10": {
-        "avg": 47,
-        "min": 20,
-        "max": 58
-      }
-    },
-    {
       "day": "2026-12-31",
       "pm25": {
-        "avg": 128,
-        "min": 69,
-        "max": 160
+        "avg": 154,
+        "min": 121,
+        "max": 174
       },
       "pm10": {
-        "avg": 53,
+        "avg": 60,
         "min": 46,
-        "max": 59
+        "max": 73
       }
     },
     {
       "day": "2027-01-01",
       "pm25": {
-        "avg": 55,
-        "min": 43,
-        "max": 69
+        "avg": 69,
+        "min": 42,
+        "max": 102
       },
       "pm10": {
-        "avg": 21,
-        "min": 10,
+        "avg": 22,
+        "min": 16,
         "max": 40
       }
     },
     {
       "day": "2027-01-02",
       "pm25": {
-        "avg": 109,
-        "min": 69,
+        "avg": 114,
+        "min": 82,
         "max": 138
       },
       "pm10": {
-        "avg": 36,
-        "min": 19,
+        "avg": 37,
+        "min": 25,
         "max": 46
       }
     },
     {
       "day": "2027-01-03",
       "pm25": {
-        "avg": 134,
-        "min": 89,
-        "max": 138
+        "avg": 138,
+        "min": 104,
+        "max": 159
       },
       "pm10": {
-        "avg": 45,
-        "min": 28,
-        "max": 46
+        "avg": 50,
+        "min": 34,
+        "max": 58
+      }
+    },
+    {
+      "day": "2027-01-04",
+      "pm25": {
+        "avg": 142,
+        "min": 89,
+        "max": 155
+      },
+      "pm10": {
+        "avg": 50,
+        "min": 34,
+        "max": 55
       }
     }
   ],
@@ -116,6 +116,12 @@
       "aqi": 85,
       "pm25": 85,
       "temp": 10
+    },
+    {
+      "date": "2026-12-31",
+      "aqi": 175,
+      "pm25": 175,
+      "temp": 9
     }
   ],
   "hourly_recent": [
@@ -166,6 +172,12 @@
       "aqi": 85,
       "pm25": 85,
       "temp": 10
+    },
+    {
+      "t": "2026-12-31 07:53",
+      "aqi": 175,
+      "pm25": 175,
+      "temp": 9
     }
   ],
   "badge_svg_url": "https://yhyh0000.github.io/aqi-crawler/badges/nantong.svg"

@@ -2,71 +2,58 @@
   "city": "太原",
   "en": "taiyuan",
   "region": "华北",
-  "update_time_bjt": "2026-12-30 22:01",
+  "update_time_bjt": "2026-12-31 07:53",
   "latest": {
     "city": "太原",
     "en": "taiyuan",
     "region": "华北",
-    "aqi": 114,
-    "level": "轻度污染",
-    "level_key": "usg",
-    "icon": "🟠",
-    "pm25": 114,
-    "pm10": 74,
-    "o3": 1.3,
-    "no2": 27.9,
-    "so2": 11.2,
-    "co": 11.8,
-    "temp": -1,
-    "humidity": 46,
-    "wind": 0.5,
+    "aqi": 95,
+    "level": "良",
+    "level_key": "moderate",
+    "icon": "🟡",
+    "pm25": 95,
+    "pm10": 63,
+    "o3": 13.5,
+    "no2": 14.7,
+    "so2": 6.6,
+    "co": 7.3,
+    "temp": -2,
+    "humidity": 50,
+    "wind": 5.6,
     "dominant": "pm25",
-    "station_time": "2026-12-30 21:00:00",
+    "station_time": "2026-12-31 07:00:00",
     "feed_source": "taiyuan",
     "advice": {
-      "summary": "轻度污染，儿童、老人及呼吸敏感人群应减少长时间户外剧烈运动",
-      "outdoor": "减少剧烈运动",
-      "window": "短时通风",
-      "mask": "敏感人群佩戴",
-      "purifier": "建议开启"
+      "summary": "空气质量良好，大多数人群可正常户外运动",
+      "outdoor": "适宜运动",
+      "window": "可适当通风",
+      "mask": "一般无需",
+      "purifier": "敏感人群可选"
     }
   },
   "forecast_daily": [
     {
-      "day": "2026-12-30",
-      "pm25": {
-        "avg": 99,
-        "min": 71,
-        "max": 138
-      },
-      "pm10": {
-        "avg": 36,
-        "min": 21,
-        "max": 46
-      }
-    },
-    {
       "day": "2026-12-31",
       "pm25": {
-        "avg": 29,
-        "min": 15,
-        "max": 70
+        "avg": 28,
+        "min": 13,
+        "max": 68
       },
       "pm10": {
-        "avg": 5,
+        "avg": 6,
         "min": 1,
-        "max": 20
+        "max": 19
       }
     },
     {
       "day": "2027-01-01",
       "pm25": {
-        "avg": 41,
+        "avg": 44,
         "min": 15,
         "max": 68
       },
       "pm10": {
-        "avg": 9,
+        "avg": 11,
         "min": 1,
         "max": 19
       }
@@ -75,36 +62,43 @@
       "day": "2027-01-02",
       "pm25": {
         "avg": 53,
-        "min": 23,
+        "min": 30,
         "max": 68
       },
       "pm10": {
-        "avg": 14,
-        "min": 7,
+        "avg": 15,
+        "min": 8,
         "max": 19
       }
     },
     {
       "day": "2027-01-03",
       "pm25": {
-        "avg": 63,
-        "min": 49,
+        "avg": 53,
+        "min": 32,
+        "max": 68
+      },
+      "pm10": {
+        "avg": 14,
+        "min": 8,
+        "max": 19
+      }
+    },
+    {
+      "day": "2027-01-04",
+      "pm25": {
+        "avg": 58,
+        "min": 15,
         "max": 71
       },
       "pm10": {
-        "avg": 19,
-        "min": 12,
+        "avg": 16,
+        "min": 1,
         "max": 21
       }
     }
   ],
   "daily_30d": [
-    {
-      "date": "2026-12-01",
-      "aqi": 112,
-      "pm25": 112,
-      "temp": 12
-    },
     {
       "date": "2026-12-02",
       "aqi": 183,
@@ -278,6 +272,12 @@
       "aqi": 114,
       "pm25": 114,
       "temp": -1
+    },
+    {
+      "date": "2026-12-31",
+      "aqi": 95,
+      "pm25": 95,
+      "temp": -2
     }
   ],
   "hourly_recent": [
@@ -676,6 +676,12 @@
       "aqi": 114,
       "pm25": 114,
       "temp": -1
+    },
+    {
+      "t": "2026-12-31 07:53",
+      "aqi": 95,
+      "pm25": 95,
+      "temp": -2
     }
   ],
   "badge_svg_url": "https://yhyh0000.github.io/aqi-crawler/badges/taiyuan.svg"

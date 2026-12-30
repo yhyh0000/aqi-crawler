@@ -2,58 +2,45 @@
   "city": "长春",
   "en": "changchun",
   "region": "东北",
-  "update_time_bjt": "2026-12-30 22:01",
+  "update_time_bjt": "2026-12-31 07:53",
   "latest": {
     "city": "长春",
     "en": "changchun",
     "region": "东北",
-    "aqi": 119,
-    "level": "轻度污染",
-    "level_key": "usg",
-    "icon": "🟠",
-    "pm25": 119,
-    "pm10": 58,
-    "o3": 14.7,
-    "no2": 13.8,
+    "aqi": 40,
+    "level": "优",
+    "level_key": "good",
+    "icon": "🟢",
+    "pm25": 38,
+    "pm10": 40,
+    "o3": 19.9,
+    "no2": 6.4,
     "so2": 5.1,
-    "co": 7.3,
-    "temp": -8,
-    "humidity": 67,
-    "wind": 2.5,
-    "dominant": "pm25",
-    "station_time": "2026-12-30 21:00:00",
+    "co": 3.7,
+    "temp": -13,
+    "humidity": 51,
+    "wind": 3.6,
+    "dominant": "pm10",
+    "station_time": "2026-12-31 07:00:00",
     "feed_source": "changchun",
     "advice": {
-      "summary": "轻度污染，儿童、老人及呼吸敏感人群应减少长时间户外剧烈运动",
-      "outdoor": "减少剧烈运动",
-      "window": "短时通风",
-      "mask": "敏感人群佩戴",
-      "purifier": "建议开启"
+      "summary": "空气清新，非常适宜各类户外活动与开窗通风",
+      "outdoor": "非常适宜",
+      "window": "建议开窗",
+      "mask": "无需佩戴",
+      "purifier": "无需开启"
     }
   },
   "forecast_daily": [
     {
-      "day": "2026-12-30",
-      "pm25": {
-        "avg": 83,
-        "min": 68,
-        "max": 89
-      },
-      "pm10": {
-        "avg": 26,
-        "min": 19,
-        "max": 28
-      }
-    },
-    {
       "day": "2026-12-31",
       "pm25": {
-        "avg": 22,
+        "avg": 24,
         "min": 1,
         "max": 82
       },
       "pm10": {
-        "avg": 4,
+        "avg": 5,
         "min": 1,
         "max": 25
       }
@@ -61,7 +48,7 @@
     {
       "day": "2027-01-01",
       "pm25": {
-        "avg": 54,
+        "avg": 56,
         "min": 21,
         "max": 68
       },
@@ -74,37 +61,44 @@
     {
       "day": "2027-01-02",
       "pm25": {
-        "avg": 66,
-        "min": 21,
-        "max": 83
+        "avg": 65,
+        "min": 28,
+        "max": 68
       },
       "pm10": {
         "avg": 18,
-        "min": 1,
-        "max": 26
+        "min": 6,
+        "max": 19
       }
     },
     {
       "day": "2027-01-03",
       "pm25": {
-        "avg": 72,
-        "min": 68,
+        "avg": 81,
+        "min": 42,
         "max": 89
       },
       "pm10": {
-        "avg": 21,
-        "min": 19,
+        "avg": 25,
+        "min": 10,
         "max": 28
+      }
+    },
+    {
+      "day": "2027-01-04",
+      "pm25": {
+        "avg": 106,
+        "min": 68,
+        "max": 138
+      },
+      "pm10": {
+        "avg": 34,
+        "min": 19,
+        "max": 46
       }
     }
   ],
   "daily_30d": [
-    {
-      "date": "2026-12-01",
-      "aqi": 30,
-      "pm25": 30,
-      "temp": 0
-    },
     {
       "date": "2026-12-02",
       "aqi": 107,
@@ -278,6 +272,12 @@
       "aqi": 119,
       "pm25": 119,
       "temp": -8
+    },
+    {
+      "date": "2026-12-31",
+      "aqi": 40,
+      "pm25": 38,
+      "temp": -13
     }
   ],
   "hourly_recent": [
@@ -676,6 +676,12 @@
       "aqi": 119,
       "pm25": 119,
       "temp": -8
+    },
+    {
+      "t": "2026-12-31 07:53",
+      "aqi": 40,
+      "pm25": 38,
+      "temp": -13
     }
   ],
   "badge_svg_url": "https://yhyh0000.github.io/aqi-crawler/badges/changchun.svg"

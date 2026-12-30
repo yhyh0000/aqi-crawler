@@ -2,59 +2,46 @@
   "city": "洛阳",
   "en": "luoyang",
   "region": "华中",
-  "update_time_bjt": "2026-12-30 22:01",
+  "update_time_bjt": "2026-12-31 07:53",
   "latest": {
     "city": "洛阳",
     "en": "luoyang",
     "region": "华中",
-    "aqi": 167,
-    "level": "中度污染",
-    "level_key": "unhealthy",
-    "icon": "🔴",
-    "pm25": 167,
-    "pm10": 89,
-    "o3": 23.6,
-    "no2": 13.3,
-    "so2": 9.2,
-    "co": 9.1,
-    "temp": 8.8,
-    "humidity": 45.5,
-    "wind": 6,
+    "aqi": 109,
+    "level": "轻度污染",
+    "level_key": "usg",
+    "icon": "🟠",
+    "pm25": 109,
+    "pm10": 68,
+    "o3": 22.4,
+    "no2": 10.6,
+    "so2": 8.2,
+    "co": 7.3,
+    "temp": 16.6,
+    "humidity": 46,
+    "wind": 1.5,
     "dominant": "pm25",
-    "station_time": "2026-12-30 21:00:00",
+    "station_time": "2026-12-31 07:00:00",
     "feed_source": "luoyang",
     "advice": {
-      "summary": "中度污染，外出建议佩戴防护口罩，尽量转为室内活动",
-      "outdoor": "不建议户外",
-      "window": "尽量关闭",
-      "mask": "建议佩戴 KN95",
-      "purifier": "建议中高档"
+      "summary": "轻度污染，儿童、老人及呼吸敏感人群应减少长时间户外剧烈运动",
+      "outdoor": "减少剧烈运动",
+      "window": "短时通风",
+      "mask": "敏感人群佩戴",
+      "purifier": "建议开启"
     }
   },
   "forecast_daily": [
     {
-      "day": "2026-12-30",
-      "pm25": {
-        "avg": 147,
-        "min": 138,
-        "max": 159
-      },
-      "pm10": {
-        "avg": 51,
-        "min": 46,
-        "max": 58
-      }
-    },
-    {
       "day": "2026-12-31",
       "pm25": {
-        "avg": 95,
-        "min": 70,
+        "avg": 85,
+        "min": 68,
         "max": 138
       },
       "pm10": {
-        "avg": 30,
-        "min": 20,
+        "avg": 27,
+        "min": 19,
         "max": 46
       }
     },
@@ -62,38 +49,51 @@
       "day": "2027-01-01",
       "pm25": {
         "avg": 53,
-        "min": 30,
-        "max": 76
+        "min": 25,
+        "max": 87
       },
       "pm10": {
         "avg": 14,
-        "min": 7,
-        "max": 23
+        "min": 4,
+        "max": 27
       }
     },
     {
       "day": "2027-01-02",
       "pm25": {
-        "avg": 60,
-        "min": 37,
+        "avg": 51,
+        "min": 35,
         "max": 68
       },
       "pm10": {
-        "avg": 17,
-        "min": 10,
+        "avg": 14,
+        "min": 9,
         "max": 19
       }
     },
     {
       "day": "2027-01-03",
       "pm25": {
-        "avg": 79,
+        "avg": 72,
         "min": 68,
-        "max": 87
+        "max": 85
       },
       "pm10": {
-        "avg": 24,
+        "avg": 21,
         "min": 19,
+        "max": 26
+      }
+    },
+    {
+      "day": "2027-01-04",
+      "pm25": {
+        "avg": 74,
+        "min": 56,
+        "max": 85
+      },
+      "pm10": {
+        "avg": 22,
+        "min": 18,
         "max": 26
       }
     }
@@ -116,6 +116,12 @@
       "aqi": 167,
       "pm25": 167,
       "temp": 8.8
+    },
+    {
+      "date": "2026-12-31",
+      "aqi": 109,
+      "pm25": 109,
+      "temp": 16.6
     }
   ],
   "hourly_recent": [
@@ -166,6 +172,12 @@
       "aqi": 167,
       "pm25": 167,
       "temp": 8.8
+    },
+    {
+      "t": "2026-12-31 07:53",
+      "aqi": 109,
+      "pm25": 109,
+      "temp": 16.6
     }
   ],
   "badge_svg_url": "https://yhyh0000.github.io/aqi-crawler/badges/luoyang.svg"

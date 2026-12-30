@@ -2,58 +2,45 @@
   "city": "天津",
   "en": "tianjin",
   "region": "华北",
-  "update_time_bjt": "2026-12-30 22:01",
+  "update_time_bjt": "2026-12-31 07:53",
   "latest": {
     "city": "天津",
     "en": "tianjin",
     "region": "华北",
-    "aqi": 190,
-    "level": "中度污染",
-    "level_key": "unhealthy",
-    "icon": "🔴",
-    "pm25": 190,
-    "pm10": 102,
-    "o3": 0.9,
-    "no2": 40.3,
-    "so2": 4.6,
-    "co": 9.1,
-    "temp": -0.5,
-    "humidity": 69,
-    "wind": 1,
-    "dominant": "pm25",
-    "station_time": "2026-12-30 21:00:00",
+    "aqi": 27,
+    "level": "优",
+    "level_key": "good",
+    "icon": "🟢",
+    "pm25": 21,
+    "pm10": 22,
+    "o3": 27.3,
+    "no2": 4.2,
+    "so2": 2.1,
+    "co": 1,
+    "temp": 1,
+    "humidity": 29,
+    "wind": 11.8,
+    "dominant": "o3",
+    "station_time": "2026-12-31 07:00:00",
     "feed_source": "tianjin",
     "advice": {
-      "summary": "中度污染，外出建议佩戴防护口罩，尽量转为室内活动",
-      "outdoor": "不建议户外",
-      "window": "尽量关闭",
-      "mask": "建议佩戴 KN95",
-      "purifier": "建议中高档"
+      "summary": "空气清新，非常适宜各类户外活动与开窗通风",
+      "outdoor": "非常适宜",
+      "window": "建议开窗",
+      "mask": "无需佩戴",
+      "purifier": "无需开启"
     }
   },
   "forecast_daily": [
     {
-      "day": "2026-12-30",
-      "pm25": {
-        "avg": 161,
-        "min": 138,
-        "max": 174
-      },
-      "pm10": {
-        "avg": 61,
-        "min": 46,
-        "max": 73
-      }
-    },
-    {
       "day": "2026-12-31",
       "pm25": {
         "avg": 58,
-        "min": 21,
+        "min": 15,
         "max": 170
       },
       "pm10": {
-        "avg": 17,
+        "avg": 16,
         "min": 1,
         "max": 68
       }
@@ -61,20 +48,20 @@
     {
       "day": "2027-01-01",
       "pm25": {
-        "avg": 69,
+        "avg": 71,
         "min": 68,
-        "max": 89
+        "max": 83
       },
       "pm10": {
-        "avg": 19,
+        "avg": 21,
         "min": 19,
-        "max": 28
+        "max": 26
       }
     },
     {
       "day": "2027-01-02",
       "pm25": {
-        "avg": 106,
+        "avg": 108,
         "min": 68,
         "max": 138
       },
@@ -87,24 +74,31 @@
     {
       "day": "2027-01-03",
       "pm25": {
-        "avg": 133,
-        "min": 83,
-        "max": 156
+        "avg": 139,
+        "min": 89,
+        "max": 152
       },
       "pm10": {
-        "avg": 46,
-        "min": 26,
-        "max": 56
+        "avg": 47,
+        "min": 28,
+        "max": 52
+      }
+    },
+    {
+      "day": "2027-01-04",
+      "pm25": {
+        "avg": 119,
+        "min": 68,
+        "max": 138
+      },
+      "pm10": {
+        "avg": 40,
+        "min": 19,
+        "max": 46
       }
     }
   ],
   "daily_30d": [
-    {
-      "date": "2026-12-01",
-      "aqi": 42,
-      "pm25": 42,
-      "temp": 10
-    },
     {
       "date": "2026-12-02",
       "aqi": 104,
@@ -278,6 +272,12 @@
       "aqi": 190,
       "pm25": 190,
       "temp": -0.5
+    },
+    {
+      "date": "2026-12-31",
+      "aqi": 27,
+      "pm25": 21,
+      "temp": 1
     }
   ],
   "hourly_recent": [
@@ -676,6 +676,12 @@
       "aqi": 190,
       "pm25": 190,
       "temp": -0.5
+    },
+    {
+      "t": "2026-12-31 07:53",
+      "aqi": 27,
+      "pm25": 21,
+      "temp": 1
     }
   ],
   "badge_svg_url": "https://yhyh0000.github.io/aqi-crawler/badges/tianjin.svg"

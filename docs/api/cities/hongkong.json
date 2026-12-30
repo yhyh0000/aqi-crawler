@@ -2,26 +2,26 @@
   "city": "香港",
   "en": "hongkong",
   "region": "港澳台",
-  "update_time_bjt": "2026-12-30 22:01",
+  "update_time_bjt": "2026-12-31 07:53",
   "latest": {
     "city": "香港",
     "en": "hongkong",
     "region": "港澳台",
-    "aqi": 81,
+    "aqi": 57,
     "level": "良",
     "level_key": "moderate",
     "icon": "🟡",
-    "pm25": 81,
-    "pm10": 44,
-    "o3": 10,
-    "no2": 44.2,
-    "so2": 3.1,
-    "co": 5.9,
-    "temp": 20.5,
-    "humidity": 83,
-    "wind": 10,
+    "pm25": 57,
+    "pm10": 23,
+    "o3": 17.1,
+    "no2": 25.1,
+    "so2": 2.6,
+    "co": 3.2,
+    "temp": 20,
+    "humidity": 82,
+    "wind": 8,
     "dominant": "pm25",
-    "station_time": "2026-12-30 21:00:00",
+    "station_time": "2026-12-31 07:00:00",
     "feed_source": "hongkong",
     "advice": {
       "summary": "空气质量良好，大多数人群可正常户外运动",
@@ -33,78 +33,72 @@
   },
   "forecast_daily": [
     {
-      "day": "2026-12-30",
-      "pm25": {
-        "avg": 87,
-        "min": 68,
-        "max": 109
-      },
-      "pm10": {
-        "avg": 44,
-        "min": 38,
-        "max": 46
-      }
-    },
-    {
       "day": "2026-12-31",
       "pm25": {
-        "avg": 96,
-        "min": 48,
-        "max": 155
+        "avg": 97,
+        "min": 35,
+        "max": 185
       },
       "pm10": {
-        "avg": 36,
+        "avg": 34,
         "min": 19,
-        "max": 58
+        "max": 57
       }
     },
     {
       "day": "2027-01-01",
       "pm25": {
-        "avg": 146,
+        "avg": 148,
         "min": 138,
         "max": 159
       },
       "pm10": {
-        "avg": 62,
-        "min": 55,
+        "avg": 66,
+        "min": 58,
         "max": 73
       }
     },
     {
       "day": "2027-01-02",
       "pm25": {
-        "avg": 120,
+        "avg": 126,
         "min": 89,
-        "max": 156
+        "max": 153
       },
       "pm10": {
-        "avg": 50,
-        "min": 41,
-        "max": 69
+        "avg": 53,
+        "min": 46,
+        "max": 65
       }
     },
     {
       "day": "2027-01-03",
       "pm25": {
-        "avg": 99,
+        "avg": 95,
         "min": 83,
-        "max": 114
+        "max": 120
       },
       "pm10": {
         "avg": 42,
         "min": 28,
         "max": 46
       }
+    },
+    {
+      "day": "2027-01-04",
+      "pm25": {
+        "avg": 112,
+        "min": 89,
+        "max": 120
+      },
+      "pm10": {
+        "avg": 46,
+        "min": 46,
+        "max": 46
+      }
     }
   ],
   "daily_30d": [
-    {
-      "date": "2026-12-01",
-      "aqi": 86,
-      "pm25": 86,
-      "temp": 25.5
-    },
     {
       "date": "2026-12-02",
       "aqi": 76,
@@ -278,6 +272,12 @@
       "aqi": 81,
       "pm25": 81,
       "temp": 20.5
+    },
+    {
+      "date": "2026-12-31",
+      "aqi": 57,
+      "pm25": 57,
+      "temp": 20
     }
   ],
   "hourly_recent": [
@@ -676,6 +676,12 @@
       "aqi": 81,
       "pm25": 81,
       "temp": 20.5
+    },
+    {
+      "t": "2026-12-31 07:53",
+      "aqi": 57,
+      "pm25": 57,
+      "temp": 20
     }
   ],
   "badge_svg_url": "https://yhyh0000.github.io/aqi-crawler/badges/hongkong.svg"

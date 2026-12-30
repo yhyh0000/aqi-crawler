@@ -2,26 +2,26 @@
   "city": "厦门",
   "en": "xiamen",
   "region": "华东",
-  "update_time_bjt": "2026-12-30 22:01",
+  "update_time_bjt": "2026-12-31 07:53",
   "latest": {
     "city": "厦门",
     "en": "xiamen",
     "region": "华东",
-    "aqi": 57,
+    "aqi": 97,
     "level": "良",
     "level_key": "moderate",
     "icon": "🟡",
-    "pm25": 57,
-    "pm10": 19,
-    "o3": 27.3,
-    "no2": 12.4,
-    "so2": 1.1,
+    "pm25": 97,
+    "pm10": 48,
+    "o3": 0.9,
+    "no2": 26.6,
+    "so2": 2.1,
     "co": 3.7,
-    "temp": 17,
-    "humidity": 82,
-    "wind": 2.5,
+    "temp": 16,
+    "humidity": 93,
+    "wind": 0.5,
     "dominant": "pm25",
-    "station_time": "2026-12-30 21:00:00",
+    "station_time": "2026-12-31 07:00:00",
     "feed_source": "xiamen",
     "advice": {
       "summary": "空气质量良好，大多数人群可正常户外运动",
@@ -33,78 +33,72 @@
   },
   "forecast_daily": [
     {
-      "day": "2026-12-30",
-      "pm25": {
-        "avg": 82,
-        "min": 68,
-        "max": 95
-      },
-      "pm10": {
-        "avg": 39,
-        "min": 28,
-        "max": 52
-      }
-    },
-    {
       "day": "2026-12-31",
       "pm25": {
-        "avg": 147,
-        "min": 96,
-        "max": 157
+        "avg": 145,
+        "min": 109,
+        "max": 159
       },
       "pm10": {
         "avg": 53,
-        "min": 40,
+        "min": 42,
         "max": 58
       }
     },
     {
       "day": "2027-01-01",
       "pm25": {
-        "avg": 133,
-        "min": 103,
-        "max": 155
+        "avg": 141,
+        "min": 129,
+        "max": 159
       },
       "pm10": {
-        "avg": 56,
-        "min": 46,
-        "max": 61
+        "avg": 59,
+        "min": 52,
+        "max": 83
       }
     },
     {
       "day": "2027-01-02",
       "pm25": {
-        "avg": 97,
-        "min": 68,
-        "max": 119
+        "avg": 104,
+        "min": 72,
+        "max": 138
       },
       "pm10": {
-        "avg": 40,
-        "min": 28,
-        "max": 46
+        "avg": 42,
+        "min": 35,
+        "max": 51
       }
     },
     {
       "day": "2027-01-03",
       "pm25": {
-        "avg": 72,
+        "avg": 73,
         "min": 68,
+        "max": 81
+      },
+      "pm10": {
+        "avg": 33,
+        "min": 26,
+        "max": 35
+      }
+    },
+    {
+      "day": "2027-01-04",
+      "pm25": {
+        "avg": 89,
+        "min": 83,
         "max": 89
       },
       "pm10": {
-        "avg": 30,
-        "min": 26,
-        "max": 35
+        "avg": 36,
+        "min": 28,
+        "max": 41
       }
     }
   ],
   "daily_30d": [
-    {
-      "date": "2026-12-01",
-      "aqi": 95,
-      "pm25": 95,
-      "temp": 24
-    },
     {
       "date": "2026-12-02",
       "aqi": 85,
@@ -278,6 +272,12 @@
       "aqi": 57,
       "pm25": 57,
       "temp": 17
+    },
+    {
+      "date": "2026-12-31",
+      "aqi": 97,
+      "pm25": 97,
+      "temp": 16
     }
   ],
   "hourly_recent": [
@@ -676,6 +676,12 @@
       "aqi": 57,
       "pm25": 57,
       "temp": 17
+    },
+    {
+      "t": "2026-12-31 07:53",
+      "aqi": 97,
+      "pm25": 97,
+      "temp": 16
     }
   ],
   "badge_svg_url": "https://yhyh0000.github.io/aqi-crawler/badges/xiamen.svg"
