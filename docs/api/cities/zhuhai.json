@@ -2,58 +2,45 @@
   "city": "珠海",
   "en": "zhuhai",
   "region": "华南",
-  "update_time_bjt": "2026-12-31 20:06",
+  "update_time_bjt": "2027-01-01 04:51",
   "latest": {
     "city": "珠海",
     "en": "zhuhai",
     "region": "华南",
-    "aqi": 169,
-    "level": "中度污染",
-    "level_key": "unhealthy",
-    "icon": "🔴",
-    "pm25": 169,
-    "pm10": 75,
-    "o3": 53.9,
-    "no2": 30.2,
-    "so2": 5.6,
-    "co": 9.1,
-    "temp": 21,
-    "humidity": 88,
-    "wind": 1.5,
+    "aqi": 68,
+    "level": "良",
+    "level_key": "moderate",
+    "icon": "🟡",
+    "pm25": 68,
+    "pm10": 36,
+    "o3": 25.2,
+    "no2": 9.2,
+    "so2": 5.1,
+    "co": 5.5,
+    "temp": 17,
+    "humidity": 67,
+    "wind": 11.3,
     "dominant": "pm25",
-    "station_time": "2026-12-31 19:00:00",
+    "station_time": "2027-01-01 04:00:00",
     "feed_source": "zhuhai",
     "advice": {
-      "summary": "中度污染，外出建议佩戴防护口罩，尽量转为室内活动",
-      "outdoor": "不建议户外",
-      "window": "尽量关闭",
-      "mask": "建议佩戴 KN95",
-      "purifier": "建议中高档"
+      "summary": "空气质量良好，大多数人群可正常户外运动",
+      "outdoor": "适宜运动",
+      "window": "可适当通风",
+      "mask": "一般无需",
+      "purifier": "敏感人群可选"
     }
   },
   "forecast_daily": [
     {
-      "day": "2026-12-31",
-      "pm25": {
-        "avg": 147,
-        "min": 90,
-        "max": 194
-      },
-      "pm10": {
-        "avg": 72,
-        "min": 40,
-        "max": 109
-      }
-    },
-    {
       "day": "2027-01-01",
       "pm25": {
-        "avg": 148,
+        "avg": 144,
         "min": 138,
         "max": 159
       },
       "pm10": {
-        "avg": 61,
+        "avg": 55,
         "min": 50,
         "max": 64
       }
@@ -61,38 +48,51 @@
     {
       "day": "2027-01-02",
       "pm25": {
-        "avg": 136,
-        "min": 116,
-        "max": 153
+        "avg": 126,
+        "min": 89,
+        "max": 155
       },
       "pm10": {
-        "avg": 52,
-        "min": 46,
-        "max": 60
+        "avg": 48,
+        "min": 32,
+        "max": 61
       }
     },
     {
       "day": "2027-01-03",
       "pm25": {
-        "avg": 125,
+        "avg": 113,
         "min": 89,
         "max": 138
       },
       "pm10": {
-        "avg": 46,
-        "min": 39,
-        "max": 46
+        "avg": 43,
+        "min": 32,
+        "max": 50
       }
     },
     {
       "day": "2027-01-04",
       "pm25": {
-        "avg": 138,
-        "min": 138,
-        "max": 148
+        "avg": 135,
+        "min": 107,
+        "max": 138
       },
       "pm10": {
         "avg": 47,
+        "min": 46,
+        "max": 50
+      }
+    },
+    {
+      "day": "2027-01-05",
+      "pm25": {
+        "avg": 124,
+        "min": 116,
+        "max": 138
+      },
+      "pm10": {
+        "avg": 46,
         "min": 46,
         "max": 50
       }
@@ -122,6 +122,12 @@
       "aqi": 169,
       "pm25": 169,
       "temp": 21
+    },
+    {
+      "date": "2027-01-01",
+      "aqi": 68,
+      "pm25": 68,
+      "temp": 17
     }
   ],
   "hourly_recent": [
@@ -190,6 +196,12 @@
       "aqi": 169,
       "pm25": 169,
       "temp": 21
+    },
+    {
+      "t": "2027-01-01 04:51",
+      "aqi": 68,
+      "pm25": 68,
+      "temp": 17
     }
   ],
   "badge_svg_url": "https://yhyh0000.github.io/aqi-crawler/badges/zhuhai.svg"

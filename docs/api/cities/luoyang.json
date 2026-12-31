@@ -2,26 +2,26 @@
   "city": "洛阳",
   "en": "luoyang",
   "region": "华中",
-  "update_time_bjt": "2026-12-31 20:06",
+  "update_time_bjt": "2027-01-01 04:51",
   "latest": {
     "city": "洛阳",
     "en": "luoyang",
     "region": "华中",
-    "aqi": 95,
+    "aqi": 74,
     "level": "良",
     "level_key": "moderate",
     "icon": "🟡",
-    "pm25": 95,
-    "pm10": 56,
-    "o3": 28.9,
-    "no2": 9.2,
-    "so2": 7.1,
-    "co": 5.5,
-    "temp": 10.5,
-    "humidity": 66,
-    "wind": 5.6,
+    "pm25": 74,
+    "pm10": 67,
+    "o3": 15.9,
+    "no2": 10.1,
+    "so2": 4.6,
+    "co": 2.8,
+    "temp": 19.4,
+    "humidity": 39,
+    "wind": 2,
     "dominant": "pm25",
-    "station_time": "2026-12-31 19:00:00",
+    "station_time": "2027-01-01 04:00:00",
     "feed_source": "luoyang",
     "advice": {
       "summary": "空气质量良好，大多数人群可正常户外运动",
@@ -33,40 +33,27 @@
   },
   "forecast_daily": [
     {
-      "day": "2026-12-31",
-      "pm25": {
-        "avg": 85,
-        "min": 68,
-        "max": 138
-      },
-      "pm10": {
-        "avg": 27,
-        "min": 19,
-        "max": 46
-      }
-    },
-    {
       "day": "2027-01-01",
       "pm25": {
-        "avg": 53,
-        "min": 25,
-        "max": 87
+        "avg": 59,
+        "min": 28,
+        "max": 89
       },
       "pm10": {
-        "avg": 14,
-        "min": 4,
-        "max": 27
+        "avg": 17,
+        "min": 6,
+        "max": 28
       }
     },
     {
       "day": "2027-01-02",
       "pm25": {
-        "avg": 51,
-        "min": 35,
+        "avg": 62,
+        "min": 30,
         "max": 68
       },
       "pm10": {
-        "avg": 14,
+        "avg": 17,
         "min": 9,
         "max": 19
       }
@@ -74,27 +61,40 @@
     {
       "day": "2027-01-03",
       "pm25": {
-        "avg": 72,
+        "avg": 68,
         "min": 68,
-        "max": 85
+        "max": 68
       },
       "pm10": {
-        "avg": 21,
+        "avg": 19,
         "min": 19,
-        "max": 26
+        "max": 19
       }
     },
     {
       "day": "2027-01-04",
       "pm25": {
+        "avg": 61,
+        "min": 30,
+        "max": 68
+      },
+      "pm10": {
+        "avg": 17,
+        "min": 7,
+        "max": 19
+      }
+    },
+    {
+      "day": "2027-01-05",
+      "pm25": {
         "avg": 74,
         "min": 56,
-        "max": 85
+        "max": 87
       },
       "pm10": {
         "avg": 22,
-        "min": 18,
-        "max": 26
+        "min": 15,
+        "max": 27
       }
     }
   ],
@@ -122,6 +122,12 @@
       "aqi": 95,
       "pm25": 95,
       "temp": 10.5
+    },
+    {
+      "date": "2027-01-01",
+      "aqi": 74,
+      "pm25": 74,
+      "temp": 19.4
     }
   ],
   "hourly_recent": [
@@ -190,6 +196,12 @@
       "aqi": 95,
       "pm25": 95,
       "temp": 10.5
+    },
+    {
+      "t": "2027-01-01 04:51",
+      "aqi": 74,
+      "pm25": 74,
+      "temp": 19.4
     }
   ],
   "badge_svg_url": "https://yhyh0000.github.io/aqi-crawler/badges/luoyang.svg"

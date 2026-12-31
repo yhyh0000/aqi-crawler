@@ -2,73 +2,60 @@
   "city": "泉州",
   "en": "quanzhou",
   "region": "华东",
-  "update_time_bjt": "2026-12-31 20:06",
+  "update_time_bjt": "2027-01-01 04:51",
   "latest": {
     "city": "泉州",
     "en": "quanzhou",
     "region": "华东",
-    "aqi": 147,
-    "level": "轻度污染",
-    "level_key": "usg",
-    "icon": "🟠",
-    "pm25": 147,
-    "pm10": 60,
-    "o3": 28.5,
-    "no2": 30.7,
-    "so2": 3.1,
-    "co": 10,
-    "temp": 18,
-    "humidity": 88,
-    "wind": 1.5,
+    "aqi": 59,
+    "level": "良",
+    "level_key": "moderate",
+    "icon": "🟡",
+    "pm25": 59,
+    "pm10": 22,
+    "o3": 15.1,
+    "no2": 9.6,
+    "so2": 3.6,
+    "co": 7.3,
+    "temp": 17,
+    "humidity": 63,
+    "wind": 4.6,
     "dominant": "pm25",
-    "station_time": "2026-12-31 19:00:00",
+    "station_time": "2027-01-01 04:00:00",
     "feed_source": "quanzhou",
     "advice": {
-      "summary": "轻度污染，儿童、老人及呼吸敏感人群应减少长时间户外剧烈运动",
-      "outdoor": "减少剧烈运动",
-      "window": "短时通风",
-      "mask": "敏感人群佩戴",
-      "purifier": "建议开启"
+      "summary": "空气质量良好，大多数人群可正常户外运动",
+      "outdoor": "适宜运动",
+      "window": "可适当通风",
+      "mask": "一般无需",
+      "purifier": "敏感人群可选"
     }
   },
   "forecast_daily": [
     {
-      "day": "2026-12-31",
-      "pm25": {
-        "avg": 136,
-        "min": 104,
-        "max": 157
-      },
-      "pm10": {
-        "avg": 48,
-        "min": 34,
-        "max": 56
-      }
-    },
-    {
       "day": "2027-01-01",
       "pm25": {
-        "avg": 131,
+        "avg": 119,
         "min": 89,
-        "max": 159
+        "max": 138
       },
       "pm10": {
-        "avg": 49,
-        "min": 43,
+        "avg": 43,
+        "min": 28,
         "max": 58
       }
     },
     {
       "day": "2027-01-02",
       "pm25": {
-        "avg": 107,
+        "avg": 85,
         "min": 68,
-        "max": 138
+        "max": 89
       },
       "pm10": {
-        "avg": 36,
-        "min": 21,
-        "max": 46
+        "avg": 28,
+        "min": 27,
+        "max": 28
       }
     },
     {
@@ -79,22 +66,35 @@
         "max": 68
       },
       "pm10": {
-        "avg": 22,
+        "avg": 23,
         "min": 19,
-        "max": 27
+        "max": 28
       }
     },
     {
       "day": "2027-01-04",
       "pm25": {
-        "avg": 86,
-        "min": 72,
-        "max": 89
+        "avg": 91,
+        "min": 73,
+        "max": 97
       },
       "pm10": {
-        "avg": 28,
-        "min": 27,
-        "max": 28
+        "avg": 35,
+        "min": 28,
+        "max": 43
+      }
+    },
+    {
+      "day": "2027-01-05",
+      "pm25": {
+        "avg": 112,
+        "min": 89,
+        "max": 157
+      },
+      "pm10": {
+        "avg": 38,
+        "min": 28,
+        "max": 58
       }
     }
   ],
@@ -122,6 +122,12 @@
       "aqi": 147,
       "pm25": 147,
       "temp": 18
+    },
+    {
+      "date": "2027-01-01",
+      "aqi": 59,
+      "pm25": 59,
+      "temp": 17
     }
   ],
   "hourly_recent": [
@@ -190,6 +196,12 @@
       "aqi": 147,
       "pm25": 147,
       "temp": 18
+    },
+    {
+      "t": "2027-01-01 04:51",
+      "aqi": 59,
+      "pm25": 59,
+      "temp": 17
     }
   ],
   "badge_svg_url": "https://yhyh0000.github.io/aqi-crawler/badges/quanzhou.svg"

@@ -2,26 +2,26 @@
   "city": "喀什",
   "en": "kashi",
   "region": "西北",
-  "update_time_bjt": "2026-12-31 20:06",
+  "update_time_bjt": "2027-01-01 04:51",
   "latest": {
     "city": "喀什",
     "en": "kashi",
     "region": "西北",
-    "aqi": 134,
+    "aqi": 149,
     "level": "轻度污染",
     "level_key": "usg",
     "icon": "🟠",
-    "pm25": 134,
-    "pm10": 54,
-    "o3": 24.8,
-    "no2": 7.4,
-    "so2": 2.6,
-    "co": 7.3,
-    "temp": -7,
-    "humidity": 79,
-    "wind": 1.5,
+    "pm25": 149,
+    "pm10": 55,
+    "o3": 19.1,
+    "no2": 10.1,
+    "so2": 1.6,
+    "co": 9.1,
+    "temp": -10,
+    "humidity": 78,
+    "wind": 3.6,
     "dominant": "pm25",
-    "station_time": "2026-12-31 19:00:00",
+    "station_time": "2027-01-01 04:00:00",
     "feed_source": "kashi",
     "advice": {
       "summary": "轻度污染，儿童、老人及呼吸敏感人群应减少长时间户外剧烈运动",
@@ -33,27 +33,14 @@
   },
   "forecast_daily": [
     {
-      "day": "2026-12-31",
-      "pm25": {
-        "avg": 42,
-        "min": 38,
-        "max": 53
-      },
-      "pm10": {
-        "avg": 13,
-        "min": 10,
-        "max": 16
-      }
-    },
-    {
       "day": "2027-01-01",
       "pm25": {
         "avg": 42,
-        "min": 42,
+        "min": 36,
         "max": 42
       },
       "pm10": {
-        "avg": 11,
+        "avg": 10,
         "min": 10,
         "max": 16
       }
@@ -61,39 +48,52 @@
     {
       "day": "2027-01-02",
       "pm25": {
-        "avg": 34,
-        "min": 27,
-        "max": 42
+        "avg": 27,
+        "min": 21,
+        "max": 38
       },
       "pm10": {
-        "avg": 9,
-        "min": 7,
-        "max": 13
+        "avg": 7,
+        "min": 1,
+        "max": 10
       }
     },
     {
       "day": "2027-01-03",
       "pm25": {
-        "avg": 22,
+        "avg": 23,
         "min": 21,
-        "max": 26
+        "max": 30
       },
       "pm10": {
-        "avg": 5,
+        "avg": 4,
         "min": 1,
-        "max": 7
+        "max": 9
       }
     },
     {
       "day": "2027-01-04",
       "pm25": {
-        "avg": 47,
-        "min": 25,
+        "avg": 44,
+        "min": 34,
+        "max": 53
+      },
+      "pm10": {
+        "avg": 17,
+        "min": 10,
+        "max": 19
+      }
+    },
+    {
+      "day": "2027-01-05",
+      "pm25": {
+        "avg": 57,
+        "min": 42,
         "max": 68
       },
       "pm10": {
         "avg": 16,
-        "min": 8,
+        "min": 10,
         "max": 19
       }
     }
@@ -122,6 +122,12 @@
       "aqi": 134,
       "pm25": 134,
       "temp": -7
+    },
+    {
+      "date": "2027-01-01",
+      "aqi": 149,
+      "pm25": 149,
+      "temp": -10
     }
   ],
   "hourly_recent": [
@@ -190,6 +196,12 @@
       "aqi": 134,
       "pm25": 134,
       "temp": -7
+    },
+    {
+      "t": "2027-01-01 04:51",
+      "aqi": 149,
+      "pm25": 149,
+      "temp": -10
     }
   ],
   "badge_svg_url": "https://yhyh0000.github.io/aqi-crawler/badges/kashi.svg"

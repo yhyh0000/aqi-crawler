@@ -2,71 +2,58 @@
   "city": "芜湖",
   "en": "wuhu",
   "region": "华东",
-  "update_time_bjt": "2026-12-31 20:06",
+  "update_time_bjt": "2027-01-01 04:51",
   "latest": {
     "city": "芜湖",
     "en": "wuhu",
     "region": "华东",
-    "aqi": 193,
-    "level": "中度污染",
-    "level_key": "unhealthy",
-    "icon": "🔴",
-    "pm25": 193,
-    "pm10": 113,
-    "o3": 13.9,
-    "no2": 20.2,
-    "so2": 5.1,
+    "aqi": 99,
+    "level": "良",
+    "level_key": "moderate",
+    "icon": "🟡",
+    "pm25": 99,
+    "pm10": 68,
+    "o3": 19.1,
+    "no2": 9.6,
+    "so2": 5.6,
     "co": 11.8,
-    "temp": 6,
-    "humidity": 70,
-    "wind": 3.6,
+    "temp": 0,
+    "humidity": 69,
+    "wind": 1.5,
     "dominant": "pm25",
-    "station_time": "2026-12-31 19:00:00",
+    "station_time": "2027-01-01 04:00:00",
     "feed_source": "wuhu",
     "advice": {
-      "summary": "中度污染，外出建议佩戴防护口罩，尽量转为室内活动",
-      "outdoor": "不建议户外",
-      "window": "尽量关闭",
-      "mask": "建议佩戴 KN95",
-      "purifier": "建议中高档"
+      "summary": "空气质量良好，大多数人群可正常户外运动",
+      "outdoor": "适宜运动",
+      "window": "可适当通风",
+      "mask": "一般无需",
+      "purifier": "敏感人群可选"
     }
   },
   "forecast_daily": [
     {
-      "day": "2026-12-31",
-      "pm25": {
-        "avg": 148,
-        "min": 138,
-        "max": 159
-      },
-      "pm10": {
-        "avg": 52,
-        "min": 46,
-        "max": 58
-      }
-    },
-    {
       "day": "2027-01-01",
       "pm25": {
-        "avg": 80,
-        "min": 42,
+        "avg": 78,
+        "min": 68,
         "max": 120
       },
       "pm10": {
         "avg": 24,
-        "min": 14,
-        "max": 42
+        "min": 19,
+        "max": 40
       }
     },
     {
       "day": "2027-01-02",
       "pm25": {
-        "avg": 103,
+        "avg": 113,
         "min": 68,
         "max": 138
       },
       "pm10": {
-        "avg": 33,
+        "avg": 38,
         "min": 19,
         "max": 46
       }
@@ -74,13 +61,13 @@
     {
       "day": "2027-01-03",
       "pm25": {
-        "avg": 116,
-        "min": 68,
+        "avg": 117,
+        "min": 78,
         "max": 138
       },
       "pm10": {
-        "avg": 40,
-        "min": 25,
+        "avg": 38,
+        "min": 23,
         "max": 46
       }
     },
@@ -88,13 +75,26 @@
       "day": "2027-01-04",
       "pm25": {
         "avg": 121,
-        "min": 89,
+        "min": 68,
         "max": 138
       },
       "pm10": {
-        "avg": 41,
-        "min": 28,
+        "avg": 40,
+        "min": 19,
         "max": 46
+      }
+    },
+    {
+      "day": "2027-01-05",
+      "pm25": {
+        "avg": 126,
+        "min": 84,
+        "max": 156
+      },
+      "pm10": {
+        "avg": 43,
+        "min": 28,
+        "max": 56
       }
     }
   ],
@@ -122,6 +122,12 @@
       "aqi": 193,
       "pm25": 193,
       "temp": 6
+    },
+    {
+      "date": "2027-01-01",
+      "aqi": 99,
+      "pm25": 99,
+      "temp": 0
     }
   ],
   "hourly_recent": [
@@ -190,6 +196,12 @@
       "aqi": 193,
       "pm25": 193,
       "temp": 6
+    },
+    {
+      "t": "2027-01-01 04:51",
+      "aqi": 99,
+      "pm25": 99,
+      "temp": 0
     }
   ],
   "badge_svg_url": "https://yhyh0000.github.io/aqi-crawler/badges/wuhu.svg"

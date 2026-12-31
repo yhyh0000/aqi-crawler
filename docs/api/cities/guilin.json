@@ -2,26 +2,26 @@
   "city": "桂林",
   "en": "guilin",
   "region": "华南",
-  "update_time_bjt": "2026-12-31 20:06",
+  "update_time_bjt": "2027-01-01 04:51",
   "latest": {
     "city": "桂林",
     "en": "guilin",
     "region": "华南",
-    "aqi": 156,
+    "aqi": 155,
     "level": "中度污染",
     "level_key": "unhealthy",
     "icon": "🔴",
-    "pm25": 156,
-    "pm10": 58,
-    "o3": 20.4,
-    "no2": 9.6,
-    "so2": 3.6,
-    "co": 8.2,
-    "temp": 11,
-    "humidity": 71,
-    "wind": 3.6,
+    "pm25": 155,
+    "pm10": 56,
+    "o3": 30.1,
+    "no2": 8.7,
+    "so2": 5.1,
+    "co": 9.1,
+    "temp": 8,
+    "humidity": 75,
+    "wind": 1.5,
     "dominant": "pm25",
-    "station_time": "2026-12-31 19:00:00",
+    "station_time": "2027-01-01 04:00:00",
     "feed_source": "guilin",
     "advice": {
       "summary": "中度污染，外出建议佩戴防护口罩，尽量转为室内活动",
@@ -33,27 +33,14 @@
   },
   "forecast_daily": [
     {
-      "day": "2026-12-31",
-      "pm25": {
-        "avg": 166,
-        "min": 93,
-        "max": 252
-      },
-      "pm10": {
-        "avg": 69,
-        "min": 30,
-        "max": 123
-      }
-    },
-    {
       "day": "2027-01-01",
       "pm25": {
-        "avg": 122,
+        "avg": 112,
         "min": 89,
         "max": 138
       },
       "pm10": {
-        "avg": 40,
+        "avg": 37,
         "min": 28,
         "max": 46
       }
@@ -61,25 +48,25 @@
     {
       "day": "2027-01-02",
       "pm25": {
-        "avg": 119,
+        "avg": 105,
         "min": 68,
-        "max": 159
+        "max": 138
       },
       "pm10": {
-        "avg": 40,
+        "avg": 34,
         "min": 19,
-        "max": 58
+        "max": 46
       }
     },
     {
       "day": "2027-01-03",
       "pm25": {
-        "avg": 85,
+        "avg": 83,
         "min": 68,
         "max": 89
       },
       "pm10": {
-        "avg": 27,
+        "avg": 26,
         "min": 19,
         "max": 28
       }
@@ -87,14 +74,27 @@
     {
       "day": "2027-01-04",
       "pm25": {
-        "avg": 97,
+        "avg": 98,
         "min": 89,
         "max": 138
       },
       "pm10": {
-        "avg": 31,
+        "avg": 32,
         "min": 28,
         "max": 46
+      }
+    },
+    {
+      "day": "2027-01-05",
+      "pm25": {
+        "avg": 70,
+        "min": 68,
+        "max": 89
+      },
+      "pm10": {
+        "avg": 20,
+        "min": 19,
+        "max": 28
       }
     }
   ],
@@ -122,6 +122,12 @@
       "aqi": 156,
       "pm25": 156,
       "temp": 11
+    },
+    {
+      "date": "2027-01-01",
+      "aqi": 155,
+      "pm25": 155,
+      "temp": 8
     }
   ],
   "hourly_recent": [
@@ -190,6 +196,12 @@
       "aqi": 156,
       "pm25": 156,
       "temp": 11
+    },
+    {
+      "t": "2027-01-01 04:51",
+      "aqi": 155,
+      "pm25": 155,
+      "temp": 8
     }
   ],
   "badge_svg_url": "https://yhyh0000.github.io/aqi-crawler/badges/guilin.svg"

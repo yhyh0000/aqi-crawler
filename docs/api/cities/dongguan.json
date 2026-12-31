@@ -2,49 +2,36 @@
   "city": "东莞",
   "en": "dongguan",
   "region": "华南",
-  "update_time_bjt": "2026-12-31 20:06",
+  "update_time_bjt": "2027-01-01 04:51",
   "latest": {
     "city": "东莞",
     "en": "dongguan",
     "region": "华南",
-    "aqi": 97,
-    "level": "良",
-    "level_key": "moderate",
-    "icon": "🟡",
-    "pm25": 97,
-    "pm10": 56,
-    "o3": 26,
-    "no2": 20.6,
-    "so2": 1.1,
-    "co": 8.2,
-    "temp": 21,
-    "humidity": 82,
-    "wind": 1.5,
+    "aqi": 42,
+    "level": "优",
+    "level_key": "good",
+    "icon": "🟢",
+    "pm25": 42,
+    "pm10": 16,
+    "o3": 24.8,
+    "no2": 5.5,
+    "so2": 4.6,
+    "co": 6.4,
+    "temp": 17,
+    "humidity": 51,
+    "wind": 8.7,
     "dominant": "pm25",
-    "station_time": "2026-12-31 19:00:00",
+    "station_time": "2027-01-01 04:00:00",
     "feed_source": "dongguan",
     "advice": {
-      "summary": "空气质量良好，大多数人群可正常户外运动",
-      "outdoor": "适宜运动",
-      "window": "可适当通风",
-      "mask": "一般无需",
-      "purifier": "敏感人群可选"
+      "summary": "空气清新，非常适宜各类户外活动与开窗通风",
+      "outdoor": "非常适宜",
+      "window": "建议开窗",
+      "mask": "无需佩戴",
+      "purifier": "无需开启"
     }
   },
   "forecast_daily": [
-    {
-      "day": "2026-12-31",
-      "pm25": {
-        "avg": 188,
-        "min": 156,
-        "max": 252
-      },
-      "pm10": {
-        "avg": 81,
-        "min": 56,
-        "max": 123
-      }
-    },
     {
       "day": "2027-01-01",
       "pm25": {
@@ -61,39 +48,52 @@
     {
       "day": "2027-01-02",
       "pm25": {
-        "avg": 130,
-        "min": 89,
+        "avg": 96,
+        "min": 68,
         "max": 138
       },
       "pm10": {
-        "avg": 43,
-        "min": 28,
+        "avg": 32,
+        "min": 24,
         "max": 46
       }
     },
     {
       "day": "2027-01-03",
       "pm25": {
-        "avg": 108,
-        "min": 79,
+        "avg": 95,
+        "min": 68,
         "max": 138
       },
       "pm10": {
-        "avg": 35,
-        "min": 24,
+        "avg": 32,
+        "min": 20,
         "max": 46
       }
     },
     {
       "day": "2027-01-04",
       "pm25": {
-        "avg": 138,
-        "min": 138,
+        "avg": 120,
+        "min": 89,
         "max": 138
       },
       "pm10": {
-        "avg": 46,
-        "min": 46,
+        "avg": 41,
+        "min": 28,
+        "max": 46
+      }
+    },
+    {
+      "day": "2027-01-05",
+      "pm25": {
+        "avg": 101,
+        "min": 89,
+        "max": 138
+      },
+      "pm10": {
+        "avg": 35,
+        "min": 28,
         "max": 46
       }
     }
@@ -122,6 +122,12 @@
       "aqi": 97,
       "pm25": 97,
       "temp": 21
+    },
+    {
+      "date": "2027-01-01",
+      "aqi": 42,
+      "pm25": 42,
+      "temp": 17
     }
   ],
   "hourly_recent": [
@@ -190,6 +196,12 @@
       "aqi": 97,
       "pm25": 97,
       "temp": 21
+    },
+    {
+      "t": "2027-01-01 04:51",
+      "aqi": 42,
+      "pm25": 42,
+      "temp": 17
     }
   ],
   "badge_svg_url": "https://yhyh0000.github.io/aqi-crawler/badges/dongguan.svg"
