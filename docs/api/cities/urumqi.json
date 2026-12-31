@@ -2,26 +2,26 @@
   "city": "乌鲁木齐",
   "en": "urumqi",
   "region": "西北",
-  "update_time_bjt": "2026-12-31 10:26",
+  "update_time_bjt": "2026-12-31 20:06",
   "latest": {
     "city": "乌鲁木齐",
     "en": "urumqi",
     "region": "西北",
-    "aqi": 291,
+    "aqi": 236,
     "level": "重度污染",
     "level_key": "very_unhealthy",
     "icon": "🟣",
-    "pm25": 291,
-    "pm10": 168,
-    "o3": 2.5,
-    "no2": 43.5,
-    "so2": 2.1,
-    "co": 22.6,
-    "temp": -20,
-    "humidity": 84,
+    "pm25": 236,
+    "pm10": 126,
+    "o3": 3.3,
+    "no2": 34.3,
+    "so2": 1.6,
+    "co": 18.1,
+    "temp": -18,
+    "humidity": 77,
     "wind": 0.5,
     "dominant": "pm25",
-    "station_time": "2026-12-31 10:00:00",
+    "station_time": "2026-12-31 19:00:00",
     "feed_source": "urumqi",
     "advice": {
       "summary": "重度及以上污染，避免户外停留，紧闭门窗并持续开启空气净化器",
@@ -275,9 +275,9 @@
     },
     {
       "date": "2026-12-31",
-      "aqi": 291,
-      "pm25": 291,
-      "temp": -20
+      "aqi": 236,
+      "pm25": 236,
+      "temp": -18
     }
   ],
   "hourly_recent": [
@@ -688,6 +688,12 @@
       "aqi": 291,
       "pm25": 291,
       "temp": -20
+    },
+    {
+      "t": "2026-12-31 20:06",
+      "aqi": 236,
+      "pm25": 236,
+      "temp": -18
     }
   ],
   "badge_svg_url": "https://yhyh0000.github.io/aqi-crawler/badges/urumqi.svg"

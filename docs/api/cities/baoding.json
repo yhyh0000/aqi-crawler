@@ -2,33 +2,33 @@
   "city": "保定",
   "en": "baoding",
   "region": "华北",
-  "update_time_bjt": "2026-12-31 10:26",
+  "update_time_bjt": "2026-12-31 20:06",
   "latest": {
     "city": "保定",
     "en": "baoding",
     "region": "华北",
-    "aqi": 153,
-    "level": "中度污染",
-    "level_key": "unhealthy",
-    "icon": "🔴",
-    "pm25": 153,
-    "pm10": 81,
-    "o3": 23.6,
-    "no2": 29.3,
-    "so2": 3.1,
-    "co": 8.2,
-    "temp": 2,
-    "humidity": 31,
+    "aqi": 34,
+    "level": "优",
+    "level_key": "good",
+    "icon": "🟢",
+    "pm25": 13,
+    "pm10": 34,
+    "o3": 26,
+    "no2": 6,
+    "so2": 1.6,
+    "co": 1.9,
+    "temp": -3,
+    "humidity": 15,
     "wind": 3.6,
-    "dominant": "pm25",
-    "station_time": "2026-12-31 08:00:00",
+    "dominant": "pm10",
+    "station_time": "2026-12-31 19:00:00",
     "feed_source": "baoding",
     "advice": {
-      "summary": "中度污染，外出建议佩戴防护口罩，尽量转为室内活动",
-      "outdoor": "不建议户外",
-      "window": "尽量关闭",
-      "mask": "建议佩戴 KN95",
-      "purifier": "建议中高档"
+      "summary": "空气清新，非常适宜各类户外活动与开窗通风",
+      "outdoor": "非常适宜",
+      "window": "建议开窗",
+      "mask": "无需佩戴",
+      "purifier": "无需开启"
     }
   },
   "forecast_daily": [
@@ -119,9 +119,9 @@
     },
     {
       "date": "2026-12-31",
-      "aqi": 153,
-      "pm25": 153,
-      "temp": 2
+      "aqi": 34,
+      "pm25": 13,
+      "temp": -3
     }
   ],
   "hourly_recent": [
@@ -184,6 +184,12 @@
       "aqi": 153,
       "pm25": 153,
       "temp": 2
+    },
+    {
+      "t": "2026-12-31 20:06",
+      "aqi": 34,
+      "pm25": 13,
+      "temp": -3
     }
   ],
   "badge_svg_url": "https://yhyh0000.github.io/aqi-crawler/badges/baoding.svg"

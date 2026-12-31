@@ -2,33 +2,33 @@
   "city": "济南",
   "en": "jinan",
   "region": "华东",
-  "update_time_bjt": "2026-12-31 10:26",
+  "update_time_bjt": "2026-12-31 20:06",
   "latest": {
     "city": "济南",
     "en": "jinan",
     "region": "华东",
-    "aqi": 180,
-    "level": "中度污染",
-    "level_key": "unhealthy",
-    "icon": "🔴",
-    "pm25": 180,
-    "pm10": 98,
-    "o3": 3.7,
-    "no2": 25.6,
-    "so2": 7.1,
+    "aqi": 72,
+    "level": "良",
+    "level_key": "moderate",
+    "icon": "🟡",
+    "pm25": 17,
+    "pm10": 72,
+    "o3": 21.6,
+    "no2": 6.4,
+    "so2": 3.6,
     "co": 0.1,
     "temp": 0,
     "humidity": 43,
     "wind": 7.7,
-    "dominant": "pm25",
-    "station_time": "2026-12-31 09:00:00",
+    "dominant": "pm10",
+    "station_time": "2026-12-31 19:00:00",
     "feed_source": "jinan",
     "advice": {
-      "summary": "中度污染，外出建议佩戴防护口罩，尽量转为室内活动",
-      "outdoor": "不建议户外",
-      "window": "尽量关闭",
-      "mask": "建议佩戴 KN95",
-      "purifier": "建议中高档"
+      "summary": "空气质量良好，大多数人群可正常户外运动",
+      "outdoor": "适宜运动",
+      "window": "可适当通风",
+      "mask": "一般无需",
+      "purifier": "敏感人群可选"
     }
   },
   "forecast_daily": [
@@ -275,8 +275,8 @@
     },
     {
       "date": "2026-12-31",
-      "aqi": 180,
-      "pm25": 180,
+      "aqi": 72,
+      "pm25": 17,
       "temp": 0
     }
   ],
@@ -687,6 +687,12 @@
       "t": "2026-12-31 10:26",
       "aqi": 180,
       "pm25": 180,
+      "temp": 0
+    },
+    {
+      "t": "2026-12-31 20:06",
+      "aqi": 72,
+      "pm25": 17,
       "temp": 0
     }
   ],

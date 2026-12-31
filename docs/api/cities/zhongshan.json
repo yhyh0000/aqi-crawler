@@ -2,7 +2,7 @@
   "city": "中山",
   "en": "zhongshan",
   "region": "华南",
-  "update_time_bjt": "2026-12-31 10:26",
+  "update_time_bjt": "2026-12-31 20:06",
   "latest": {
     "city": "中山",
     "en": "zhongshan",
@@ -12,16 +12,16 @@
     "level_key": "unhealthy",
     "icon": "🔴",
     "pm25": 166,
-    "pm10": 77,
-    "o3": 1.7,
-    "no2": 39.8,
-    "so2": 2.1,
-    "co": 12.7,
-    "temp": 20,
+    "pm10": 80,
+    "o3": 45.5,
+    "no2": 31.1,
+    "so2": 1.1,
+    "co": 6.4,
+    "temp": 21,
     "humidity": 82,
     "wind": 1.5,
     "dominant": "pm25",
-    "station_time": "2026-12-31 09:00:00",
+    "station_time": "2026-12-31 19:00:00",
     "feed_source": "zhongshan",
     "advice": {
       "summary": "中度污染，外出建议佩戴防护口罩，尽量转为室内活动",
@@ -121,7 +121,7 @@
       "date": "2026-12-31",
       "aqi": 166,
       "pm25": 166,
-      "temp": 20
+      "temp": 21
     }
   ],
   "hourly_recent": [
@@ -184,6 +184,12 @@
       "aqi": 166,
       "pm25": 166,
       "temp": 20
+    },
+    {
+      "t": "2026-12-31 20:06",
+      "aqi": 166,
+      "pm25": 166,
+      "temp": 21
     }
   ],
   "badge_svg_url": "https://yhyh0000.github.io/aqi-crawler/badges/zhongshan.svg"

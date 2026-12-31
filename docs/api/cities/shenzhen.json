@@ -2,33 +2,33 @@
   "city": "深圳",
   "en": "shenzhen",
   "region": "华南",
-  "update_time_bjt": "2026-12-31 10:26",
+  "update_time_bjt": "2026-12-31 20:06",
   "latest": {
     "city": "深圳",
     "en": "shenzhen",
     "region": "华南",
-    "aqi": 112,
-    "level": "轻度污染",
-    "level_key": "usg",
-    "icon": "🟠",
-    "pm25": 112,
-    "pm10": 55,
-    "o3": 33.3,
-    "no2": 31.1,
-    "so2": 5.6,
-    "co": 10.9,
-    "temp": 21,
-    "humidity": 95.2,
-    "wind": 1.5,
+    "aqi": 153,
+    "level": "中度污染",
+    "level_key": "unhealthy",
+    "icon": "🔴",
+    "pm25": 153,
+    "pm10": 84,
+    "o3": 39.4,
+    "no2": 38.4,
+    "so2": 4.6,
+    "co": 11.8,
+    "temp": 23.3,
+    "humidity": 95.7,
+    "wind": 3,
     "dominant": "pm25",
-    "station_time": "2026-12-31 09:00:00",
+    "station_time": "2026-12-31 19:00:00",
     "feed_source": "shenzhen",
     "advice": {
-      "summary": "轻度污染，儿童、老人及呼吸敏感人群应减少长时间户外剧烈运动",
-      "outdoor": "减少剧烈运动",
-      "window": "短时通风",
-      "mask": "敏感人群佩戴",
-      "purifier": "建议开启"
+      "summary": "中度污染，外出建议佩戴防护口罩，尽量转为室内活动",
+      "outdoor": "不建议户外",
+      "window": "尽量关闭",
+      "mask": "建议佩戴 KN95",
+      "purifier": "建议中高档"
     }
   },
   "forecast_daily": [
@@ -275,9 +275,9 @@
     },
     {
       "date": "2026-12-31",
-      "aqi": 112,
-      "pm25": 112,
-      "temp": 21
+      "aqi": 153,
+      "pm25": 153,
+      "temp": 23.3
     }
   ],
   "hourly_recent": [
@@ -688,6 +688,12 @@
       "aqi": 112,
       "pm25": 112,
       "temp": 21
+    },
+    {
+      "t": "2026-12-31 20:06",
+      "aqi": 153,
+      "pm25": 153,
+      "temp": 23.3
     }
   ],
   "badge_svg_url": "https://yhyh0000.github.io/aqi-crawler/badges/shenzhen.svg"

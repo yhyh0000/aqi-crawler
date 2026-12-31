@@ -2,33 +2,33 @@
   "city": "烟台",
   "en": "yantai",
   "region": "华东",
-  "update_time_bjt": "2026-12-31 10:26",
+  "update_time_bjt": "2026-12-31 20:06",
   "latest": {
     "city": "烟台",
     "en": "yantai",
     "region": "华东",
-    "aqi": 70,
-    "level": "良",
-    "level_key": "moderate",
-    "icon": "🟡",
-    "pm25": 70,
-    "pm10": 52,
-    "o3": 20.4,
-    "no2": 8.3,
-    "so2": 2.1,
+    "aqi": 44,
+    "level": "优",
+    "level_key": "good",
+    "icon": "🟢",
+    "pm25": 25,
+    "pm10": 44,
+    "o3": 28.5,
+    "no2": 2.8,
+    "so2": 2.6,
     "co": 0.1,
     "temp": 15.6,
     "humidity": 55,
     "wind": 4,
-    "dominant": "pm25",
-    "station_time": "2026-12-31 09:00:00",
+    "dominant": "pm10",
+    "station_time": "2026-12-31 19:00:00",
     "feed_source": "yantai",
     "advice": {
-      "summary": "空气质量良好，大多数人群可正常户外运动",
-      "outdoor": "适宜运动",
-      "window": "可适当通风",
-      "mask": "一般无需",
-      "purifier": "敏感人群可选"
+      "summary": "空气清新，非常适宜各类户外活动与开窗通风",
+      "outdoor": "非常适宜",
+      "window": "建议开窗",
+      "mask": "无需佩戴",
+      "purifier": "无需开启"
     }
   },
   "forecast_daily": [
@@ -119,8 +119,8 @@
     },
     {
       "date": "2026-12-31",
-      "aqi": 70,
-      "pm25": 70,
+      "aqi": 44,
+      "pm25": 25,
       "temp": 15.6
     }
   ],
@@ -183,6 +183,12 @@
       "t": "2026-12-31 10:26",
       "aqi": 70,
       "pm25": 70,
+      "temp": 15.6
+    },
+    {
+      "t": "2026-12-31 20:06",
+      "aqi": 44,
+      "pm25": 25,
       "temp": 15.6
     }
   ],

@@ -2,26 +2,26 @@
   "city": "台北",
   "en": "taipei",
   "region": "港澳台",
-  "update_time_bjt": "2026-12-31 10:26",
+  "update_time_bjt": "2026-12-31 20:06",
   "latest": {
     "city": "台北",
     "en": "taipei",
     "region": "港澳台",
-    "aqi": 82,
+    "aqi": 55,
     "level": "良",
     "level_key": "moderate",
     "icon": "🟡",
-    "pm25": 82,
+    "pm25": 55,
     "pm10": 30,
-    "o3": 4.8,
-    "no2": 27.8,
-    "so2": 1.2,
-    "co": 9.7,
-    "temp": 21.5,
-    "humidity": 72.5,
-    "wind": 2,
+    "o3": 20.8,
+    "no2": 23.2,
+    "so2": 0.2,
+    "co": 8.7,
+    "temp": 21,
+    "humidity": 75,
+    "wind": 4.3,
     "dominant": "pm25",
-    "station_time": "2026-12-31 10:00:00",
+    "station_time": "2026-12-31 19:00:00",
     "feed_source": "taipei",
     "advice": {
       "summary": "空气质量良好，大多数人群可正常户外运动",
@@ -275,9 +275,9 @@
     },
     {
       "date": "2026-12-31",
-      "aqi": 82,
-      "pm25": 82,
-      "temp": 21.5
+      "aqi": 55,
+      "pm25": 55,
+      "temp": 21
     }
   ],
   "hourly_recent": [
@@ -688,6 +688,12 @@
       "aqi": 82,
       "pm25": 82,
       "temp": 21.5
+    },
+    {
+      "t": "2026-12-31 20:06",
+      "aqi": 55,
+      "pm25": 55,
+      "temp": 21
     }
   ],
   "badge_svg_url": "https://yhyh0000.github.io/aqi-crawler/badges/taipei.svg"

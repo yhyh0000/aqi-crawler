@@ -2,33 +2,33 @@
   "city": "东莞",
   "en": "dongguan",
   "region": "华南",
-  "update_time_bjt": "2026-12-31 10:26",
+  "update_time_bjt": "2026-12-31 20:06",
   "latest": {
     "city": "东莞",
     "en": "dongguan",
     "region": "华南",
-    "aqi": 149,
-    "level": "轻度污染",
-    "level_key": "usg",
-    "icon": "🟠",
-    "pm25": 149,
-    "pm10": 65,
-    "o3": 1.7,
-    "no2": 27.5,
-    "so2": 2.6,
-    "co": 13.6,
-    "temp": 19.5,
-    "humidity": 85,
+    "aqi": 97,
+    "level": "良",
+    "level_key": "moderate",
+    "icon": "🟡",
+    "pm25": 97,
+    "pm10": 56,
+    "o3": 26,
+    "no2": 20.6,
+    "so2": 1.1,
+    "co": 8.2,
+    "temp": 21,
+    "humidity": 82,
     "wind": 1.5,
     "dominant": "pm25",
-    "station_time": "2026-12-31 08:00:00",
+    "station_time": "2026-12-31 19:00:00",
     "feed_source": "dongguan",
     "advice": {
-      "summary": "轻度污染，儿童、老人及呼吸敏感人群应减少长时间户外剧烈运动",
-      "outdoor": "减少剧烈运动",
-      "window": "短时通风",
-      "mask": "敏感人群佩戴",
-      "purifier": "建议开启"
+      "summary": "空气质量良好，大多数人群可正常户外运动",
+      "outdoor": "适宜运动",
+      "window": "可适当通风",
+      "mask": "一般无需",
+      "purifier": "敏感人群可选"
     }
   },
   "forecast_daily": [
@@ -119,9 +119,9 @@
     },
     {
       "date": "2026-12-31",
-      "aqi": 149,
-      "pm25": 149,
-      "temp": 19.5
+      "aqi": 97,
+      "pm25": 97,
+      "temp": 21
     }
   ],
   "hourly_recent": [
@@ -184,6 +184,12 @@
       "aqi": 149,
       "pm25": 149,
       "temp": 19.5
+    },
+    {
+      "t": "2026-12-31 20:06",
+      "aqi": 97,
+      "pm25": 97,
+      "temp": 21
     }
   ],
   "badge_svg_url": "https://yhyh0000.github.io/aqi-crawler/badges/dongguan.svg"

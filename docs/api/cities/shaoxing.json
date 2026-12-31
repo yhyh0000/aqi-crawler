@@ -2,26 +2,26 @@
   "city": "绍兴",
   "en": "shaoxing",
   "region": "华东",
-  "update_time_bjt": "2026-12-31 10:26",
+  "update_time_bjt": "2026-12-31 20:06",
   "latest": {
     "city": "绍兴",
     "en": "shaoxing",
     "region": "华东",
-    "aqi": 161,
+    "aqi": 152,
     "level": "中度污染",
     "level_key": "unhealthy",
     "icon": "🔴",
-    "pm25": 161,
-    "pm10": 72,
-    "o3": 0.5,
-    "no2": 19.7,
-    "so2": 6.1,
-    "co": 12.7,
-    "temp": 10.5,
-    "humidity": 57,
-    "wind": 1.5,
+    "pm25": 152,
+    "pm10": 73,
+    "o3": 27.3,
+    "no2": 12.4,
+    "so2": 3.6,
+    "co": 7.3,
+    "temp": 8.5,
+    "humidity": 65.5,
+    "wind": 7.2,
     "dominant": "pm25",
-    "station_time": "2026-12-31 09:00:00",
+    "station_time": "2026-12-31 19:00:00",
     "feed_source": "shaoxing",
     "advice": {
       "summary": "中度污染，外出建议佩戴防护口罩，尽量转为室内活动",
@@ -119,9 +119,9 @@
     },
     {
       "date": "2026-12-31",
-      "aqi": 161,
-      "pm25": 161,
-      "temp": 10.5
+      "aqi": 152,
+      "pm25": 152,
+      "temp": 8.5
     }
   ],
   "hourly_recent": [
@@ -184,6 +184,12 @@
       "aqi": 161,
       "pm25": 161,
       "temp": 10.5
+    },
+    {
+      "t": "2026-12-31 20:06",
+      "aqi": 152,
+      "pm25": 152,
+      "temp": 8.5
     }
   ],
   "badge_svg_url": "https://yhyh0000.github.io/aqi-crawler/badges/shaoxing.svg"
