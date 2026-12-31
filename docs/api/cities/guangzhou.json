@@ -2,26 +2,26 @@
   "city": "广州",
   "en": "guangzhou",
   "region": "华南",
-  "update_time_bjt": "2026-12-31 07:53",
+  "update_time_bjt": "2026-12-31 10:26",
   "latest": {
     "city": "广州",
     "en": "guangzhou",
     "region": "华南",
-    "aqi": 158,
+    "aqi": 154,
     "level": "中度污染",
     "level_key": "unhealthy",
     "icon": "🔴",
-    "pm25": 158,
-    "pm10": 86,
-    "o3": 0.5,
-    "no2": 38.4,
-    "so2": 3.6,
+    "pm25": 154,
+    "pm10": 80,
+    "o3": 0.9,
+    "no2": 36.6,
+    "so2": 3.1,
     "co": 10.9,
-    "temp": 17,
-    "humidity": 90.5,
-    "wind": 1,
+    "temp": 18,
+    "humidity": 82,
+    "wind": 2.5,
     "dominant": "pm25",
-    "station_time": "2026-12-31 07:00:00",
+    "station_time": "2026-12-31 09:00:00",
     "feed_source": "@8318",
     "advice": {
       "summary": "中度污染，外出建议佩戴防护口罩，尽量转为室内活动",
@@ -119,9 +119,9 @@
     },
     {
       "date": "2026-12-31",
-      "aqi": 158,
-      "pm25": 158,
-      "temp": 17
+      "aqi": 154,
+      "pm25": 154,
+      "temp": 18
     }
   ],
   "hourly_recent": [
@@ -172,6 +172,12 @@
       "aqi": 158,
       "pm25": 158,
       "temp": 17
+    },
+    {
+      "t": "2026-12-31 10:26",
+      "aqi": 154,
+      "pm25": 154,
+      "temp": 18
     }
   ],
   "badge_svg_url": "https://yhyh0000.github.io/aqi-crawler/badges/guangzhou.svg"

@@ -2,26 +2,26 @@
   "city": "贵阳",
   "en": "guiyang",
   "region": "西南",
-  "update_time_bjt": "2026-12-31 07:53",
+  "update_time_bjt": "2026-12-31 10:26",
   "latest": {
     "city": "贵阳",
     "en": "guiyang",
     "region": "西南",
-    "aqi": 65,
+    "aqi": 80,
     "level": "良",
     "level_key": "moderate",
     "icon": "🟡",
-    "pm25": 65,
-    "pm10": 25,
-    "o3": 16.7,
-    "no2": 6.9,
-    "so2": 1.6,
+    "pm25": 80,
+    "pm10": 38,
+    "o3": 19.1,
+    "no2": 8.3,
+    "so2": 2.1,
     "co": 2.8,
     "temp": 6,
     "humidity": 75,
     "wind": 4.6,
     "dominant": "pm25",
-    "station_time": "2026-12-31 07:00:00",
+    "station_time": "2026-12-31 10:00:00",
     "feed_source": "guiyang",
     "advice": {
       "summary": "空气质量良好，大多数人群可正常户外运动",
@@ -275,8 +275,8 @@
     },
     {
       "date": "2026-12-31",
-      "aqi": 65,
-      "pm25": 65,
+      "aqi": 80,
+      "pm25": 80,
       "temp": 6
     }
   ],
@@ -681,6 +681,12 @@
       "t": "2026-12-31 07:53",
       "aqi": 65,
       "pm25": 65,
+      "temp": 6
+    },
+    {
+      "t": "2026-12-31 10:26",
+      "aqi": 80,
+      "pm25": 80,
       "temp": 6
     }
   ],

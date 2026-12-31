@@ -2,26 +2,26 @@
   "city": "常州",
   "en": "changzhou",
   "region": "华东",
-  "update_time_bjt": "2026-12-31 07:53",
+  "update_time_bjt": "2026-12-31 10:26",
   "latest": {
     "city": "常州",
     "en": "changzhou",
     "region": "华东",
-    "aqi": 167,
+    "aqi": 168,
     "level": "中度污染",
     "level_key": "unhealthy",
     "icon": "🔴",
-    "pm25": 167,
-    "pm10": 87,
-    "o3": 0.9,
-    "no2": 29.3,
-    "so2": 4.1,
+    "pm25": 168,
+    "pm10": 88,
+    "o3": 2.5,
+    "no2": 25.2,
+    "so2": 3.6,
     "co": 9.1,
     "temp": 12,
     "humidity": 93,
     "wind": 0.5,
     "dominant": "pm25",
-    "station_time": "2026-12-31 07:00:00",
+    "station_time": "2026-12-31 09:00:00",
     "feed_source": "changzhou",
     "advice": {
       "summary": "中度污染，外出建议佩戴防护口罩，尽量转为室内活动",
@@ -119,8 +119,8 @@
     },
     {
       "date": "2026-12-31",
-      "aqi": 167,
-      "pm25": 167,
+      "aqi": 168,
+      "pm25": 168,
       "temp": 12
     }
   ],
@@ -177,6 +177,12 @@
       "t": "2026-12-31 07:53",
       "aqi": 167,
       "pm25": 167,
+      "temp": 12
+    },
+    {
+      "t": "2026-12-31 10:26",
+      "aqi": 168,
+      "pm25": 168,
       "temp": 12
     }
   ],

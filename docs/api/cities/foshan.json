@@ -2,26 +2,26 @@
   "city": "佛山",
   "en": "foshan",
   "region": "华南",
-  "update_time_bjt": "2026-12-31 07:53",
+  "update_time_bjt": "2026-12-31 10:26",
   "latest": {
     "city": "佛山",
     "en": "foshan",
     "region": "华南",
-    "aqi": 169,
+    "aqi": 167,
     "level": "中度污染",
     "level_key": "unhealthy",
     "icon": "🔴",
-    "pm25": 169,
-    "pm10": 86,
-    "o3": 0.5,
-    "no2": 43.5,
-    "so2": 2.6,
-    "co": 13.6,
-    "temp": 17,
-    "humidity": 93,
-    "wind": 0.5,
+    "pm25": 167,
+    "pm10": 79,
+    "o3": 2.1,
+    "no2": 37.1,
+    "so2": 2.1,
+    "co": 10.9,
+    "temp": 18,
+    "humidity": 82,
+    "wind": 2.5,
     "dominant": "pm25",
-    "station_time": "2026-12-31 07:00:00",
+    "station_time": "2026-12-31 09:00:00",
     "feed_source": "foshan",
     "advice": {
       "summary": "中度污染，外出建议佩戴防护口罩，尽量转为室内活动",
@@ -119,9 +119,9 @@
     },
     {
       "date": "2026-12-31",
-      "aqi": 169,
-      "pm25": 169,
-      "temp": 17
+      "aqi": 167,
+      "pm25": 167,
+      "temp": 18
     }
   ],
   "hourly_recent": [
@@ -178,6 +178,12 @@
       "aqi": 169,
       "pm25": 169,
       "temp": 17
+    },
+    {
+      "t": "2026-12-31 10:26",
+      "aqi": 167,
+      "pm25": 167,
+      "temp": 18
     }
   ],
   "badge_svg_url": "https://yhyh0000.github.io/aqi-crawler/badges/foshan.svg"

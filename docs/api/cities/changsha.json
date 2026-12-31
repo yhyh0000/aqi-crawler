@@ -2,26 +2,26 @@
   "city": "长沙",
   "en": "changsha",
   "region": "华中",
-  "update_time_bjt": "2026-12-31 07:53",
+  "update_time_bjt": "2026-12-31 10:26",
   "latest": {
     "city": "长沙",
     "en": "changsha",
     "region": "华中",
-    "aqi": 169,
+    "aqi": 173,
     "level": "中度污染",
     "level_key": "unhealthy",
     "icon": "🔴",
-    "pm25": 169,
-    "pm10": 79,
-    "o3": 10.2,
-    "no2": 14.2,
-    "so2": 3.1,
-    "co": 10,
+    "pm25": 173,
+    "pm10": 93,
+    "o3": 9,
+    "no2": 15.6,
+    "so2": 2.1,
+    "co": 10.9,
     "temp": 10,
-    "humidity": 57,
-    "wind": 5.6,
+    "humidity": 66,
+    "wind": 6.6,
     "dominant": "pm25",
-    "station_time": "2026-12-31 07:00:00",
+    "station_time": "2026-12-31 10:00:00",
     "feed_source": "changsha",
     "advice": {
       "summary": "中度污染，外出建议佩戴防护口罩，尽量转为室内活动",
@@ -275,8 +275,8 @@
     },
     {
       "date": "2026-12-31",
-      "aqi": 169,
-      "pm25": 169,
+      "aqi": 173,
+      "pm25": 173,
       "temp": 10
     }
   ],
@@ -681,6 +681,12 @@
       "t": "2026-12-31 07:53",
       "aqi": 169,
       "pm25": 169,
+      "temp": 10
+    },
+    {
+      "t": "2026-12-31 10:26",
+      "aqi": 173,
+      "pm25": 173,
       "temp": 10
     }
   ],

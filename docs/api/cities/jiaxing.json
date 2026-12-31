@@ -2,26 +2,26 @@
   "city": "嘉兴",
   "en": "jiaxing",
   "region": "华东",
-  "update_time_bjt": "2026-12-31 07:53",
+  "update_time_bjt": "2026-12-31 10:26",
   "latest": {
     "city": "嘉兴",
     "en": "jiaxing",
     "region": "华东",
-    "aqi": 170,
+    "aqi": 167,
     "level": "中度污染",
     "level_key": "unhealthy",
     "icon": "🔴",
-    "pm25": 170,
-    "pm10": 86,
-    "o3": 0.5,
-    "no2": 34.3,
-    "so2": 6.1,
-    "co": 8.2,
-    "temp": 8,
-    "humidity": 81,
-    "wind": 0.5,
+    "pm25": 167,
+    "pm10": 90,
+    "o3": 2.5,
+    "no2": 30.7,
+    "so2": 6.6,
+    "co": 10.9,
+    "temp": 10.5,
+    "humidity": 57,
+    "wind": 1.5,
     "dominant": "pm25",
-    "station_time": "2026-12-31 07:00:00",
+    "station_time": "2026-12-31 09:00:00",
     "feed_source": "jiaxing",
     "advice": {
       "summary": "中度污染，外出建议佩戴防护口罩，尽量转为室内活动",
@@ -119,9 +119,9 @@
     },
     {
       "date": "2026-12-31",
-      "aqi": 170,
-      "pm25": 170,
-      "temp": 8
+      "aqi": 167,
+      "pm25": 167,
+      "temp": 10.5
     }
   ],
   "hourly_recent": [
@@ -178,6 +178,12 @@
       "aqi": 170,
       "pm25": 170,
       "temp": 8
+    },
+    {
+      "t": "2026-12-31 10:26",
+      "aqi": 167,
+      "pm25": 167,
+      "temp": 10.5
     }
   ],
   "badge_svg_url": "https://yhyh0000.github.io/aqi-crawler/badges/jiaxing.svg"

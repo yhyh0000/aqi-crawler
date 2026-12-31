@@ -2,33 +2,33 @@
   "city": "台北",
   "en": "taipei",
   "region": "港澳台",
-  "update_time_bjt": "2026-12-31 07:53",
+  "update_time_bjt": "2026-12-31 10:26",
   "latest": {
     "city": "台北",
     "en": "taipei",
     "region": "港澳台",
-    "aqi": 42,
-    "level": "优",
-    "level_key": "good",
-    "icon": "🟢",
-    "pm25": 42,
-    "pm10": 19,
-    "o3": 4,
-    "no2": 15.8,
-    "so2": 0.6,
-    "co": 6.6,
-    "temp": 15,
-    "humidity": 93,
-    "wind": 1.2,
+    "aqi": 82,
+    "level": "良",
+    "level_key": "moderate",
+    "icon": "🟡",
+    "pm25": 82,
+    "pm10": 30,
+    "o3": 4.8,
+    "no2": 27.8,
+    "so2": 1.2,
+    "co": 9.7,
+    "temp": 21.5,
+    "humidity": 72.5,
+    "wind": 2,
     "dominant": "pm25",
-    "station_time": "2026-12-31 07:00:00",
+    "station_time": "2026-12-31 10:00:00",
     "feed_source": "taipei",
     "advice": {
-      "summary": "空气清新，非常适宜各类户外活动与开窗通风",
-      "outdoor": "非常适宜",
-      "window": "建议开窗",
-      "mask": "无需佩戴",
-      "purifier": "无需开启"
+      "summary": "空气质量良好，大多数人群可正常户外运动",
+      "outdoor": "适宜运动",
+      "window": "可适当通风",
+      "mask": "一般无需",
+      "purifier": "敏感人群可选"
     }
   },
   "forecast_daily": [
@@ -275,9 +275,9 @@
     },
     {
       "date": "2026-12-31",
-      "aqi": 42,
-      "pm25": 42,
-      "temp": 15
+      "aqi": 82,
+      "pm25": 82,
+      "temp": 21.5
     }
   ],
   "hourly_recent": [
@@ -682,6 +682,12 @@
       "aqi": 42,
       "pm25": 42,
       "temp": 15
+    },
+    {
+      "t": "2026-12-31 10:26",
+      "aqi": 82,
+      "pm25": 82,
+      "temp": 21.5
     }
   ],
   "badge_svg_url": "https://yhyh0000.github.io/aqi-crawler/badges/taipei.svg"

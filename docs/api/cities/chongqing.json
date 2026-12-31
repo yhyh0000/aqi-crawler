@@ -2,26 +2,26 @@
   "city": "重庆",
   "en": "chongqing",
   "region": "西南",
-  "update_time_bjt": "2026-12-31 07:53",
+  "update_time_bjt": "2026-12-31 10:26",
   "latest": {
     "city": "重庆",
     "en": "chongqing",
     "region": "西南",
-    "aqi": 152,
+    "aqi": 153,
     "level": "中度污染",
     "level_key": "unhealthy",
     "icon": "🔴",
-    "pm25": 152,
-    "pm10": 63,
-    "o3": 6.1,
-    "no2": 11.5,
+    "pm25": 153,
+    "pm10": 70,
+    "o3": 4.5,
+    "no2": 14.2,
     "so2": 2.6,
-    "co": 5.5,
-    "temp": 7,
-    "humidity": 100,
+    "co": 6.4,
+    "temp": 8,
+    "humidity": 93,
     "wind": 1.5,
     "dominant": "pm25",
-    "station_time": "2026-12-31 07:00:00",
+    "station_time": "2026-12-31 10:00:00",
     "feed_source": "chongqing",
     "advice": {
       "summary": "中度污染，外出建议佩戴防护口罩，尽量转为室内活动",
@@ -275,9 +275,9 @@
     },
     {
       "date": "2026-12-31",
-      "aqi": 152,
-      "pm25": 152,
-      "temp": 7
+      "aqi": 153,
+      "pm25": 153,
+      "temp": 8
     }
   ],
   "hourly_recent": [
@@ -682,6 +682,12 @@
       "aqi": 152,
       "pm25": 152,
       "temp": 7
+    },
+    {
+      "t": "2026-12-31 10:26",
+      "aqi": 153,
+      "pm25": 153,
+      "temp": 8
     }
   ],
   "badge_svg_url": "https://yhyh0000.github.io/aqi-crawler/badges/chongqing.svg"

@@ -2,26 +2,26 @@
   "city": "上海",
   "en": "shanghai",
   "region": "华东",
-  "update_time_bjt": "2026-12-31 07:53",
+  "update_time_bjt": "2026-12-31 10:26",
   "latest": {
     "city": "上海",
     "en": "shanghai",
     "region": "华东",
-    "aqi": 159,
+    "aqi": 168,
     "level": "中度污染",
     "level_key": "unhealthy",
     "icon": "🔴",
-    "pm25": 159,
-    "pm10": 69,
-    "o3": 3.3,
+    "pm25": 168,
+    "pm10": 80,
+    "o3": 4.5,
     "no2": 36.6,
-    "so2": 6.1,
-    "co": 13.6,
+    "so2": 6.6,
+    "co": 15.4,
     "temp": 9,
-    "humidity": 81,
-    "wind": 2.5,
+    "humidity": 78.5,
+    "wind": 4.1,
     "dominant": "pm25",
-    "station_time": "2026-12-31 07:00:00",
+    "station_time": "2026-12-31 09:00:00",
     "feed_source": "shanghai",
     "advice": {
       "summary": "中度污染，外出建议佩戴防护口罩，尽量转为室内活动",
@@ -275,8 +275,8 @@
     },
     {
       "date": "2026-12-31",
-      "aqi": 159,
-      "pm25": 159,
+      "aqi": 168,
+      "pm25": 168,
       "temp": 9
     }
   ],
@@ -681,6 +681,12 @@
       "t": "2026-12-31 07:53",
       "aqi": 159,
       "pm25": 159,
+      "temp": 9
+    },
+    {
+      "t": "2026-12-31 10:26",
+      "aqi": 168,
+      "pm25": 168,
       "temp": 9
     }
   ],

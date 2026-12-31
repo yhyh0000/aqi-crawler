@@ -2,7 +2,7 @@
   "city": "厦门",
   "en": "xiamen",
   "region": "华东",
-  "update_time_bjt": "2026-12-31 07:53",
+  "update_time_bjt": "2026-12-31 10:26",
   "latest": {
     "city": "厦门",
     "en": "xiamen",
@@ -12,16 +12,16 @@
     "level_key": "moderate",
     "icon": "🟡",
     "pm25": 97,
-    "pm10": 48,
-    "o3": 0.9,
-    "no2": 26.6,
-    "so2": 2.1,
-    "co": 3.7,
-    "temp": 16,
-    "humidity": 93,
-    "wind": 0.5,
+    "pm10": 47,
+    "o3": 11.4,
+    "no2": 15.6,
+    "so2": 2.6,
+    "co": 4.6,
+    "temp": 19,
+    "humidity": 77,
+    "wind": 1.5,
     "dominant": "pm25",
-    "station_time": "2026-12-31 07:00:00",
+    "station_time": "2026-12-31 10:00:00",
     "feed_source": "xiamen",
     "advice": {
       "summary": "空气质量良好，大多数人群可正常户外运动",
@@ -277,7 +277,7 @@
       "date": "2026-12-31",
       "aqi": 97,
       "pm25": 97,
-      "temp": 16
+      "temp": 19
     }
   ],
   "hourly_recent": [
@@ -682,6 +682,12 @@
       "aqi": 97,
       "pm25": 97,
       "temp": 16
+    },
+    {
+      "t": "2026-12-31 10:26",
+      "aqi": 97,
+      "pm25": 97,
+      "temp": 19
     }
   ],
   "badge_svg_url": "https://yhyh0000.github.io/aqi-crawler/badges/xiamen.svg"

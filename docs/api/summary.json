@@ -1,5 +1,5 @@
 {
-  "update_time_bjt": "2026-12-31 07:53",
+  "update_time_bjt": "2026-12-31 10:26",
   "total_archive_days": 229,
   "national_trend_30d": [
     {
@@ -265,11 +265,11 @@
     },
     {
       "date": "2026-12-31",
-      "avg_aqi": 129.5,
-      "min_aqi": 20,
-      "max_aqi": 338,
-      "good_rate": 29.2,
-      "polluted_count": 51,
+      "avg_aqi": 125.1,
+      "min_aqi": 25,
+      "max_aqi": 291,
+      "good_rate": 40.3,
+      "polluted_count": 43,
       "city_count": 72
     }
   ],
@@ -278,35 +278,35 @@
       "city": "台北",
       "en": "taipei",
       "region": "港澳台",
-      "avg_aqi": 38.5,
+      "avg_aqi": 39.8,
       "days": 30
     },
     {
       "city": "福州",
       "en": "fuzhou",
       "region": "华东",
-      "avg_aqi": 47.4,
+      "avg_aqi": 47.1,
       "days": 30
     },
     {
       "city": "拉萨",
       "en": "lhasa",
       "region": "西南",
-      "avg_aqi": 48.5,
+      "avg_aqi": 48.6,
       "days": 30
     },
     {
       "city": "昆明",
       "en": "kunming",
       "region": "西南",
-      "avg_aqi": 50.1,
+      "avg_aqi": 50.4,
       "days": 30
     },
     {
       "city": "香港",
       "en": "hongkong",
       "region": "港澳台",
-      "avg_aqi": 54.9,
+      "avg_aqi": 55.3,
       "days": 30
     },
     {
@@ -341,7 +341,7 @@
       "city": "南宁",
       "en": "nanning",
       "region": "华南",
-      "avg_aqi": 69.4,
+      "avg_aqi": 69.6,
       "days": 30
     }
   ],
@@ -350,36 +350,29 @@
       "city": "宜昌",
       "en": "yichang",
       "region": "华中",
-      "avg_aqi": 176.5,
-      "days": 4
-    },
-    {
-      "city": "绵阳",
-      "en": "mianyang",
-      "region": "西南",
-      "avg_aqi": 168.5,
+      "avg_aqi": 177.8,
       "days": 4
     },
     {
       "city": "喀什",
       "en": "kashi",
       "region": "西北",
-      "avg_aqi": 165.5,
+      "avg_aqi": 167.5,
+      "days": 4
+    },
+    {
+      "city": "临沂",
+      "en": "linyi",
+      "region": "华东",
+      "avg_aqi": 159.2,
       "days": 4
     },
     {
       "city": "乌鲁木齐",
       "en": "urumqi",
       "region": "西北",
-      "avg_aqi": 160.6,
-      "days": 30
-    },
-    {
-      "city": "临沂",
-      "en": "linyi",
-      "region": "华东",
       "avg_aqi": 159.0,
-      "days": 4
+      "days": 30
     },
     {
       "city": "西宁",
@@ -392,28 +385,35 @@
       "city": "芜湖",
       "en": "wuhu",
       "region": "华东",
-      "avg_aqi": 148.5,
+      "avg_aqi": 150.0,
       "days": 4
     },
     {
-      "city": "邯郸",
-      "en": "handan",
-      "region": "华北",
-      "avg_aqi": 142.8,
+      "city": "绵阳",
+      "en": "mianyang",
+      "region": "西南",
+      "avg_aqi": 144.5,
       "days": 4
     },
     {
-      "city": "岳阳",
-      "en": "yueyang",
-      "region": "华中",
-      "avg_aqi": 142.5,
+      "city": "珠海",
+      "en": "zhuhai",
+      "region": "华南",
+      "avg_aqi": 143.5,
       "days": 4
     },
     {
       "city": "徐州",
       "en": "xuzhou",
       "region": "华东",
-      "avg_aqi": 142.2,
+      "avg_aqi": 143.2,
+      "days": 4
+    },
+    {
+      "city": "岳阳",
+      "en": "yueyang",
+      "region": "华中",
+      "avg_aqi": 142.8,
       "days": 4
     }
   ],

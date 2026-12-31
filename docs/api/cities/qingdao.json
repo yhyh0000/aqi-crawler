@@ -2,33 +2,33 @@
   "city": "青岛",
   "en": "qingdao",
   "region": "华东",
-  "update_time_bjt": "2026-12-31 07:53",
+  "update_time_bjt": "2026-12-31 10:26",
   "latest": {
     "city": "青岛",
     "en": "qingdao",
     "region": "华东",
-    "aqi": 124,
-    "level": "轻度污染",
-    "level_key": "usg",
-    "icon": "🟠",
-    "pm25": 124,
-    "pm10": 53,
-    "o3": 27.7,
-    "no2": 9.6,
-    "so2": 5.6,
+    "aqi": 151,
+    "level": "中度污染",
+    "level_key": "unhealthy",
+    "icon": "🔴",
+    "pm25": 151,
+    "pm10": 63,
+    "o3": 24.4,
+    "no2": 13.8,
+    "so2": 6.6,
     "co": 0.1,
-    "temp": 3,
-    "humidity": 80,
-    "wind": 3.6,
+    "temp": 4,
+    "humidity": 64,
+    "wind": 4.6,
     "dominant": "pm25",
-    "station_time": "2026-12-31 07:00:00",
+    "station_time": "2026-12-31 09:00:00",
     "feed_source": "qingdao",
     "advice": {
-      "summary": "轻度污染，儿童、老人及呼吸敏感人群应减少长时间户外剧烈运动",
-      "outdoor": "减少剧烈运动",
-      "window": "短时通风",
-      "mask": "敏感人群佩戴",
-      "purifier": "建议开启"
+      "summary": "中度污染，外出建议佩戴防护口罩，尽量转为室内活动",
+      "outdoor": "不建议户外",
+      "window": "尽量关闭",
+      "mask": "建议佩戴 KN95",
+      "purifier": "建议中高档"
     }
   },
   "forecast_daily": [
@@ -275,9 +275,9 @@
     },
     {
       "date": "2026-12-31",
-      "aqi": 124,
-      "pm25": 124,
-      "temp": 3
+      "aqi": 151,
+      "pm25": 151,
+      "temp": 4
     }
   ],
   "hourly_recent": [
@@ -682,6 +682,12 @@
       "aqi": 124,
       "pm25": 124,
       "temp": 3
+    },
+    {
+      "t": "2026-12-31 10:26",
+      "aqi": 151,
+      "pm25": 151,
+      "temp": 4
     }
   ],
   "badge_svg_url": "https://yhyh0000.github.io/aqi-crawler/badges/qingdao.svg"

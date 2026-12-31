@@ -2,7 +2,7 @@
   "city": "延安",
   "en": "yanan",
   "region": "西北",
-  "update_time_bjt": "2026-12-31 07:53",
+  "update_time_bjt": "2026-12-31 10:26",
   "latest": {
     "city": "延安",
     "en": "yanan",
@@ -12,16 +12,16 @@
     "level_key": "moderate",
     "icon": "🟡",
     "pm25": 70,
-    "pm10": 33,
-    "o3": 25.2,
-    "no2": 6.4,
-    "so2": 3.6,
-    "co": 8.5,
+    "pm10": 36,
+    "o3": 32.9,
+    "no2": 5.5,
+    "so2": 1.6,
+    "co": 8.9,
     "temp": 14.6,
     "humidity": 30,
     "wind": 4,
     "dominant": "pm25",
-    "station_time": "2026-12-31 07:00:00",
+    "station_time": "2026-12-31 10:00:00",
     "feed_source": "yanan",
     "advice": {
       "summary": "空气质量良好，大多数人群可正常户外运动",
@@ -175,6 +175,12 @@
     },
     {
       "t": "2026-12-31 07:53",
+      "aqi": 70,
+      "pm25": 70,
+      "temp": 14.6
+    },
+    {
+      "t": "2026-12-31 10:26",
       "aqi": 70,
       "pm25": 70,
       "temp": 14.6

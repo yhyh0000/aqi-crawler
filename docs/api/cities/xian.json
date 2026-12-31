@@ -2,26 +2,26 @@
   "city": "西安",
   "en": "xian",
   "region": "西北",
-  "update_time_bjt": "2026-12-31 07:53",
+  "update_time_bjt": "2026-12-31 10:26",
   "latest": {
     "city": "西安",
     "en": "xian",
     "region": "西北",
-    "aqi": 53,
+    "aqi": 55,
     "level": "良",
     "level_key": "moderate",
     "icon": "🟡",
-    "pm25": 53,
-    "pm10": 34,
-    "o3": 21.6,
-    "no2": 7.8,
+    "pm25": 55,
+    "pm10": 40,
+    "o3": 22.8,
+    "no2": 7.4,
     "so2": 0.6,
     "co": 3.7,
-    "temp": 1,
-    "humidity": 43,
-    "wind": 3.6,
+    "temp": 3,
+    "humidity": 37,
+    "wind": 4.6,
     "dominant": "pm25",
-    "station_time": "2026-12-31 07:00:00",
+    "station_time": "2026-12-31 10:00:00",
     "feed_source": "xian",
     "advice": {
       "summary": "空气质量良好，大多数人群可正常户外运动",
@@ -275,9 +275,9 @@
     },
     {
       "date": "2026-12-31",
-      "aqi": 53,
-      "pm25": 53,
-      "temp": 1
+      "aqi": 55,
+      "pm25": 55,
+      "temp": 3
     }
   ],
   "hourly_recent": [
@@ -682,6 +682,12 @@
       "aqi": 53,
       "pm25": 53,
       "temp": 1
+    },
+    {
+      "t": "2026-12-31 10:26",
+      "aqi": 55,
+      "pm25": 55,
+      "temp": 3
     }
   ],
   "badge_svg_url": "https://yhyh0000.github.io/aqi-crawler/badges/xian.svg"

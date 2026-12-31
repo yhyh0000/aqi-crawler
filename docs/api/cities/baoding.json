@@ -2,26 +2,26 @@
   "city": "保定",
   "en": "baoding",
   "region": "华北",
-  "update_time_bjt": "2026-12-31 07:53",
+  "update_time_bjt": "2026-12-31 10:26",
   "latest": {
     "city": "保定",
     "en": "baoding",
     "region": "华北",
-    "aqi": 162,
+    "aqi": 153,
     "level": "中度污染",
     "level_key": "unhealthy",
     "icon": "🔴",
-    "pm25": 162,
-    "pm10": 82,
-    "o3": 2.5,
-    "no2": 27.9,
+    "pm25": 153,
+    "pm10": 81,
+    "o3": 23.6,
+    "no2": 29.3,
     "so2": 3.1,
-    "co": 9.1,
-    "temp": 1,
-    "humidity": 51,
-    "wind": 1.5,
+    "co": 8.2,
+    "temp": 2,
+    "humidity": 31,
+    "wind": 3.6,
     "dominant": "pm25",
-    "station_time": "2026-12-31 07:00:00",
+    "station_time": "2026-12-31 08:00:00",
     "feed_source": "baoding",
     "advice": {
       "summary": "中度污染，外出建议佩戴防护口罩，尽量转为室内活动",
@@ -119,9 +119,9 @@
     },
     {
       "date": "2026-12-31",
-      "aqi": 162,
-      "pm25": 162,
-      "temp": 1
+      "aqi": 153,
+      "pm25": 153,
+      "temp": 2
     }
   ],
   "hourly_recent": [
@@ -178,6 +178,12 @@
       "aqi": 162,
       "pm25": 162,
       "temp": 1
+    },
+    {
+      "t": "2026-12-31 10:26",
+      "aqi": 153,
+      "pm25": 153,
+      "temp": 2
     }
   ],
   "badge_svg_url": "https://yhyh0000.github.io/aqi-crawler/badges/baoding.svg"

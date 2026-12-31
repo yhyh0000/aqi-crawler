@@ -2,33 +2,33 @@
   "city": "呼和浩特",
   "en": "hohhot",
   "region": "华北",
-  "update_time_bjt": "2026-12-31 07:53",
+  "update_time_bjt": "2026-12-31 10:26",
   "latest": {
     "city": "呼和浩特",
     "en": "hohhot",
     "region": "华北",
-    "aqi": 53,
-    "level": "良",
-    "level_key": "moderate",
-    "icon": "🟡",
-    "pm25": 53,
-    "pm10": 20,
-    "o3": 24.4,
+    "aqi": 25,
+    "level": "优",
+    "level_key": "good",
+    "icon": "🟢",
+    "pm25": 17,
+    "pm10": 13,
+    "o3": 24.8,
     "no2": 1,
-    "so2": 2.6,
+    "so2": 2.1,
     "co": 2.8,
-    "temp": -16,
-    "humidity": 50,
+    "temp": -17,
+    "humidity": 49,
     "wind": 7.7,
-    "dominant": "pm25",
-    "station_time": "2026-12-31 07:00:00",
+    "dominant": "o3",
+    "station_time": "2026-12-31 09:00:00",
     "feed_source": "hohhot",
     "advice": {
-      "summary": "空气质量良好，大多数人群可正常户外运动",
-      "outdoor": "适宜运动",
-      "window": "可适当通风",
-      "mask": "一般无需",
-      "purifier": "敏感人群可选"
+      "summary": "空气清新，非常适宜各类户外活动与开窗通风",
+      "outdoor": "非常适宜",
+      "window": "建议开窗",
+      "mask": "无需佩戴",
+      "purifier": "无需开启"
     }
   },
   "forecast_daily": [
@@ -275,9 +275,9 @@
     },
     {
       "date": "2026-12-31",
-      "aqi": 53,
-      "pm25": 53,
-      "temp": -16
+      "aqi": 25,
+      "pm25": 17,
+      "temp": -17
     }
   ],
   "hourly_recent": [
@@ -682,6 +682,12 @@
       "aqi": 53,
       "pm25": 53,
       "temp": -16
+    },
+    {
+      "t": "2026-12-31 10:26",
+      "aqi": 25,
+      "pm25": 17,
+      "temp": -17
     }
   ],
   "badge_svg_url": "https://yhyh0000.github.io/aqi-crawler/badges/hohhot.svg"

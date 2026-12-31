@@ -2,33 +2,33 @@
   "city": "襄阳",
   "en": "xiangyang",
   "region": "华中",
-  "update_time_bjt": "2026-12-31 07:53",
+  "update_time_bjt": "2026-12-31 10:26",
   "latest": {
     "city": "襄阳",
     "en": "xiangyang",
     "region": "华中",
-    "aqi": 132,
-    "level": "轻度污染",
-    "level_key": "usg",
-    "icon": "🟠",
-    "pm25": 132,
-    "pm10": 58,
-    "o3": 24,
-    "no2": 8.3,
+    "aqi": 95,
+    "level": "良",
+    "level_key": "moderate",
+    "icon": "🟡",
+    "pm25": 95,
+    "pm10": 56,
+    "o3": 24.4,
+    "no2": 9.2,
     "so2": 4.1,
-    "co": 7.3,
+    "co": 6.4,
     "temp": 14.6,
     "humidity": 100,
     "wind": 2,
     "dominant": "pm25",
-    "station_time": "2026-12-31 07:00:00",
+    "station_time": "2026-12-31 09:00:00",
     "feed_source": "xiangyang",
     "advice": {
-      "summary": "轻度污染，儿童、老人及呼吸敏感人群应减少长时间户外剧烈运动",
-      "outdoor": "减少剧烈运动",
-      "window": "短时通风",
-      "mask": "敏感人群佩戴",
-      "purifier": "建议开启"
+      "summary": "空气质量良好，大多数人群可正常户外运动",
+      "outdoor": "适宜运动",
+      "window": "可适当通风",
+      "mask": "一般无需",
+      "purifier": "敏感人群可选"
     }
   },
   "forecast_daily": [
@@ -119,8 +119,8 @@
     },
     {
       "date": "2026-12-31",
-      "aqi": 132,
-      "pm25": 132,
+      "aqi": 95,
+      "pm25": 95,
       "temp": 14.6
     }
   ],
@@ -177,6 +177,12 @@
       "t": "2026-12-31 07:53",
       "aqi": 132,
       "pm25": 132,
+      "temp": 14.6
+    },
+    {
+      "t": "2026-12-31 10:26",
+      "aqi": 95,
+      "pm25": 95,
       "temp": 14.6
     }
   ],
