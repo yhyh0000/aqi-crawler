@@ -2,33 +2,33 @@
   "city": "南昌",
   "en": "nanchang",
   "region": "华东",
-  "update_time_bjt": "2027-01-01 10:34",
+  "update_time_bjt": "2027-01-01 20:29",
   "latest": {
     "city": "南昌",
     "en": "nanchang",
     "region": "华东",
-    "aqi": 180,
-    "level": "中度污染",
-    "level_key": "unhealthy",
-    "icon": "🔴",
-    "pm25": 180,
-    "pm10": 97,
-    "o3": 22.4,
-    "no2": 8.3,
-    "so2": 4.6,
-    "co": 8.2,
+    "aqi": 127,
+    "level": "轻度污染",
+    "level_key": "usg",
+    "icon": "🟠",
+    "pm25": 127,
+    "pm10": 68,
+    "o3": 31.3,
+    "no2": 7.4,
+    "so2": 5.1,
+    "co": 7.3,
     "temp": 2,
     "humidity": 100,
     "wind": 3.6,
     "dominant": "pm25",
-    "station_time": "2027-01-01 10:00:00",
+    "station_time": "2027-01-01 19:00:00",
     "feed_source": "nanchang",
     "advice": {
-      "summary": "中度污染，外出建议佩戴防护口罩，尽量转为室内活动",
-      "outdoor": "不建议户外",
-      "window": "尽量关闭",
-      "mask": "建议佩戴 KN95",
-      "purifier": "建议中高档"
+      "summary": "轻度污染，儿童、老人及呼吸敏感人群应减少长时间户外剧烈运动",
+      "outdoor": "减少剧烈运动",
+      "window": "短时通风",
+      "mask": "敏感人群佩戴",
+      "purifier": "建议开启"
     }
   },
   "forecast_daily": [
@@ -275,8 +275,8 @@
     },
     {
       "date": "2027-01-01",
-      "aqi": 180,
-      "pm25": 180,
+      "aqi": 127,
+      "pm25": 127,
       "temp": 2
     }
   ],
@@ -525,6 +525,12 @@
       "t": "2027-01-01 10:34",
       "aqi": 180,
       "pm25": 180,
+      "temp": 2
+    },
+    {
+      "t": "2027-01-01 20:29",
+      "aqi": 127,
+      "pm25": 127,
       "temp": 2
     }
   ],

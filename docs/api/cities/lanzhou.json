@@ -2,26 +2,26 @@
   "city": "兰州",
   "en": "lanzhou",
   "region": "西北",
-  "update_time_bjt": "2027-01-01 10:34",
+  "update_time_bjt": "2027-01-01 20:29",
   "latest": {
     "city": "兰州",
     "en": "lanzhou",
     "region": "西北",
-    "aqi": 102,
+    "aqi": 124,
     "level": "轻度污染",
     "level_key": "usg",
     "icon": "🟠",
-    "pm25": 102,
-    "pm10": 62,
-    "o3": 6.5,
-    "no2": 47.6,
-    "so2": 6.1,
-    "co": 13.6,
-    "temp": -13,
-    "humidity": 71,
-    "wind": 0.5,
+    "pm25": 124,
+    "pm10": 71,
+    "o3": 25.6,
+    "no2": 11.9,
+    "so2": 3.6,
+    "co": 6.4,
+    "temp": -7,
+    "humidity": 62,
+    "wind": 1.5,
     "dominant": "pm25",
-    "station_time": "2027-01-01 10:00:00",
+    "station_time": "2027-01-01 19:00:00",
     "feed_source": "lanzhou",
     "advice": {
       "summary": "轻度污染，儿童、老人及呼吸敏感人群应减少长时间户外剧烈运动",
@@ -275,9 +275,9 @@
     },
     {
       "date": "2027-01-01",
-      "aqi": 102,
-      "pm25": 102,
-      "temp": -13
+      "aqi": 124,
+      "pm25": 124,
+      "temp": -7
     }
   ],
   "hourly_recent": [
@@ -526,6 +526,12 @@
       "aqi": 102,
       "pm25": 102,
       "temp": -13
+    },
+    {
+      "t": "2027-01-01 20:29",
+      "aqi": 124,
+      "pm25": 124,
+      "temp": -7
     }
   ],
   "badge_svg_url": "https://yhyh0000.github.io/aqi-crawler/badges/lanzhou.svg"

@@ -2,26 +2,26 @@
   "city": "常州",
   "en": "changzhou",
   "region": "华东",
-  "update_time_bjt": "2027-01-01 10:34",
+  "update_time_bjt": "2027-01-01 20:29",
   "latest": {
     "city": "常州",
     "en": "changzhou",
     "region": "华东",
-    "aqi": 21,
+    "aqi": 26,
     "level": "优",
     "level_key": "good",
     "icon": "🟢",
-    "pm25": 13,
-    "pm10": 14,
-    "o3": 21.2,
-    "no2": 4.6,
+    "pm25": 21,
+    "pm10": 26,
+    "o3": 19.5,
+    "no2": 9.6,
     "so2": 1.6,
-    "co": 4.6,
+    "co": 5.5,
     "temp": 12,
     "humidity": 93,
     "wind": 0.5,
-    "dominant": "o3",
-    "station_time": "2027-01-01 09:00:00",
+    "dominant": "pm10",
+    "station_time": "2027-01-01 19:00:00",
     "feed_source": "changzhou",
     "advice": {
       "summary": "空气清新，非常适宜各类户外活动与开窗通风",
@@ -125,8 +125,8 @@
     },
     {
       "date": "2027-01-01",
-      "aqi": 21,
-      "pm25": 13,
+      "aqi": 26,
+      "pm25": 21,
       "temp": 12
     }
   ],
@@ -207,6 +207,12 @@
       "t": "2027-01-01 10:34",
       "aqi": 21,
       "pm25": 13,
+      "temp": 12
+    },
+    {
+      "t": "2027-01-01 20:29",
+      "aqi": 26,
+      "pm25": 21,
       "temp": 12
     }
   ],

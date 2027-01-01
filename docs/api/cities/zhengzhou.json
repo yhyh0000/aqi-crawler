@@ -2,26 +2,26 @@
   "city": "郑州",
   "en": "zhengzhou",
   "region": "华中",
-  "update_time_bjt": "2027-01-01 10:34",
+  "update_time_bjt": "2027-01-01 20:29",
   "latest": {
     "city": "郑州",
     "en": "zhengzhou",
     "region": "华中",
-    "aqi": 54,
+    "aqi": 55,
     "level": "良",
     "level_key": "moderate",
     "icon": "🟡",
-    "pm25": 53,
-    "pm10": 54,
-    "o3": 17.1,
-    "no2": 7.8,
-    "so2": 2.6,
-    "co": 2.8,
-    "temp": -1,
-    "humidity": 31,
+    "pm25": 55,
+    "pm10": 32,
+    "o3": 27.7,
+    "no2": 5.5,
+    "so2": 2.1,
+    "co": 4.6,
+    "temp": 3,
+    "humidity": 15,
     "wind": 3.6,
-    "dominant": "pm10",
-    "station_time": "2027-01-01 10:00:00",
+    "dominant": "pm25",
+    "station_time": "2027-01-01 19:00:00",
     "feed_source": "zhengzhou",
     "advice": {
       "summary": "空气质量良好，大多数人群可正常户外运动",
@@ -275,9 +275,9 @@
     },
     {
       "date": "2027-01-01",
-      "aqi": 54,
-      "pm25": 53,
-      "temp": -1
+      "aqi": 55,
+      "pm25": 55,
+      "temp": 3
     }
   ],
   "hourly_recent": [
@@ -526,6 +526,12 @@
       "aqi": 54,
       "pm25": 53,
       "temp": -1
+    },
+    {
+      "t": "2027-01-01 20:29",
+      "aqi": 55,
+      "pm25": 55,
+      "temp": 3
     }
   ],
   "badge_svg_url": "https://yhyh0000.github.io/aqi-crawler/badges/zhengzhou.svg"

@@ -2,26 +2,26 @@
   "city": "洛阳",
   "en": "luoyang",
   "region": "华中",
-  "update_time_bjt": "2027-01-01 10:34",
+  "update_time_bjt": "2027-01-01 20:29",
   "latest": {
     "city": "洛阳",
     "en": "luoyang",
     "region": "华中",
-    "aqi": 66,
+    "aqi": 59,
     "level": "良",
     "level_key": "moderate",
     "icon": "🟡",
-    "pm25": 57,
-    "pm10": 66,
-    "o3": 19.9,
-    "no2": 7.4,
-    "so2": 6.6,
-    "co": 4.6,
+    "pm25": 59,
+    "pm10": 36,
+    "o3": 30.5,
+    "no2": 6,
+    "so2": 6.1,
+    "co": 3.7,
     "temp": 10.5,
-    "humidity": 66,
-    "wind": 1.6,
-    "dominant": "pm10",
-    "station_time": "2027-01-01 10:00:00",
+    "humidity": 61.5,
+    "wind": 6.5,
+    "dominant": "pm25",
+    "station_time": "2027-01-01 19:00:00",
     "feed_source": "luoyang",
     "advice": {
       "summary": "空气质量良好，大多数人群可正常户外运动",
@@ -125,8 +125,8 @@
     },
     {
       "date": "2027-01-01",
-      "aqi": 66,
-      "pm25": 57,
+      "aqi": 59,
+      "pm25": 59,
       "temp": 10.5
     }
   ],
@@ -207,6 +207,12 @@
       "t": "2027-01-01 10:34",
       "aqi": 66,
       "pm25": 57,
+      "temp": 10.5
+    },
+    {
+      "t": "2027-01-01 20:29",
+      "aqi": 59,
+      "pm25": 59,
       "temp": 10.5
     }
   ],

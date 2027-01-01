@@ -2,26 +2,26 @@
   "city": "哈尔滨",
   "en": "harbin",
   "region": "东北",
-  "update_time_bjt": "2027-01-01 10:34",
+  "update_time_bjt": "2027-01-01 20:29",
   "latest": {
     "city": "哈尔滨",
     "en": "harbin",
     "region": "东北",
-    "aqi": 61,
+    "aqi": 80,
     "level": "良",
     "level_key": "moderate",
     "icon": "🟡",
-    "pm25": 61,
-    "pm10": 22,
-    "o3": 22,
-    "no2": 6,
-    "so2": 2.1,
-    "co": 7.3,
-    "temp": -19,
+    "pm25": 80,
+    "pm10": 30,
+    "o3": 20.4,
+    "no2": 8.7,
+    "so2": 3.6,
+    "co": 6.4,
+    "temp": -21,
     "humidity": 64,
-    "wind": 3.6,
+    "wind": 2.5,
     "dominant": "pm25",
-    "station_time": "2027-01-01 10:00:00",
+    "station_time": "2027-01-01 20:00:00",
     "feed_source": "harbin",
     "advice": {
       "summary": "空气质量良好，大多数人群可正常户外运动",
@@ -275,9 +275,9 @@
     },
     {
       "date": "2027-01-01",
-      "aqi": 61,
-      "pm25": 61,
-      "temp": -19
+      "aqi": 80,
+      "pm25": 80,
+      "temp": -21
     }
   ],
   "hourly_recent": [
@@ -526,6 +526,12 @@
       "aqi": 61,
       "pm25": 61,
       "temp": -19
+    },
+    {
+      "t": "2027-01-01 20:29",
+      "aqi": 80,
+      "pm25": 80,
+      "temp": -21
     }
   ],
   "badge_svg_url": "https://yhyh0000.github.io/aqi-crawler/badges/harbin.svg"

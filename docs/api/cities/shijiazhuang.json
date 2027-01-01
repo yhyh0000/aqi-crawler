@@ -2,33 +2,33 @@
   "city": "石家庄",
   "en": "shijiazhuang",
   "region": "华北",
-  "update_time_bjt": "2027-01-01 10:34",
+  "update_time_bjt": "2027-01-01 20:29",
   "latest": {
     "city": "石家庄",
     "en": "shijiazhuang",
     "region": "华北",
-    "aqi": 44,
-    "level": "优",
-    "level_key": "good",
-    "icon": "🟢",
-    "pm25": 9,
-    "pm10": 44,
-    "o3": 20.8,
-    "no2": 7.4,
-    "so2": 4.6,
-    "co": 5.5,
+    "aqi": 65,
+    "level": "良",
+    "level_key": "moderate",
+    "icon": "🟡",
+    "pm25": 65,
+    "pm10": 47,
+    "o3": 15.1,
+    "no2": 16.5,
+    "so2": 2.6,
+    "co": 6.4,
     "temp": -3,
-    "humidity": 27,
-    "wind": 3.6,
-    "dominant": "pm10",
-    "station_time": "2027-01-01 10:00:00",
+    "humidity": 25,
+    "wind": 0.5,
+    "dominant": "pm25",
+    "station_time": "2027-01-01 19:00:00",
     "feed_source": "shijiazhuang",
     "advice": {
-      "summary": "空气清新，非常适宜各类户外活动与开窗通风",
-      "outdoor": "非常适宜",
-      "window": "建议开窗",
-      "mask": "无需佩戴",
-      "purifier": "无需开启"
+      "summary": "空气质量良好，大多数人群可正常户外运动",
+      "outdoor": "适宜运动",
+      "window": "可适当通风",
+      "mask": "一般无需",
+      "purifier": "敏感人群可选"
     }
   },
   "forecast_daily": [
@@ -275,8 +275,8 @@
     },
     {
       "date": "2027-01-01",
-      "aqi": 44,
-      "pm25": 9,
+      "aqi": 65,
+      "pm25": 65,
       "temp": -3
     }
   ],
@@ -525,6 +525,12 @@
       "t": "2027-01-01 10:34",
       "aqi": 44,
       "pm25": 9,
+      "temp": -3
+    },
+    {
+      "t": "2027-01-01 20:29",
+      "aqi": 65,
+      "pm25": 65,
       "temp": -3
     }
   ],

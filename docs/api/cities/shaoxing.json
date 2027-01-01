@@ -2,7 +2,7 @@
   "city": "绍兴",
   "en": "shaoxing",
   "region": "华东",
-  "update_time_bjt": "2027-01-01 10:34",
+  "update_time_bjt": "2027-01-01 20:29",
   "latest": {
     "city": "绍兴",
     "en": "shaoxing",
@@ -12,16 +12,16 @@
     "level_key": "moderate",
     "icon": "🟡",
     "pm25": 85,
-    "pm10": 40,
-    "o3": 19.5,
-    "no2": 8.3,
-    "so2": 3.6,
+    "pm10": 42,
+    "o3": 16.3,
+    "no2": 14.2,
+    "so2": 4.1,
     "co": 7.3,
-    "temp": 2.5,
-    "humidity": 53,
-    "wind": 4.6,
+    "temp": 2,
+    "humidity": 43,
+    "wind": 2.5,
     "dominant": "pm25",
-    "station_time": "2027-01-01 08:00:00",
+    "station_time": "2027-01-01 19:00:00",
     "feed_source": "shaoxing",
     "advice": {
       "summary": "空气质量良好，大多数人群可正常户外运动",
@@ -127,7 +127,7 @@
       "date": "2027-01-01",
       "aqi": 85,
       "pm25": 85,
-      "temp": 2.5
+      "temp": 2
     }
   ],
   "hourly_recent": [
@@ -208,6 +208,12 @@
       "aqi": 85,
       "pm25": 85,
       "temp": 2.5
+    },
+    {
+      "t": "2027-01-01 20:29",
+      "aqi": 85,
+      "pm25": 85,
+      "temp": 2
     }
   ],
   "badge_svg_url": "https://yhyh0000.github.io/aqi-crawler/badges/shaoxing.svg"

@@ -2,33 +2,33 @@
   "city": "喀什",
   "en": "kashi",
   "region": "西北",
-  "update_time_bjt": "2027-01-01 10:34",
+  "update_time_bjt": "2027-01-01 20:29",
   "latest": {
     "city": "喀什",
     "en": "kashi",
     "region": "西北",
-    "aqi": 151,
-    "level": "中度污染",
-    "level_key": "unhealthy",
-    "icon": "🔴",
-    "pm25": 151,
-    "pm10": 59,
-    "o3": 4.9,
-    "no2": 24.3,
-    "so2": 2.6,
-    "co": 13.6,
-    "temp": -11,
-    "humidity": 72,
-    "wind": 2.5,
+    "aqi": 124,
+    "level": "轻度污染",
+    "level_key": "usg",
+    "icon": "🟠",
+    "pm25": 124,
+    "pm10": 53,
+    "o3": 32.5,
+    "no2": 3.2,
+    "so2": 5.1,
+    "co": 5.5,
+    "temp": -3,
+    "humidity": 49,
+    "wind": 0.5,
     "dominant": "pm25",
-    "station_time": "2027-01-01 10:00:00",
+    "station_time": "2027-01-01 19:00:00",
     "feed_source": "kashi",
     "advice": {
-      "summary": "中度污染，外出建议佩戴防护口罩，尽量转为室内活动",
-      "outdoor": "不建议户外",
-      "window": "尽量关闭",
-      "mask": "建议佩戴 KN95",
-      "purifier": "建议中高档"
+      "summary": "轻度污染，儿童、老人及呼吸敏感人群应减少长时间户外剧烈运动",
+      "outdoor": "减少剧烈运动",
+      "window": "短时通风",
+      "mask": "敏感人群佩戴",
+      "purifier": "建议开启"
     }
   },
   "forecast_daily": [
@@ -125,9 +125,9 @@
     },
     {
       "date": "2027-01-01",
-      "aqi": 151,
-      "pm25": 151,
-      "temp": -11
+      "aqi": 124,
+      "pm25": 124,
+      "temp": -3
     }
   ],
   "hourly_recent": [
@@ -208,6 +208,12 @@
       "aqi": 151,
       "pm25": 151,
       "temp": -11
+    },
+    {
+      "t": "2027-01-01 20:29",
+      "aqi": 124,
+      "pm25": 124,
+      "temp": -3
     }
   ],
   "badge_svg_url": "https://yhyh0000.github.io/aqi-crawler/badges/kashi.svg"

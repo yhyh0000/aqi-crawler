@@ -2,33 +2,33 @@
   "city": "金华",
   "en": "jinhua",
   "region": "华东",
-  "update_time_bjt": "2027-01-01 10:34",
+  "update_time_bjt": "2027-01-01 20:29",
   "latest": {
     "city": "金华",
     "en": "jinhua",
     "region": "华东",
-    "aqi": 155,
-    "level": "中度污染",
-    "level_key": "unhealthy",
-    "icon": "🔴",
-    "pm25": 155,
-    "pm10": 65,
-    "o3": 18.7,
-    "no2": 9.2,
-    "so2": 4.1,
-    "co": 5.5,
+    "aqi": 127,
+    "level": "轻度污染",
+    "level_key": "usg",
+    "icon": "🟠",
+    "pm25": 127,
+    "pm10": 60,
+    "o3": 28.5,
+    "no2": 12.4,
+    "so2": 4.6,
+    "co": 6.4,
     "temp": 13.6,
     "humidity": 96.2,
     "wind": 2,
     "dominant": "pm25",
-    "station_time": "2027-01-01 08:00:00",
+    "station_time": "2027-01-01 19:00:00",
     "feed_source": "jinhua",
     "advice": {
-      "summary": "中度污染，外出建议佩戴防护口罩，尽量转为室内活动",
-      "outdoor": "不建议户外",
-      "window": "尽量关闭",
-      "mask": "建议佩戴 KN95",
-      "purifier": "建议中高档"
+      "summary": "轻度污染，儿童、老人及呼吸敏感人群应减少长时间户外剧烈运动",
+      "outdoor": "减少剧烈运动",
+      "window": "短时通风",
+      "mask": "敏感人群佩戴",
+      "purifier": "建议开启"
     }
   },
   "forecast_daily": [
@@ -125,8 +125,8 @@
     },
     {
       "date": "2027-01-01",
-      "aqi": 155,
-      "pm25": 155,
+      "aqi": 127,
+      "pm25": 127,
       "temp": 13.6
     }
   ],
@@ -207,6 +207,12 @@
       "t": "2027-01-01 10:34",
       "aqi": 155,
       "pm25": 155,
+      "temp": 13.6
+    },
+    {
+      "t": "2027-01-01 20:29",
+      "aqi": 127,
+      "pm25": 127,
       "temp": 13.6
     }
   ],

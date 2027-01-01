@@ -2,7 +2,7 @@
   "city": "扬州",
   "en": "yangzhou",
   "region": "华东",
-  "update_time_bjt": "2027-01-01 10:34",
+  "update_time_bjt": "2027-01-01 20:29",
   "latest": {
     "city": "扬州",
     "en": "yangzhou",
@@ -11,17 +11,17 @@
     "level": "优",
     "level_key": "good",
     "icon": "🟢",
-    "pm25": 5,
-    "pm10": 13,
-    "o3": 24.8,
-    "no2": 1.4,
-    "so2": 3.1,
-    "co": 5.5,
-    "temp": 1,
-    "humidity": 34,
-    "wind": 2.5,
-    "dominant": "o3",
-    "station_time": "2027-01-01 09:00:00",
+    "pm25": 21,
+    "pm10": 25,
+    "o3": 22.8,
+    "no2": 4.6,
+    "so2": 2.1,
+    "co": 7.3,
+    "temp": 0,
+    "humidity": 36,
+    "wind": 1.5,
+    "dominant": "pm10",
+    "station_time": "2027-01-01 19:00:00",
     "feed_source": "yangzhou",
     "advice": {
       "summary": "空气清新，非常适宜各类户外活动与开窗通风",
@@ -126,8 +126,8 @@
     {
       "date": "2027-01-01",
       "aqi": 25,
-      "pm25": 5,
-      "temp": 1
+      "pm25": 21,
+      "temp": 0
     }
   ],
   "hourly_recent": [
@@ -208,6 +208,12 @@
       "aqi": 25,
       "pm25": 5,
       "temp": 1
+    },
+    {
+      "t": "2027-01-01 20:29",
+      "aqi": 25,
+      "pm25": 21,
+      "temp": 0
     }
   ],
   "badge_svg_url": "https://yhyh0000.github.io/aqi-crawler/badges/yangzhou.svg"
