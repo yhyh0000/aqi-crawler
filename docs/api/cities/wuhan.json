@@ -2,109 +2,103 @@
   "city": "武汉",
   "en": "wuhan",
   "region": "华中",
-  "update_time_bjt": "2027-01-01 20:29",
+  "update_time_bjt": "2027-01-02 05:14",
   "latest": {
     "city": "武汉",
     "en": "wuhan",
     "region": "华中",
-    "aqi": 109,
-    "level": "轻度污染",
-    "level_key": "usg",
-    "icon": "🟠",
-    "pm25": 109,
-    "pm10": 36,
-    "o3": 26.9,
-    "no2": 9.2,
-    "so2": 4.1,
-    "co": 2.8,
-    "temp": 5,
-    "humidity": 35,
+    "aqi": 93,
+    "level": "良",
+    "level_key": "moderate",
+    "icon": "🟡",
+    "pm25": 93,
+    "pm10": 35,
+    "o3": 21.6,
+    "no2": 10.1,
+    "so2": 3.1,
+    "co": 3.7,
+    "temp": 3,
+    "humidity": 64,
     "wind": 0.5,
     "dominant": "pm25",
-    "station_time": "2027-01-01 19:00:00",
+    "station_time": "2027-01-02 04:00:00",
     "feed_source": "wuhan",
     "advice": {
-      "summary": "轻度污染，儿童、老人及呼吸敏感人群应减少长时间户外剧烈运动",
-      "outdoor": "减少剧烈运动",
-      "window": "短时通风",
-      "mask": "敏感人群佩戴",
-      "purifier": "建议开启"
+      "summary": "空气质量良好，大多数人群可正常户外运动",
+      "outdoor": "适宜运动",
+      "window": "可适当通风",
+      "mask": "一般无需",
+      "purifier": "敏感人群可选"
     }
   },
   "forecast_daily": [
     {
-      "day": "2027-01-01",
-      "pm25": {
-        "avg": 78,
-        "min": 68,
-        "max": 138
-      },
-      "pm10": {
-        "avg": 23,
-        "min": 19,
-        "max": 46
-      }
-    },
-    {
       "day": "2027-01-02",
       "pm25": {
-        "avg": 111,
-        "min": 68,
+        "avg": 122,
+        "min": 88,
         "max": 138
       },
       "pm10": {
-        "avg": 36,
-        "min": 19,
+        "avg": 41,
+        "min": 28,
         "max": 46
       }
     },
     {
       "day": "2027-01-03",
       "pm25": {
-        "avg": 144,
-        "min": 103,
+        "avg": 151,
+        "min": 136,
         "max": 158
       },
       "pm10": {
-        "avg": 50,
-        "min": 34,
+        "avg": 53,
+        "min": 45,
         "max": 58
       }
     },
     {
       "day": "2027-01-04",
       "pm25": {
-        "avg": 127,
+        "avg": 118,
         "min": 68,
-        "max": 170
+        "max": 157
       },
       "pm10": {
-        "avg": 46,
+        "avg": 39,
         "min": 19,
-        "max": 69
+        "max": 57
       }
     },
     {
       "day": "2027-01-05",
       "pm25": {
-        "avg": 131,
-        "min": 89,
+        "avg": 143,
+        "min": 129,
+        "max": 159
+      },
+      "pm10": {
+        "avg": 49,
+        "min": 43,
+        "max": 58
+      }
+    },
+    {
+      "day": "2027-01-06",
+      "pm25": {
+        "avg": 74,
+        "min": 42,
         "max": 138
       },
       "pm10": {
-        "avg": 43,
-        "min": 28,
+        "avg": 22,
+        "min": 10,
         "max": 46
       }
     }
   ],
   "daily_30d": [
-    {
-      "date": "2026-12-03",
-      "aqi": 163,
-      "pm25": 163,
-      "temp": 20
-    },
     {
       "date": "2026-12-04",
       "aqi": 151,
@@ -278,6 +272,12 @@
       "aqi": 109,
       "pm25": 109,
       "temp": 5
+    },
+    {
+      "date": "2027-01-02",
+      "aqi": 93,
+      "pm25": 93,
+      "temp": 3
     }
   ],
   "hourly_recent": [
@@ -532,6 +532,12 @@
       "aqi": 109,
       "pm25": 109,
       "temp": 5
+    },
+    {
+      "t": "2027-01-02 05:14",
+      "aqi": 93,
+      "pm25": 93,
+      "temp": 3
     }
   ],
   "badge_svg_url": "https://yhyh0000.github.io/aqi-crawler/badges/wuhan.svg"

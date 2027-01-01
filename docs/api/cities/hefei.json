@@ -2,26 +2,26 @@
   "city": "合肥",
   "en": "hefei",
   "region": "华东",
-  "update_time_bjt": "2027-01-01 20:29",
+  "update_time_bjt": "2027-01-02 05:14",
   "latest": {
     "city": "合肥",
     "en": "hefei",
     "region": "华东",
-    "aqi": 36,
+    "aqi": 42,
     "level": "优",
     "level_key": "good",
     "icon": "🟢",
-    "pm25": 13,
-    "pm10": 36,
-    "o3": 17.9,
-    "no2": 11.9,
+    "pm25": 38,
+    "pm10": 42,
+    "o3": 7.4,
+    "no2": 21.5,
     "so2": 5.1,
-    "co": 1.9,
-    "temp": 0,
-    "humidity": 34,
-    "wind": 1.5,
+    "co": 2.8,
+    "temp": -1,
+    "humidity": 59,
+    "wind": 2.5,
     "dominant": "pm10",
-    "station_time": "2027-01-01 19:00:00",
+    "station_time": "2027-01-02 04:00:00",
     "feed_source": "hefei",
     "advice": {
       "summary": "空气清新，非常适宜各类户外活动与开窗通风",
@@ -33,78 +33,72 @@
   },
   "forecast_daily": [
     {
-      "day": "2027-01-01",
+      "day": "2027-01-02",
       "pm25": {
-        "avg": 72,
+        "avg": 75,
         "min": 68,
-        "max": 118
+        "max": 86
       },
       "pm10": {
         "avg": 21,
         "min": 19,
-        "max": 40
-      }
-    },
-    {
-      "day": "2027-01-02",
-      "pm25": {
-        "avg": 76,
-        "min": 68,
-        "max": 89
-      },
-      "pm10": {
-        "avg": 23,
-        "min": 19,
-        "max": 28
+        "max": 27
       }
     },
     {
       "day": "2027-01-03",
       "pm25": {
-        "avg": 81,
+        "avg": 77,
         "min": 68,
-        "max": 89
+        "max": 86
       },
       "pm10": {
-        "avg": 27,
+        "avg": 23,
         "min": 19,
-        "max": 35
+        "max": 27
       }
     },
     {
       "day": "2027-01-04",
       "pm25": {
-        "avg": 106,
-        "min": 83,
+        "avg": 94,
+        "min": 68,
         "max": 138
       },
       "pm10": {
-        "avg": 34,
-        "min": 27,
+        "avg": 30,
+        "min": 19,
         "max": 46
       }
     },
     {
       "day": "2027-01-05",
       "pm25": {
-        "avg": 112,
-        "min": 82,
+        "avg": 124,
+        "min": 89,
+        "max": 157
+      },
+      "pm10": {
+        "avg": 41,
+        "min": 28,
+        "max": 57
+      }
+    },
+    {
+      "day": "2027-01-06",
+      "pm25": {
+        "avg": 80,
+        "min": 42,
         "max": 138
       },
       "pm10": {
-        "avg": 36,
-        "min": 21,
+        "avg": 25,
+        "min": 10,
         "max": 46
       }
     }
   ],
   "daily_30d": [
-    {
-      "date": "2026-12-03",
-      "aqi": 222,
-      "pm25": 222,
-      "temp": 13
-    },
     {
       "date": "2026-12-04",
       "aqi": 157,
@@ -278,6 +272,12 @@
       "aqi": 36,
       "pm25": 13,
       "temp": 0
+    },
+    {
+      "date": "2027-01-02",
+      "aqi": 42,
+      "pm25": 38,
+      "temp": -1
     }
   ],
   "hourly_recent": [
@@ -532,6 +532,12 @@
       "aqi": 36,
       "pm25": 13,
       "temp": 0
+    },
+    {
+      "t": "2027-01-02 05:14",
+      "aqi": 42,
+      "pm25": 38,
+      "temp": -1
     }
   ],
   "badge_svg_url": "https://yhyh0000.github.io/aqi-crawler/badges/hefei.svg"

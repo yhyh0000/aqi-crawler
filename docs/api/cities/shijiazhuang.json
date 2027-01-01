@@ -2,26 +2,26 @@
   "city": "石家庄",
   "en": "shijiazhuang",
   "region": "华北",
-  "update_time_bjt": "2027-01-01 20:29",
+  "update_time_bjt": "2027-01-02 05:14",
   "latest": {
     "city": "石家庄",
     "en": "shijiazhuang",
     "region": "华北",
-    "aqi": 65,
+    "aqi": 53,
     "level": "良",
     "level_key": "moderate",
     "icon": "🟡",
-    "pm25": 65,
-    "pm10": 47,
-    "o3": 15.1,
-    "no2": 16.5,
-    "so2": 2.6,
-    "co": 6.4,
-    "temp": -3,
-    "humidity": 25,
+    "pm25": 53,
+    "pm10": 39,
+    "o3": 21.6,
+    "no2": 7.4,
+    "so2": 5.6,
+    "co": 3.7,
+    "temp": -6,
+    "humidity": 45,
     "wind": 0.5,
     "dominant": "pm25",
-    "station_time": "2027-01-01 19:00:00",
+    "station_time": "2027-01-02 04:00:00",
     "feed_source": "shijiazhuang",
     "advice": {
       "summary": "空气质量良好，大多数人群可正常户外运动",
@@ -33,78 +33,72 @@
   },
   "forecast_daily": [
     {
-      "day": "2027-01-01",
-      "pm25": {
-        "avg": 53,
-        "min": 26,
-        "max": 58
-      },
-      "pm10": {
-        "avg": 13,
-        "min": 5,
-        "max": 15
-      }
-    },
-    {
       "day": "2027-01-02",
       "pm25": {
-        "avg": 76,
-        "min": 58,
-        "max": 91
+        "avg": 75,
+        "min": 51,
+        "max": 89
       },
       "pm10": {
-        "avg": 23,
-        "min": 15,
-        "max": 29
+        "avg": 22,
+        "min": 12,
+        "max": 28
       }
     },
     {
       "day": "2027-01-03",
       "pm25": {
-        "avg": 86,
+        "avg": 82,
         "min": 68,
-        "max": 138
+        "max": 115
       },
       "pm10": {
-        "avg": 27,
+        "avg": 25,
         "min": 19,
-        "max": 46
+        "max": 38
       }
     },
     {
       "day": "2027-01-04",
       "pm25": {
-        "avg": 83,
-        "min": 42,
+        "avg": 94,
+        "min": 68,
         "max": 138
       },
       "pm10": {
-        "avg": 25,
-        "min": 10,
+        "avg": 30,
+        "min": 19,
         "max": 46
       }
     },
     {
       "day": "2027-01-05",
       "pm25": {
-        "avg": 69,
-        "min": 42,
-        "max": 89
+        "avg": 127,
+        "min": 69,
+        "max": 138
       },
       "pm10": {
-        "avg": 20,
-        "min": 10,
-        "max": 28
+        "avg": 42,
+        "min": 20,
+        "max": 46
+      }
+    },
+    {
+      "day": "2027-01-06",
+      "pm25": {
+        "avg": 49,
+        "min": 21,
+        "max": 79
+      },
+      "pm10": {
+        "avg": 13,
+        "min": 1,
+        "max": 24
       }
     }
   ],
   "daily_30d": [
-    {
-      "date": "2026-12-03",
-      "aqi": 126,
-      "pm25": 9,
-      "temp": 7
-    },
     {
       "date": "2026-12-04",
       "aqi": 163,
@@ -278,6 +272,12 @@
       "aqi": 65,
       "pm25": 65,
       "temp": -3
+    },
+    {
+      "date": "2027-01-02",
+      "aqi": 53,
+      "pm25": 53,
+      "temp": -6
     }
   ],
   "hourly_recent": [
@@ -532,6 +532,12 @@
       "aqi": 65,
       "pm25": 65,
       "temp": -3
+    },
+    {
+      "t": "2027-01-02 05:14",
+      "aqi": 53,
+      "pm25": 53,
+      "temp": -6
     }
   ],
   "badge_svg_url": "https://yhyh0000.github.io/aqi-crawler/badges/shijiazhuang.svg"

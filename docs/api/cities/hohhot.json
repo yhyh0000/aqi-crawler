@@ -2,26 +2,26 @@
   "city": "呼和浩特",
   "en": "hohhot",
   "region": "华北",
-  "update_time_bjt": "2027-01-01 20:29",
+  "update_time_bjt": "2027-01-02 05:14",
   "latest": {
     "city": "呼和浩特",
     "en": "hohhot",
     "region": "华北",
-    "aqi": 87,
+    "aqi": 76,
     "level": "良",
     "level_key": "moderate",
     "icon": "🟡",
-    "pm25": 87,
-    "pm10": 49,
-    "o3": 15.9,
-    "no2": 8.3,
-    "so2": 2.6,
+    "pm25": 76,
+    "pm10": 42,
+    "o3": 9.8,
+    "no2": 9.6,
+    "so2": 2.1,
     "co": 5.5,
-    "temp": -16,
-    "humidity": 65,
-    "wind": 1.5,
+    "temp": -15,
+    "humidity": 60,
+    "wind": 6.6,
     "dominant": "pm25",
-    "station_time": "2027-01-01 19:00:00",
+    "station_time": "2027-01-02 04:00:00",
     "feed_source": "hohhot",
     "advice": {
       "summary": "空气质量良好，大多数人群可正常户外运动",
@@ -33,53 +33,40 @@
   },
   "forecast_daily": [
     {
-      "day": "2027-01-01",
-      "pm25": {
-        "avg": 37,
-        "min": 24,
-        "max": 42
-      },
-      "pm10": {
-        "avg": 9,
-        "min": 3,
-        "max": 10
-      }
-    },
-    {
       "day": "2027-01-02",
       "pm25": {
-        "avg": 42,
-        "min": 31,
-        "max": 42
+        "avg": 48,
+        "min": 30,
+        "max": 68
       },
       "pm10": {
-        "avg": 10,
+        "avg": 12,
         "min": 8,
-        "max": 10
+        "max": 19
       }
     },
     {
       "day": "2027-01-03",
       "pm25": {
-        "avg": 47,
-        "min": 23,
+        "avg": 45,
+        "min": 31,
         "max": 68
       },
       "pm10": {
-        "avg": 11,
-        "min": 2,
+        "avg": 14,
+        "min": 8,
         "max": 19
       }
     },
     {
       "day": "2027-01-04",
       "pm25": {
-        "avg": 27,
+        "avg": 28,
         "min": 14,
-        "max": 31
+        "max": 42
       },
       "pm10": {
-        "avg": 6,
+        "avg": 5,
         "min": 1,
         "max": 10
       }
@@ -87,24 +74,31 @@
     {
       "day": "2027-01-05",
       "pm25": {
-        "avg": 26,
+        "avg": 40,
         "min": 1,
         "max": 68
       },
       "pm10": {
-        "avg": 6,
+        "avg": 11,
         "min": 1,
         "max": 19
+      }
+    },
+    {
+      "day": "2027-01-06",
+      "pm25": {
+        "avg": 29,
+        "min": 13,
+        "max": 42
+      },
+      "pm10": {
+        "avg": 6,
+        "min": 1,
+        "max": 10
       }
     }
   ],
   "daily_30d": [
-    {
-      "date": "2026-12-03",
-      "aqi": 24,
-      "pm25": 9,
-      "temp": -2
-    },
     {
       "date": "2026-12-04",
       "aqi": 80,
@@ -278,6 +272,12 @@
       "aqi": 87,
       "pm25": 87,
       "temp": -16
+    },
+    {
+      "date": "2027-01-02",
+      "aqi": 76,
+      "pm25": 76,
+      "temp": -15
     }
   ],
   "hourly_recent": [
@@ -532,6 +532,12 @@
       "aqi": 87,
       "pm25": 87,
       "temp": -16
+    },
+    {
+      "t": "2027-01-02 05:14",
+      "aqi": 76,
+      "pm25": 76,
+      "temp": -15
     }
   ],
   "badge_svg_url": "https://yhyh0000.github.io/aqi-crawler/badges/hohhot.svg"

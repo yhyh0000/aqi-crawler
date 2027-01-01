@@ -2,97 +2,97 @@
   "city": "广州",
   "en": "guangzhou",
   "region": "华南",
-  "update_time_bjt": "2027-01-01 20:29",
+  "update_time_bjt": "2027-01-02 05:14",
   "latest": {
     "city": "广州",
     "en": "guangzhou",
     "region": "华南",
-    "aqi": 152,
-    "level": "中度污染",
-    "level_key": "unhealthy",
-    "icon": "🔴",
-    "pm25": 152,
-    "pm10": 66,
-    "o3": 32.9,
-    "no2": 15.1,
-    "so2": 3.6,
-    "co": 7.3,
-    "temp": 15,
-    "humidity": 47,
-    "wind": 3.6,
+    "aqi": 119,
+    "level": "轻度污染",
+    "level_key": "usg",
+    "icon": "🟠",
+    "pm25": 119,
+    "pm10": 52,
+    "o3": 35.8,
+    "no2": 7.8,
+    "so2": 2.6,
+    "co": 5.5,
+    "temp": 13,
+    "humidity": 43,
+    "wind": 2,
     "dominant": "pm25",
-    "station_time": "2027-01-01 19:00:00",
+    "station_time": "2027-01-02 04:00:00",
     "feed_source": "@8318",
     "advice": {
-      "summary": "中度污染，外出建议佩戴防护口罩，尽量转为室内活动",
-      "outdoor": "不建议户外",
-      "window": "尽量关闭",
-      "mask": "建议佩戴 KN95",
-      "purifier": "建议中高档"
+      "summary": "轻度污染，儿童、老人及呼吸敏感人群应减少长时间户外剧烈运动",
+      "outdoor": "减少剧烈运动",
+      "window": "短时通风",
+      "mask": "敏感人群佩戴",
+      "purifier": "建议开启"
     }
   },
   "forecast_daily": [
     {
-      "day": "2027-01-01",
-      "pm25": {
-        "avg": 140,
-        "min": 138,
-        "max": 159
-      },
-      "pm10": {
-        "avg": 47,
-        "min": 46,
-        "max": 58
-      }
-    },
-    {
       "day": "2027-01-02",
       "pm25": {
-        "avg": 112,
+        "avg": 118,
         "min": 89,
         "max": 138
       },
       "pm10": {
-        "avg": 38,
-        "min": 23,
+        "avg": 39,
+        "min": 28,
         "max": 46
       }
     },
     {
       "day": "2027-01-03",
       "pm25": {
-        "avg": 104,
+        "avg": 98,
         "min": 89,
         "max": 138
       },
       "pm10": {
         "avg": 34,
-        "min": 23,
+        "min": 28,
         "max": 46
       }
     },
     {
       "day": "2027-01-04",
       "pm25": {
-        "avg": 138,
-        "min": 138,
-        "max": 139
+        "avg": 137,
+        "min": 118,
+        "max": 138
       },
       "pm10": {
         "avg": 46,
-        "min": 46,
-        "max": 47
+        "min": 39,
+        "max": 46
       }
     },
     {
       "day": "2027-01-05",
       "pm25": {
-        "avg": 130,
+        "avg": 137,
+        "min": 118,
+        "max": 138
+      },
+      "pm10": {
+        "avg": 46,
+        "min": 46,
+        "max": 46
+      }
+    },
+    {
+      "day": "2027-01-06",
+      "pm25": {
+        "avg": 124,
         "min": 89,
         "max": 138
       },
       "pm10": {
-        "avg": 43,
+        "avg": 41,
         "min": 28,
         "max": 46
       }
@@ -128,6 +128,12 @@
       "aqi": 152,
       "pm25": 152,
       "temp": 15
+    },
+    {
+      "date": "2027-01-02",
+      "aqi": 119,
+      "pm25": 119,
+      "temp": 13
     }
   ],
   "hourly_recent": [
@@ -208,6 +214,12 @@
       "aqi": 152,
       "pm25": 152,
       "temp": 15
+    },
+    {
+      "t": "2027-01-02 05:14",
+      "aqi": 119,
+      "pm25": 119,
+      "temp": 13
     }
   ],
   "badge_svg_url": "https://yhyh0000.github.io/aqi-crawler/badges/guangzhou.svg"

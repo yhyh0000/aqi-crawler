@@ -2,26 +2,26 @@
   "city": "保定",
   "en": "baoding",
   "region": "华北",
-  "update_time_bjt": "2027-01-01 20:29",
+  "update_time_bjt": "2027-01-02 05:14",
   "latest": {
     "city": "保定",
     "en": "baoding",
     "region": "华北",
-    "aqi": 36,
+    "aqi": 39,
     "level": "优",
     "level_key": "good",
     "icon": "🟢",
-    "pm25": 17,
-    "pm10": 36,
-    "o3": 20.8,
-    "no2": 10.6,
-    "so2": 1.6,
-    "co": 3.7,
-    "temp": -3,
-    "humidity": 25,
+    "pm25": 13,
+    "pm10": 39,
+    "o3": 11,
+    "no2": 18.3,
+    "so2": 1.1,
+    "co": 2.8,
+    "temp": -6,
+    "humidity": 45,
     "wind": 0.5,
     "dominant": "pm10",
-    "station_time": "2027-01-01 19:00:00",
+    "station_time": "2027-01-02 04:00:00",
     "feed_source": "baoding",
     "advice": {
       "summary": "空气清新，非常适宜各类户外活动与开窗通风",
@@ -33,27 +33,14 @@
   },
   "forecast_daily": [
     {
-      "day": "2027-01-01",
-      "pm25": {
-        "avg": 67,
-        "min": 35,
-        "max": 80
-      },
-      "pm10": {
-        "avg": 19,
-        "min": 6,
-        "max": 24
-      }
-    },
-    {
       "day": "2027-01-02",
       "pm25": {
-        "avg": 72,
-        "min": 66,
+        "avg": 75,
+        "min": 67,
         "max": 89
       },
       "pm10": {
-        "avg": 21,
+        "avg": 23,
         "min": 19,
         "max": 28
       }
@@ -61,12 +48,12 @@
     {
       "day": "2027-01-03",
       "pm25": {
-        "avg": 83,
+        "avg": 87,
         "min": 68,
-        "max": 89
+        "max": 115
       },
       "pm10": {
-        "avg": 26,
+        "avg": 28,
         "min": 19,
         "max": 38
       }
@@ -74,27 +61,40 @@
     {
       "day": "2027-01-04",
       "pm25": {
-        "avg": 58,
-        "min": 29,
-        "max": 88
+        "avg": 67,
+        "min": 37,
+        "max": 99
       },
       "pm10": {
-        "avg": 16,
-        "min": 7,
-        "max": 28
+        "avg": 19,
+        "min": 9,
+        "max": 33
       }
     },
     {
       "day": "2027-01-05",
       "pm25": {
-        "avg": 63,
-        "min": 21,
-        "max": 89
+        "avg": 126,
+        "min": 74,
+        "max": 136
       },
       "pm10": {
-        "avg": 19,
+        "avg": 42,
+        "min": 22,
+        "max": 46
+      }
+    },
+    {
+      "day": "2027-01-06",
+      "pm25": {
+        "avg": 40,
+        "min": 13,
+        "max": 112
+      },
+      "pm10": {
+        "avg": 9,
         "min": 1,
-        "max": 28
+        "max": 37
       }
     }
   ],
@@ -128,6 +128,12 @@
       "aqi": 36,
       "pm25": 17,
       "temp": -3
+    },
+    {
+      "date": "2027-01-02",
+      "aqi": 39,
+      "pm25": 13,
+      "temp": -6
     }
   ],
   "hourly_recent": [
@@ -214,6 +220,12 @@
       "aqi": 36,
       "pm25": 17,
       "temp": -3
+    },
+    {
+      "t": "2027-01-02 05:14",
+      "aqi": 39,
+      "pm25": 13,
+      "temp": -6
     }
   ],
   "badge_svg_url": "https://yhyh0000.github.io/aqi-crawler/badges/baoding.svg"

@@ -2,26 +2,26 @@
   "city": "长沙",
   "en": "changsha",
   "region": "华中",
-  "update_time_bjt": "2027-01-01 20:29",
+  "update_time_bjt": "2027-01-02 05:14",
   "latest": {
     "city": "长沙",
     "en": "changsha",
     "region": "华中",
-    "aqi": 153,
+    "aqi": 158,
     "level": "中度污染",
     "level_key": "unhealthy",
     "icon": "🔴",
-    "pm25": 153,
-    "pm10": 70,
-    "o3": 39.4,
-    "no2": 10.1,
-    "so2": 3.6,
-    "co": 9.1,
-    "temp": 9,
-    "humidity": 42,
-    "wind": 3.6,
+    "pm25": 158,
+    "pm10": 76,
+    "o3": 21.2,
+    "no2": 12.8,
+    "so2": 3.1,
+    "co": 8.2,
+    "temp": 3,
+    "humidity": 80,
+    "wind": 1.5,
     "dominant": "pm25",
-    "station_time": "2027-01-01 19:00:00",
+    "station_time": "2027-01-02 04:00:00",
     "feed_source": "changsha",
     "advice": {
       "summary": "中度污染，外出建议佩戴防护口罩，尽量转为室内活动",
@@ -33,40 +33,27 @@
   },
   "forecast_daily": [
     {
-      "day": "2027-01-01",
-      "pm25": {
-        "avg": 119,
-        "min": 89,
-        "max": 143
-      },
-      "pm10": {
-        "avg": 39,
-        "min": 28,
-        "max": 48
-      }
-    },
-    {
       "day": "2027-01-02",
       "pm25": {
-        "avg": 92,
+        "avg": 100,
         "min": 68,
-        "max": 122
+        "max": 132
       },
       "pm10": {
-        "avg": 29,
+        "avg": 32,
         "min": 19,
-        "max": 41
+        "max": 44
       }
     },
     {
       "day": "2027-01-03",
       "pm25": {
-        "avg": 119,
-        "min": 89,
+        "avg": 116,
+        "min": 83,
         "max": 153
       },
       "pm10": {
-        "avg": 42,
+        "avg": 39,
         "min": 28,
         "max": 53
       }
@@ -74,37 +61,44 @@
     {
       "day": "2027-01-04",
       "pm25": {
-        "avg": 118,
+        "avg": 121,
         "min": 89,
-        "max": 148
+        "max": 153
       },
       "pm10": {
-        "avg": 40,
+        "avg": 41,
         "min": 28,
-        "max": 50
+        "max": 53
       }
     },
     {
       "day": "2027-01-05",
       "pm25": {
-        "avg": 114,
+        "avg": 140,
         "min": 89,
-        "max": 148
+        "max": 179
       },
       "pm10": {
-        "avg": 37,
+        "avg": 55,
         "min": 28,
-        "max": 50
+        "max": 78
+      }
+    },
+    {
+      "day": "2027-01-06",
+      "pm25": {
+        "avg": 89,
+        "min": 41,
+        "max": 138
+      },
+      "pm10": {
+        "avg": 28,
+        "min": 10,
+        "max": 46
       }
     }
   ],
   "daily_30d": [
-    {
-      "date": "2026-12-03",
-      "aqi": 172,
-      "pm25": 172,
-      "temp": 19
-    },
     {
       "date": "2026-12-04",
       "aqi": 63,
@@ -278,6 +272,12 @@
       "aqi": 153,
       "pm25": 153,
       "temp": 9
+    },
+    {
+      "date": "2027-01-02",
+      "aqi": 158,
+      "pm25": 158,
+      "temp": 3
     }
   ],
   "hourly_recent": [
@@ -532,6 +532,12 @@
       "aqi": 153,
       "pm25": 153,
       "temp": 9
+    },
+    {
+      "t": "2027-01-02 05:14",
+      "aqi": 158,
+      "pm25": 158,
+      "temp": 3
     }
   ],
   "badge_svg_url": "https://yhyh0000.github.io/aqi-crawler/badges/changsha.svg"

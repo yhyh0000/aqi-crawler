@@ -2,58 +2,45 @@
   "city": "三亚",
   "en": "sanya",
   "region": "华南",
-  "update_time_bjt": "2027-01-01 20:29",
+  "update_time_bjt": "2027-01-02 05:14",
   "latest": {
     "city": "三亚",
     "en": "sanya",
     "region": "华南",
-    "aqi": 159,
-    "level": "中度污染",
-    "level_key": "unhealthy",
-    "icon": "🔴",
-    "pm25": 159,
-    "pm10": 51,
-    "o3": 30.5,
-    "no2": 3.7,
-    "so2": 2.1,
-    "co": 5.1,
-    "temp": 24,
-    "humidity": 64,
-    "wind": 6.6,
+    "aqi": 57,
+    "level": "良",
+    "level_key": "moderate",
+    "icon": "🟡",
+    "pm25": 57,
+    "pm10": 16,
+    "o3": 34.2,
+    "no2": 1.4,
+    "so2": 2.6,
+    "co": 3.9,
+    "temp": 21,
+    "humidity": 68,
+    "wind": 1.5,
     "dominant": "pm25",
-    "station_time": "2027-01-01 19:00:00",
+    "station_time": "2027-01-02 04:00:00",
     "feed_source": "sanya",
     "advice": {
-      "summary": "中度污染，外出建议佩戴防护口罩，尽量转为室内活动",
-      "outdoor": "不建议户外",
-      "window": "尽量关闭",
-      "mask": "建议佩戴 KN95",
-      "purifier": "建议中高档"
+      "summary": "空气质量良好，大多数人群可正常户外运动",
+      "outdoor": "适宜运动",
+      "window": "可适当通风",
+      "mask": "一般无需",
+      "purifier": "敏感人群可选"
     }
   },
   "forecast_daily": [
     {
-      "day": "2027-01-01",
-      "pm25": {
-        "avg": 102,
-        "min": 38,
-        "max": 152
-      },
-      "pm10": {
-        "avg": 39,
-        "min": 15,
-        "max": 61
-      }
-    },
-    {
       "day": "2027-01-02",
       "pm25": {
-        "avg": 130,
-        "min": 68,
-        "max": 152
+        "avg": 122,
+        "min": 89,
+        "max": 138
       },
       "pm10": {
-        "avg": 49,
+        "avg": 47,
         "min": 32,
         "max": 60
       }
@@ -61,12 +48,12 @@
     {
       "day": "2027-01-03",
       "pm25": {
-        "avg": 137,
-        "min": 129,
+        "avg": 138,
+        "min": 135,
         "max": 138
       },
       "pm10": {
-        "avg": 52,
+        "avg": 53,
         "min": 46,
         "max": 58
       }
@@ -74,27 +61,40 @@
     {
       "day": "2027-01-04",
       "pm25": {
-        "avg": 82,
+        "avg": 77,
         "min": 68,
-        "max": 129
+        "max": 127
       },
       "pm10": {
-        "avg": 30,
-        "min": 21,
+        "avg": 31,
+        "min": 24,
         "max": 46
       }
     },
     {
       "day": "2027-01-05",
       "pm25": {
-        "avg": 82,
-        "min": 57,
-        "max": 129
+        "avg": 62,
+        "min": 45,
+        "max": 70
       },
       "pm10": {
-        "avg": 37,
-        "min": 22,
-        "max": 50
+        "avg": 26,
+        "min": 19,
+        "max": 32
+      }
+    },
+    {
+      "day": "2027-01-06",
+      "pm25": {
+        "avg": 109,
+        "min": 76,
+        "max": 138
+      },
+      "pm10": {
+        "avg": 44,
+        "min": 32,
+        "max": 53
       }
     }
   ],
@@ -128,6 +128,12 @@
       "aqi": 159,
       "pm25": 159,
       "temp": 24
+    },
+    {
+      "date": "2027-01-02",
+      "aqi": 57,
+      "pm25": 57,
+      "temp": 21
     }
   ],
   "hourly_recent": [
@@ -214,6 +220,12 @@
       "aqi": 159,
       "pm25": 159,
       "temp": 24
+    },
+    {
+      "t": "2027-01-02 05:14",
+      "aqi": 57,
+      "pm25": 57,
+      "temp": 21
     }
   ],
   "badge_svg_url": "https://yhyh0000.github.io/aqi-crawler/badges/sanya.svg"

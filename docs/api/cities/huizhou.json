@@ -2,58 +2,45 @@
   "city": "惠州",
   "en": "huizhou",
   "region": "华南",
-  "update_time_bjt": "2027-01-01 20:29",
+  "update_time_bjt": "2027-01-02 05:14",
   "latest": {
     "city": "惠州",
     "en": "huizhou",
     "region": "华南",
-    "aqi": 129,
-    "level": "轻度污染",
-    "level_key": "usg",
-    "icon": "🟠",
-    "pm25": 129,
-    "pm10": 57,
-    "o3": 38.6,
-    "no2": 6.9,
-    "so2": 5.6,
+    "aqi": 154,
+    "level": "中度污染",
+    "level_key": "unhealthy",
+    "icon": "🔴",
+    "pm25": 154,
+    "pm10": 64,
+    "o3": 33.8,
+    "no2": 5.1,
+    "so2": 9.2,
     "co": 7.3,
-    "temp": 15.2,
-    "humidity": 58.8,
-    "wind": 1,
+    "temp": 14.6,
+    "humidity": 55.9,
+    "wind": 3,
     "dominant": "pm25",
-    "station_time": "2027-01-01 19:00:00",
+    "station_time": "2027-01-02 04:00:00",
     "feed_source": "huizhou",
     "advice": {
-      "summary": "轻度污染，儿童、老人及呼吸敏感人群应减少长时间户外剧烈运动",
-      "outdoor": "减少剧烈运动",
-      "window": "短时通风",
-      "mask": "敏感人群佩戴",
-      "purifier": "建议开启"
+      "summary": "中度污染，外出建议佩戴防护口罩，尽量转为室内活动",
+      "outdoor": "不建议户外",
+      "window": "尽量关闭",
+      "mask": "建议佩戴 KN95",
+      "purifier": "建议中高档"
     }
   },
   "forecast_daily": [
     {
-      "day": "2027-01-01",
-      "pm25": {
-        "avg": 140,
-        "min": 138,
-        "max": 159
-      },
-      "pm10": {
-        "avg": 47,
-        "min": 46,
-        "max": 58
-      }
-    },
-    {
       "day": "2027-01-02",
       "pm25": {
-        "avg": 88,
+        "avg": 89,
         "min": 68,
         "max": 138
       },
       "pm10": {
-        "avg": 27,
+        "avg": 28,
         "min": 19,
         "max": 46
       }
@@ -61,31 +48,44 @@
     {
       "day": "2027-01-03",
       "pm25": {
-        "avg": 89,
+        "avg": 84,
         "min": 68,
-        "max": 128
+        "max": 89
       },
       "pm10": {
-        "avg": 29,
+        "avg": 28,
         "min": 19,
-        "max": 43
+        "max": 34
       }
     },
     {
       "day": "2027-01-04",
       "pm25": {
-        "avg": 98,
+        "avg": 93,
         "min": 89,
-        "max": 119
+        "max": 103
       },
       "pm10": {
-        "avg": 36,
+        "avg": 31,
         "min": 28,
-        "max": 43
+        "max": 39
       }
     },
     {
       "day": "2027-01-05",
+      "pm25": {
+        "avg": 89,
+        "min": 89,
+        "max": 89
+      },
+      "pm10": {
+        "avg": 28,
+        "min": 28,
+        "max": 28
+      }
+    },
+    {
+      "day": "2027-01-06",
       "pm25": {
         "avg": 89,
         "min": 89,
@@ -128,6 +128,12 @@
       "aqi": 129,
       "pm25": 129,
       "temp": 15.2
+    },
+    {
+      "date": "2027-01-02",
+      "aqi": 154,
+      "pm25": 154,
+      "temp": 14.6
     }
   ],
   "hourly_recent": [
@@ -214,6 +220,12 @@
       "aqi": 129,
       "pm25": 129,
       "temp": 15.2
+    },
+    {
+      "t": "2027-01-02 05:14",
+      "aqi": 154,
+      "pm25": 154,
+      "temp": 14.6
     }
   ],
   "badge_svg_url": "https://yhyh0000.github.io/aqi-crawler/badges/huizhou.svg"

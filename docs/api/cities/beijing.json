@@ -2,26 +2,26 @@
   "city": "北京",
   "en": "beijing",
   "region": "华北",
-  "update_time_bjt": "2027-01-01 20:29",
+  "update_time_bjt": "2027-01-02 05:14",
   "latest": {
     "city": "北京",
     "en": "beijing",
     "region": "华北",
-    "aqi": 34,
+    "aqi": 50,
     "level": "优",
     "level_key": "good",
     "icon": "🟢",
-    "pm25": 34,
-    "pm10": 30,
-    "o3": 27.3,
-    "no2": 4.6,
-    "so2": 2.1,
+    "pm25": 50,
+    "pm10": 40,
+    "o3": 26,
+    "no2": 3.2,
+    "so2": 1.6,
     "co": 4.6,
-    "temp": 0,
-    "humidity": 25,
-    "wind": 4.6,
+    "temp": -1,
+    "humidity": 36,
+    "wind": 3.6,
     "dominant": "pm25",
-    "station_time": "2027-01-01 20:00:00",
+    "station_time": "2027-01-02 05:00:00",
     "feed_source": "beijing",
     "advice": {
       "summary": "空气清新，非常适宜各类户外活动与开窗通风",
@@ -33,78 +33,72 @@
   },
   "forecast_daily": [
     {
-      "day": "2027-01-01",
-      "pm25": {
-        "avg": 101,
-        "min": 60,
-        "max": 138
-      },
-      "pm10": {
-        "avg": 32,
-        "min": 16,
-        "max": 46
-      }
-    },
-    {
       "day": "2027-01-02",
       "pm25": {
-        "avg": 128,
+        "avg": 133,
         "min": 68,
-        "max": 138
+        "max": 158
       },
       "pm10": {
-        "avg": 43,
+        "avg": 45,
         "min": 19,
-        "max": 46
+        "max": 58
       }
     },
     {
       "day": "2027-01-03",
       "pm25": {
-        "avg": 132,
-        "min": 82,
+        "avg": 146,
+        "min": 89,
         "max": 159
       },
       "pm10": {
-        "avg": 44,
-        "min": 25,
+        "avg": 51,
+        "min": 28,
         "max": 58
       }
     },
     {
       "day": "2027-01-04",
       "pm25": {
-        "avg": 110,
-        "min": 37,
+        "avg": 96,
+        "min": 42,
         "max": 136
       },
       "pm10": {
-        "avg": 36,
-        "min": 9,
+        "avg": 31,
+        "min": 10,
         "max": 46
       }
     },
     {
       "day": "2027-01-05",
       "pm25": {
-        "avg": 122,
-        "min": 68,
-        "max": 168
+        "avg": 152,
+        "min": 100,
+        "max": 172
       },
       "pm10": {
-        "avg": 44,
-        "min": 19,
-        "max": 67
+        "avg": 54,
+        "min": 33,
+        "max": 71
+      }
+    },
+    {
+      "day": "2027-01-06",
+      "pm25": {
+        "avg": 86,
+        "min": 30,
+        "max": 171
+      },
+      "pm10": {
+        "avg": 27,
+        "min": 7,
+        "max": 70
       }
     }
   ],
   "daily_30d": [
-    {
-      "date": "2026-12-03",
-      "aqi": 25,
-      "pm25": 25,
-      "temp": 6.5
-    },
     {
       "date": "2026-12-04",
       "aqi": 160,
@@ -278,6 +272,12 @@
       "aqi": 34,
       "pm25": 34,
       "temp": 0
+    },
+    {
+      "date": "2027-01-02",
+      "aqi": 50,
+      "pm25": 50,
+      "temp": -1
     }
   ],
   "hourly_recent": [
@@ -532,6 +532,12 @@
       "aqi": 34,
       "pm25": 34,
       "temp": 0
+    },
+    {
+      "t": "2027-01-02 05:14",
+      "aqi": 50,
+      "pm25": 50,
+      "temp": -1
     }
   ],
   "badge_svg_url": "https://yhyh0000.github.io/aqi-crawler/badges/beijing.svg"

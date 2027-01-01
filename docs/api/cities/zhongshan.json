@@ -2,26 +2,26 @@
   "city": "中山",
   "en": "zhongshan",
   "region": "华南",
-  "update_time_bjt": "2027-01-01 20:29",
+  "update_time_bjt": "2027-01-02 05:14",
   "latest": {
     "city": "中山",
     "en": "zhongshan",
     "region": "华南",
-    "aqi": 109,
+    "aqi": 122,
     "level": "轻度污染",
     "level_key": "usg",
     "icon": "🟠",
-    "pm25": 109,
-    "pm10": 52,
-    "o3": 36.2,
-    "no2": 11,
-    "so2": 1.6,
+    "pm25": 122,
+    "pm10": 51,
+    "o3": 34.2,
+    "no2": 8.3,
+    "so2": 3.6,
     "co": 5.5,
-    "temp": 16,
+    "temp": 14,
     "humidity": 44,
-    "wind": 3.6,
+    "wind": 4.1,
     "dominant": "pm25",
-    "station_time": "2027-01-01 19:00:00",
+    "station_time": "2027-01-02 04:00:00",
     "feed_source": "zhongshan",
     "advice": {
       "summary": "轻度污染，儿童、老人及呼吸敏感人群应减少长时间户外剧烈运动",
@@ -33,22 +33,9 @@
   },
   "forecast_daily": [
     {
-      "day": "2027-01-01",
-      "pm25": {
-        "avg": 141,
-        "min": 138,
-        "max": 159
-      },
-      "pm10": {
-        "avg": 47,
-        "min": 46,
-        "max": 58
-      }
-    },
-    {
       "day": "2027-01-02",
       "pm25": {
-        "avg": 128,
+        "avg": 130,
         "min": 89,
         "max": 138
       },
@@ -87,13 +74,26 @@
     {
       "day": "2027-01-05",
       "pm25": {
+        "avg": 138,
+        "min": 138,
+        "max": 138
+      },
+      "pm10": {
+        "avg": 46,
+        "min": 46,
+        "max": 46
+      }
+    },
+    {
+      "day": "2027-01-06",
+      "pm25": {
         "avg": 130,
         "min": 89,
         "max": 138
       },
       "pm10": {
         "avg": 43,
-        "min": 28,
+        "min": 29,
         "max": 46
       }
     }
@@ -128,6 +128,12 @@
       "aqi": 109,
       "pm25": 109,
       "temp": 16
+    },
+    {
+      "date": "2027-01-02",
+      "aqi": 122,
+      "pm25": 122,
+      "temp": 14
     }
   ],
   "hourly_recent": [
@@ -214,6 +220,12 @@
       "aqi": 109,
       "pm25": 109,
       "temp": 16
+    },
+    {
+      "t": "2027-01-02 05:14",
+      "aqi": 122,
+      "pm25": 122,
+      "temp": 14
     }
   ],
   "badge_svg_url": "https://yhyh0000.github.io/aqi-crawler/badges/zhongshan.svg"

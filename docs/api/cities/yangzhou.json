@@ -2,26 +2,26 @@
   "city": "扬州",
   "en": "yangzhou",
   "region": "华东",
-  "update_time_bjt": "2027-01-01 20:29",
+  "update_time_bjt": "2027-01-02 05:14",
   "latest": {
     "city": "扬州",
     "en": "yangzhou",
     "region": "华东",
-    "aqi": 25,
+    "aqi": 42,
     "level": "优",
     "level_key": "good",
     "icon": "🟢",
-    "pm25": 21,
-    "pm10": 25,
-    "o3": 22.8,
-    "no2": 4.6,
-    "so2": 2.1,
-    "co": 7.3,
-    "temp": 0,
-    "humidity": 36,
+    "pm25": 42,
+    "pm10": 36,
+    "o3": 13.5,
+    "no2": 9.6,
+    "so2": 2.6,
+    "co": 5.5,
+    "temp": -2,
+    "humidity": 58,
     "wind": 1.5,
-    "dominant": "pm10",
-    "station_time": "2027-01-01 19:00:00",
+    "dominant": "pm25",
+    "station_time": "2027-01-02 04:00:00",
     "feed_source": "yangzhou",
     "advice": {
       "summary": "空气清新，非常适宜各类户外活动与开窗通风",
@@ -33,61 +33,48 @@
   },
   "forecast_daily": [
     {
-      "day": "2027-01-01",
-      "pm25": {
-        "avg": 69,
-        "min": 43,
-        "max": 86
-      },
-      "pm10": {
-        "avg": 20,
-        "min": 11,
-        "max": 27
-      }
-    },
-    {
       "day": "2027-01-02",
       "pm25": {
-        "avg": 121,
-        "min": 89,
+        "avg": 120,
+        "min": 71,
         "max": 138
       },
       "pm10": {
         "avg": 40,
-        "min": 28,
+        "min": 21,
         "max": 46
       }
     },
     {
       "day": "2027-01-03",
       "pm25": {
-        "avg": 137,
-        "min": 91,
-        "max": 138
+        "avg": 135,
+        "min": 89,
+        "max": 159
       },
       "pm10": {
-        "avg": 46,
-        "min": 43,
-        "max": 46
+        "avg": 47,
+        "min": 28,
+        "max": 58
       }
     },
     {
       "day": "2027-01-04",
       "pm25": {
         "avg": 138,
-        "min": 138,
+        "min": 137,
         "max": 138
       },
       "pm10": {
-        "avg": 46,
+        "avg": 49,
         "min": 46,
-        "max": 46
+        "max": 56
       }
     },
     {
       "day": "2027-01-05",
       "pm25": {
-        "avg": 110,
+        "avg": 100,
         "min": 68,
         "max": 138
       },
@@ -95,6 +82,19 @@
         "avg": 36,
         "min": 19,
         "max": 46
+      }
+    },
+    {
+      "day": "2027-01-06",
+      "pm25": {
+        "avg": 134,
+        "min": 89,
+        "max": 159
+      },
+      "pm10": {
+        "avg": 47,
+        "min": 28,
+        "max": 58
       }
     }
   ],
@@ -128,6 +128,12 @@
       "aqi": 25,
       "pm25": 21,
       "temp": 0
+    },
+    {
+      "date": "2027-01-02",
+      "aqi": 42,
+      "pm25": 42,
+      "temp": -2
     }
   ],
   "hourly_recent": [
@@ -214,6 +220,12 @@
       "aqi": 25,
       "pm25": 21,
       "temp": 0
+    },
+    {
+      "t": "2027-01-02 05:14",
+      "aqi": 42,
+      "pm25": 42,
+      "temp": -2
     }
   ],
   "badge_svg_url": "https://yhyh0000.github.io/aqi-crawler/badges/yangzhou.svg"

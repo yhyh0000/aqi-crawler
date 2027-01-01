@@ -2,109 +2,103 @@
   "city": "乌鲁木齐",
   "en": "urumqi",
   "region": "西北",
-  "update_time_bjt": "2027-01-01 20:29",
+  "update_time_bjt": "2027-01-02 05:14",
   "latest": {
     "city": "乌鲁木齐",
     "en": "urumqi",
     "region": "西北",
-    "aqi": 231,
-    "level": "重度污染",
-    "level_key": "very_unhealthy",
-    "icon": "🟣",
-    "pm25": 231,
-    "pm10": 124,
-    "o3": 4.9,
-    "no2": 50.4,
-    "so2": 1.1,
-    "co": 16.3,
-    "temp": -16,
-    "humidity": 77,
+    "aqi": 170,
+    "level": "中度污染",
+    "level_key": "unhealthy",
+    "icon": "🔴",
+    "pm25": 170,
+    "pm10": 98,
+    "o3": 1.7,
+    "no2": 47.6,
+    "so2": 1.6,
+    "co": 17.2,
+    "temp": -19,
+    "humidity": 84,
     "wind": 0.5,
     "dominant": "pm25",
-    "station_time": "2027-01-01 19:00:00",
+    "station_time": "2027-01-02 04:00:00",
     "feed_source": "urumqi",
     "advice": {
-      "summary": "重度及以上污染，避免户外停留，紧闭门窗并持续开启空气净化器",
-      "outdoor": "避免外出",
-      "window": "紧闭门窗",
-      "mask": "必须佩戴 KN95",
-      "purifier": "强力持续开启"
+      "summary": "中度污染，外出建议佩戴防护口罩，尽量转为室内活动",
+      "outdoor": "不建议户外",
+      "window": "尽量关闭",
+      "mask": "建议佩戴 KN95",
+      "purifier": "建议中高档"
     }
   },
   "forecast_daily": [
     {
-      "day": "2027-01-01",
-      "pm25": {
-        "avg": 107,
-        "min": 86,
-        "max": 131
-      },
-      "pm10": {
-        "avg": 44,
-        "min": 29,
-        "max": 46
-      }
-    },
-    {
       "day": "2027-01-02",
       "pm25": {
-        "avg": 78,
+        "avg": 83,
         "min": 74,
-        "max": 86
+        "max": 98
       },
       "pm10": {
-        "avg": 40,
-        "min": 32,
-        "max": 46
+        "avg": 41,
+        "min": 28,
+        "max": 51
       }
     },
     {
       "day": "2027-01-03",
       "pm25": {
-        "avg": 48,
-        "min": 30,
-        "max": 73
+        "avg": 52,
+        "min": 33,
+        "max": 74
       },
       "pm10": {
-        "avg": 18,
+        "avg": 19,
         "min": 13,
-        "max": 28
+        "max": 32
       }
     },
     {
       "day": "2027-01-04",
       "pm25": {
-        "avg": 97,
-        "min": 55,
-        "max": 131
+        "avg": 85,
+        "min": 51,
+        "max": 101
       },
       "pm10": {
-        "avg": 34,
-        "min": 19,
-        "max": 44
+        "avg": 29,
+        "min": 18,
+        "max": 33
       }
     },
     {
       "day": "2027-01-05",
       "pm25": {
-        "avg": 72,
-        "min": 34,
+        "avg": 70,
+        "min": 29,
         "max": 131
       },
       "pm10": {
-        "avg": 22,
+        "avg": 26,
+        "min": 8,
+        "max": 47
+      }
+    },
+    {
+      "day": "2027-01-06",
+      "pm25": {
+        "avg": 49,
+        "min": 30,
+        "max": 51
+      },
+      "pm10": {
+        "avg": 13,
         "min": 10,
-        "max": 44
+        "max": 18
       }
     }
   ],
   "daily_30d": [
-    {
-      "date": "2026-12-03",
-      "aqi": 25,
-      "pm25": 25,
-      "temp": 0
-    },
     {
       "date": "2026-12-04",
       "aqi": 68,
@@ -278,6 +272,12 @@
       "aqi": 231,
       "pm25": 231,
       "temp": -16
+    },
+    {
+      "date": "2027-01-02",
+      "aqi": 170,
+      "pm25": 170,
+      "temp": -19
     }
   ],
   "hourly_recent": [
@@ -532,6 +532,12 @@
       "aqi": 231,
       "pm25": 231,
       "temp": -16
+    },
+    {
+      "t": "2027-01-02 05:14",
+      "aqi": 170,
+      "pm25": 170,
+      "temp": -19
     }
   ],
   "badge_svg_url": "https://yhyh0000.github.io/aqi-crawler/badges/urumqi.svg"

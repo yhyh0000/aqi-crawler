@@ -2,109 +2,103 @@
   "city": "昆明",
   "en": "kunming",
   "region": "西南",
-  "update_time_bjt": "2027-01-01 20:29",
+  "update_time_bjt": "2027-01-02 05:14",
   "latest": {
     "city": "昆明",
     "en": "kunming",
     "region": "西南",
-    "aqi": 61,
-    "level": "良",
-    "level_key": "moderate",
-    "icon": "🟡",
-    "pm25": 61,
-    "pm10": 20,
-    "o3": 33.3,
-    "no2": 2.8,
-    "so2": 1.6,
-    "co": 4.6,
-    "temp": 15,
-    "humidity": 33,
-    "wind": 7.7,
+    "aqi": 30,
+    "level": "优",
+    "level_key": "good",
+    "icon": "🟢",
+    "pm25": 30,
+    "pm10": 11,
+    "o3": 22,
+    "no2": 3.7,
+    "so2": 1.1,
+    "co": 5.5,
+    "temp": 9,
+    "humidity": 81,
+    "wind": 4.6,
     "dominant": "pm25",
-    "station_time": "2027-01-01 19:00:00",
+    "station_time": "2027-01-02 04:00:00",
     "feed_source": "kunming",
     "advice": {
-      "summary": "空气质量良好，大多数人群可正常户外运动",
-      "outdoor": "适宜运动",
-      "window": "可适当通风",
-      "mask": "一般无需",
-      "purifier": "敏感人群可选"
+      "summary": "空气清新，非常适宜各类户外活动与开窗通风",
+      "outdoor": "非常适宜",
+      "window": "建议开窗",
+      "mask": "无需佩戴",
+      "purifier": "无需开启"
     }
   },
   "forecast_daily": [
     {
-      "day": "2027-01-01",
-      "pm25": {
-        "avg": 83,
-        "min": 68,
-        "max": 89
-      },
-      "pm10": {
-        "avg": 27,
-        "min": 19,
-        "max": 28
-      }
-    },
-    {
       "day": "2027-01-02",
       "pm25": {
-        "avg": 111,
-        "min": 81,
+        "avg": 110,
+        "min": 71,
         "max": 138
       },
       "pm10": {
         "avg": 37,
-        "min": 28,
+        "min": 23,
         "max": 46
       }
     },
     {
       "day": "2027-01-03",
       "pm25": {
-        "avg": 81,
+        "avg": 89,
         "min": 68,
-        "max": 102
+        "max": 125
       },
       "pm10": {
-        "avg": 25,
+        "avg": 29,
         "min": 19,
-        "max": 35
+        "max": 46
       }
     },
     {
       "day": "2027-01-04",
       "pm25": {
-        "avg": 76,
+        "avg": 87,
         "min": 68,
-        "max": 89
+        "max": 106
       },
       "pm10": {
-        "avg": 23,
-        "min": 19,
-        "max": 28
+        "avg": 29,
+        "min": 21,
+        "max": 42
       }
     },
     {
       "day": "2027-01-05",
       "pm25": {
-        "avg": 88,
-        "min": 76,
+        "avg": 79,
+        "min": 68,
         "max": 89
       },
       "pm10": {
-        "avg": 28,
-        "min": 23,
+        "avg": 24,
+        "min": 19,
         "max": 28
+      }
+    },
+    {
+      "day": "2027-01-06",
+      "pm25": {
+        "avg": 107,
+        "min": 75,
+        "max": 125
+      },
+      "pm10": {
+        "avg": 36,
+        "min": 22,
+        "max": 42
       }
     }
   ],
   "daily_30d": [
-    {
-      "date": "2026-12-03",
-      "aqi": 93,
-      "pm25": 93,
-      "temp": 14
-    },
     {
       "date": "2026-12-04",
       "aqi": 50,
@@ -278,6 +272,12 @@
       "aqi": 61,
       "pm25": 61,
       "temp": 15
+    },
+    {
+      "date": "2027-01-02",
+      "aqi": 30,
+      "pm25": 30,
+      "temp": 9
     }
   ],
   "hourly_recent": [
@@ -532,6 +532,12 @@
       "aqi": 61,
       "pm25": 61,
       "temp": 15
+    },
+    {
+      "t": "2027-01-02 05:14",
+      "aqi": 30,
+      "pm25": 30,
+      "temp": 9
     }
   ],
   "badge_svg_url": "https://yhyh0000.github.io/aqi-crawler/badges/kunming.svg"

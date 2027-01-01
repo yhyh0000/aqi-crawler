@@ -2,84 +2,71 @@
   "city": "苏州",
   "en": "suzhou",
   "region": "华东",
-  "update_time_bjt": "2027-01-01 20:29",
+  "update_time_bjt": "2027-01-02 05:14",
   "latest": {
     "city": "苏州",
     "en": "suzhou",
     "region": "华东",
-    "aqi": 50,
-    "level": "优",
-    "level_key": "good",
-    "icon": "🟢",
-    "pm25": 50,
-    "pm10": 26,
-    "o3": 22.4,
-    "no2": 15.1,
-    "so2": 4.1,
-    "co": 3.7,
-    "temp": 1,
-    "humidity": 38.5,
-    "wind": 3.6,
+    "aqi": 63,
+    "level": "良",
+    "level_key": "moderate",
+    "icon": "🟡",
+    "pm25": 63,
+    "pm10": 35,
+    "o3": 19.1,
+    "no2": 23.4,
+    "so2": 4.6,
+    "co": 8.2,
+    "temp": 0,
+    "humidity": 40,
+    "wind": 1.5,
     "dominant": "pm25",
-    "station_time": "2027-01-01 19:00:00",
+    "station_time": "2027-01-02 04:00:00",
     "feed_source": "suzhou",
     "advice": {
-      "summary": "空气清新，非常适宜各类户外活动与开窗通风",
-      "outdoor": "非常适宜",
-      "window": "建议开窗",
-      "mask": "无需佩戴",
-      "purifier": "无需开启"
+      "summary": "空气质量良好，大多数人群可正常户外运动",
+      "outdoor": "适宜运动",
+      "window": "可适当通风",
+      "mask": "一般无需",
+      "purifier": "敏感人群可选"
     }
   },
   "forecast_daily": [
     {
-      "day": "2027-01-01",
-      "pm25": {
-        "avg": 78,
-        "min": 67,
-        "max": 115
-      },
-      "pm10": {
-        "avg": 25,
-        "min": 19,
-        "max": 52
-      }
-    },
-    {
       "day": "2027-01-02",
       "pm25": {
-        "avg": 128,
+        "avg": 131,
         "min": 89,
-        "max": 151
+        "max": 158
       },
       "pm10": {
-        "avg": 43,
+        "avg": 44,
         "min": 28,
-        "max": 51
+        "max": 58
       }
     },
     {
       "day": "2027-01-03",
       "pm25": {
-        "avg": 149,
+        "avg": 153,
         "min": 89,
-        "max": 158
+        "max": 162
       },
       "pm10": {
-        "avg": 52,
-        "min": 33,
+        "avg": 55,
+        "min": 28,
         "max": 62
       }
     },
     {
       "day": "2027-01-04",
       "pm25": {
-        "avg": 144,
+        "avg": 148,
         "min": 89,
         "max": 158
       },
       "pm10": {
-        "avg": 50,
+        "avg": 52,
         "min": 28,
         "max": 58
       }
@@ -87,24 +74,31 @@
     {
       "day": "2027-01-05",
       "pm25": {
-        "avg": 136,
+        "avg": 142,
         "min": 68,
-        "max": 158
+        "max": 163
       },
       "pm10": {
-        "avg": 43,
-        "min": 19,
-        "max": 58
+        "avg": 52,
+        "min": 26,
+        "max": 62
+      }
+    },
+    {
+      "day": "2027-01-06",
+      "pm25": {
+        "avg": 153,
+        "min": 89,
+        "max": 173
+      },
+      "pm10": {
+        "avg": 57,
+        "min": 28,
+        "max": 72
       }
     }
   ],
   "daily_30d": [
-    {
-      "date": "2026-12-03",
-      "aqi": 183,
-      "pm25": 183,
-      "temp": 19
-    },
     {
       "date": "2026-12-04",
       "aqi": 122,
@@ -278,6 +272,12 @@
       "aqi": 50,
       "pm25": 50,
       "temp": 1
+    },
+    {
+      "date": "2027-01-02",
+      "aqi": 63,
+      "pm25": 63,
+      "temp": 0
     }
   ],
   "hourly_recent": [
@@ -532,6 +532,12 @@
       "aqi": 50,
       "pm25": 50,
       "temp": 1
+    },
+    {
+      "t": "2027-01-02 05:14",
+      "aqi": 63,
+      "pm25": 63,
+      "temp": 0
     }
   ],
   "badge_svg_url": "https://yhyh0000.github.io/aqi-crawler/badges/suzhou.svg"

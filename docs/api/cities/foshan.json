@@ -2,26 +2,26 @@
   "city": "佛山",
   "en": "foshan",
   "region": "华南",
-  "update_time_bjt": "2027-01-01 20:29",
+  "update_time_bjt": "2027-01-02 05:14",
   "latest": {
     "city": "佛山",
     "en": "foshan",
     "region": "华南",
-    "aqi": 149,
+    "aqi": 117,
     "level": "轻度污染",
     "level_key": "usg",
     "icon": "🟠",
-    "pm25": 149,
-    "pm10": 63,
-    "o3": 35.8,
-    "no2": 10.6,
-    "so2": 1.6,
-    "co": 9.1,
-    "temp": 15,
-    "humidity": 47,
-    "wind": 3.6,
+    "pm25": 117,
+    "pm10": 47,
+    "o3": 35.4,
+    "no2": 6.4,
+    "so2": 2.1,
+    "co": 7.3,
+    "temp": 13,
+    "humidity": 43,
+    "wind": 2,
     "dominant": "pm25",
-    "station_time": "2027-01-01 19:00:00",
+    "station_time": "2027-01-02 04:00:00",
     "feed_source": "foshan",
     "advice": {
       "summary": "轻度污染，儿童、老人及呼吸敏感人群应减少长时间户外剧烈运动",
@@ -33,27 +33,14 @@
   },
   "forecast_daily": [
     {
-      "day": "2027-01-01",
-      "pm25": {
-        "avg": 140,
-        "min": 138,
-        "max": 159
-      },
-      "pm10": {
-        "avg": 47,
-        "min": 46,
-        "max": 58
-      }
-    },
-    {
       "day": "2027-01-02",
       "pm25": {
-        "avg": 121,
+        "avg": 123,
         "min": 89,
         "max": 138
       },
       "pm10": {
-        "avg": 40,
+        "avg": 41,
         "min": 28,
         "max": 46
       }
@@ -66,7 +53,7 @@
         "max": 138
       },
       "pm10": {
-        "avg": 39,
+        "avg": 36,
         "min": 28,
         "max": 46
       }
@@ -74,26 +61,39 @@
     {
       "day": "2027-01-04",
       "pm25": {
-        "avg": 143,
+        "avg": 138,
         "min": 138,
-        "max": 156
+        "max": 138
       },
       "pm10": {
-        "avg": 49,
+        "avg": 46,
         "min": 46,
-        "max": 56
+        "max": 46
       }
     },
     {
       "day": "2027-01-05",
       "pm25": {
-        "avg": 131,
-        "min": 95,
+        "avg": 138,
+        "min": 138,
         "max": 138
       },
       "pm10": {
-        "avg": 44,
-        "min": 31,
+        "avg": 46,
+        "min": 46,
+        "max": 46
+      }
+    },
+    {
+      "day": "2027-01-06",
+      "pm25": {
+        "avg": 130,
+        "min": 89,
+        "max": 138
+      },
+      "pm10": {
+        "avg": 43,
+        "min": 28,
         "max": 46
       }
     }
@@ -128,6 +128,12 @@
       "aqi": 149,
       "pm25": 149,
       "temp": 15
+    },
+    {
+      "date": "2027-01-02",
+      "aqi": 117,
+      "pm25": 117,
+      "temp": 13
     }
   ],
   "hourly_recent": [
@@ -214,6 +220,12 @@
       "aqi": 149,
       "pm25": 149,
       "temp": 15
+    },
+    {
+      "t": "2027-01-02 05:14",
+      "aqi": 117,
+      "pm25": 117,
+      "temp": 13
     }
   ],
   "badge_svg_url": "https://yhyh0000.github.io/aqi-crawler/badges/foshan.svg"

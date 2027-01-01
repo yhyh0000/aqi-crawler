@@ -2,26 +2,26 @@
   "city": "宁波",
   "en": "ningbo",
   "region": "华东",
-  "update_time_bjt": "2027-01-01 20:29",
+  "update_time_bjt": "2027-01-02 05:14",
   "latest": {
     "city": "宁波",
     "en": "ningbo",
     "region": "华东",
-    "aqi": 70,
+    "aqi": 59,
     "level": "良",
     "level_key": "moderate",
     "icon": "🟡",
-    "pm25": 70,
-    "pm10": 40,
-    "o3": 24.8,
-    "no2": 9.6,
-    "so2": 2.6,
-    "co": 6.4,
-    "temp": 3,
-    "humidity": 44,
-    "wind": 2.5,
+    "pm25": 59,
+    "pm10": 33,
+    "o3": 17.9,
+    "no2": 9.2,
+    "so2": 3.1,
+    "co": 4.6,
+    "temp": 0,
+    "humidity": 64,
+    "wind": 0.5,
     "dominant": "pm25",
-    "station_time": "2027-01-01 19:00:00",
+    "station_time": "2027-01-02 04:00:00",
     "feed_source": "ningbo",
     "advice": {
       "summary": "空气质量良好，大多数人群可正常户外运动",
@@ -33,78 +33,72 @@
   },
   "forecast_daily": [
     {
-      "day": "2027-01-01",
-      "pm25": {
-        "avg": 82,
-        "min": 68,
-        "max": 152
-      },
-      "pm10": {
-        "avg": 29,
-        "min": 23,
-        "max": 58
-      }
-    },
-    {
       "day": "2027-01-02",
       "pm25": {
-        "avg": 83,
-        "min": 75,
-        "max": 110
+        "avg": 77,
+        "min": 68,
+        "max": 89
       },
       "pm10": {
-        "avg": 26,
+        "avg": 23,
         "min": 19,
-        "max": 40
+        "max": 28
       }
     },
     {
       "day": "2027-01-03",
       "pm25": {
-        "avg": 107,
-        "min": 88,
+        "avg": 98,
+        "min": 68,
         "max": 135
       },
       "pm10": {
-        "avg": 37,
-        "min": 25,
-        "max": 46
+        "avg": 35,
+        "min": 23,
+        "max": 45
       }
     },
     {
       "day": "2027-01-04",
       "pm25": {
-        "avg": 105,
-        "min": 83,
-        "max": 138
+        "avg": 94,
+        "min": 89,
+        "max": 120
       },
       "pm10": {
-        "avg": 37,
+        "avg": 29,
         "min": 25,
-        "max": 46
+        "max": 45
       }
     },
     {
       "day": "2027-01-05",
       "pm25": {
-        "avg": 107,
-        "min": 66,
-        "max": 138
+        "avg": 118,
+        "min": 60,
+        "max": 159
       },
       "pm10": {
-        "avg": 36,
+        "avg": 45,
         "min": 25,
-        "max": 46
+        "max": 58
+      }
+    },
+    {
+      "day": "2027-01-06",
+      "pm25": {
+        "avg": 83,
+        "min": 58,
+        "max": 103
+      },
+      "pm10": {
+        "avg": 33,
+        "min": 25,
+        "max": 36
       }
     }
   ],
   "daily_30d": [
-    {
-      "date": "2026-12-03",
-      "aqi": 95,
-      "pm25": 95,
-      "temp": 21
-    },
     {
       "date": "2026-12-04",
       "aqi": 78,
@@ -278,6 +272,12 @@
       "aqi": 70,
       "pm25": 70,
       "temp": 3
+    },
+    {
+      "date": "2027-01-02",
+      "aqi": 59,
+      "pm25": 59,
+      "temp": 0
     }
   ],
   "hourly_recent": [
@@ -532,6 +532,12 @@
       "aqi": 70,
       "pm25": 70,
       "temp": 3
+    },
+    {
+      "t": "2027-01-02 05:14",
+      "aqi": 59,
+      "pm25": 59,
+      "temp": 0
     }
   ],
   "badge_svg_url": "https://yhyh0000.github.io/aqi-crawler/badges/ningbo.svg"

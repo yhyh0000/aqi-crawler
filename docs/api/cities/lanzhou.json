@@ -2,26 +2,26 @@
   "city": "兰州",
   "en": "lanzhou",
   "region": "西北",
-  "update_time_bjt": "2027-01-01 20:29",
+  "update_time_bjt": "2027-01-02 05:14",
   "latest": {
     "city": "兰州",
     "en": "lanzhou",
     "region": "西北",
-    "aqi": 124,
+    "aqi": 102,
     "level": "轻度污染",
     "level_key": "usg",
     "icon": "🟠",
-    "pm25": 124,
-    "pm10": 71,
-    "o3": 25.6,
-    "no2": 11.9,
-    "so2": 3.6,
+    "pm25": 102,
+    "pm10": 52,
+    "o3": 17.1,
+    "no2": 13.8,
+    "so2": 2.6,
     "co": 6.4,
-    "temp": -7,
-    "humidity": 62,
-    "wind": 1.5,
+    "temp": -15,
+    "humidity": 77,
+    "wind": 0.5,
     "dominant": "pm25",
-    "station_time": "2027-01-01 19:00:00",
+    "station_time": "2027-01-02 04:00:00",
     "feed_source": "lanzhou",
     "advice": {
       "summary": "轻度污染，儿童、老人及呼吸敏感人群应减少长时间户外剧烈运动",
@@ -33,53 +33,40 @@
   },
   "forecast_daily": [
     {
-      "day": "2027-01-01",
-      "pm25": {
-        "avg": 87,
-        "min": 69,
-        "max": 89
-      },
-      "pm10": {
-        "avg": 27,
-        "min": 20,
-        "max": 28
-      }
-    },
-    {
       "day": "2027-01-02",
       "pm25": {
-        "avg": 85,
+        "avg": 80,
         "min": 70,
         "max": 89
       },
       "pm10": {
-        "avg": 28,
-        "min": 28,
+        "avg": 26,
+        "min": 20,
         "max": 28
       }
     },
     {
       "day": "2027-01-03",
       "pm25": {
-        "avg": 93,
-        "min": 68,
+        "avg": 92,
+        "min": 89,
         "max": 138
       },
       "pm10": {
-        "avg": 26,
-        "min": 19,
-        "max": 45
+        "avg": 33,
+        "min": 28,
+        "max": 46
       }
     },
     {
       "day": "2027-01-04",
       "pm25": {
-        "avg": 69,
+        "avg": 84,
         "min": 68,
-        "max": 70
+        "max": 89
       },
       "pm10": {
-        "avg": 20,
+        "avg": 26,
         "min": 19,
         "max": 28
       }
@@ -87,24 +74,31 @@
     {
       "day": "2027-01-05",
       "pm25": {
-        "avg": 69,
-        "min": 68,
+        "avg": 60,
+        "min": 21,
         "max": 89
       },
       "pm10": {
-        "avg": 20,
-        "min": 19,
+        "avg": 19,
+        "min": 1,
         "max": 28
+      }
+    },
+    {
+      "day": "2027-01-06",
+      "pm25": {
+        "avg": 43,
+        "min": 22,
+        "max": 46
+      },
+      "pm10": {
+        "avg": 10,
+        "min": 2,
+        "max": 11
       }
     }
   ],
   "daily_30d": [
-    {
-      "date": "2026-12-03",
-      "aqi": 152,
-      "pm25": 152,
-      "temp": 4
-    },
     {
       "date": "2026-12-04",
       "aqi": 171,
@@ -278,6 +272,12 @@
       "aqi": 124,
       "pm25": 124,
       "temp": -7
+    },
+    {
+      "date": "2027-01-02",
+      "aqi": 102,
+      "pm25": 102,
+      "temp": -15
     }
   ],
   "hourly_recent": [
@@ -532,6 +532,12 @@
       "aqi": 124,
       "pm25": 124,
       "temp": -7
+    },
+    {
+      "t": "2027-01-02 05:14",
+      "aqi": 102,
+      "pm25": 102,
+      "temp": -15
     }
   ],
   "badge_svg_url": "https://yhyh0000.github.io/aqi-crawler/badges/lanzhou.svg"

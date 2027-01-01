@@ -2,109 +2,103 @@
   "city": "哈尔滨",
   "en": "harbin",
   "region": "东北",
-  "update_time_bjt": "2027-01-01 20:29",
+  "update_time_bjt": "2027-01-02 05:14",
   "latest": {
     "city": "哈尔滨",
     "en": "harbin",
     "region": "东北",
-    "aqi": 80,
-    "level": "良",
-    "level_key": "moderate",
-    "icon": "🟡",
-    "pm25": 80,
-    "pm10": 30,
-    "o3": 20.4,
-    "no2": 8.7,
-    "so2": 3.6,
-    "co": 6.4,
-    "temp": -21,
-    "humidity": 64,
+    "aqi": 102,
+    "level": "轻度污染",
+    "level_key": "usg",
+    "icon": "🟠",
+    "pm25": 102,
+    "pm10": 45,
+    "o3": 19.5,
+    "no2": 6.4,
+    "so2": 10.7,
+    "co": 7.3,
+    "temp": -26,
+    "humidity": 69,
     "wind": 2.5,
     "dominant": "pm25",
-    "station_time": "2027-01-01 20:00:00",
+    "station_time": "2027-01-02 04:00:00",
     "feed_source": "harbin",
     "advice": {
-      "summary": "空气质量良好，大多数人群可正常户外运动",
-      "outdoor": "适宜运动",
-      "window": "可适当通风",
-      "mask": "一般无需",
-      "purifier": "敏感人群可选"
+      "summary": "轻度污染，儿童、老人及呼吸敏感人群应减少长时间户外剧烈运动",
+      "outdoor": "减少剧烈运动",
+      "window": "短时通风",
+      "mask": "敏感人群佩戴",
+      "purifier": "建议开启"
     }
   },
   "forecast_daily": [
     {
-      "day": "2027-01-01",
-      "pm25": {
-        "avg": 63,
-        "min": 20,
-        "max": 68
-      },
-      "pm10": {
-        "avg": 17,
-        "min": 3,
-        "max": 19
-      }
-    },
-    {
       "day": "2027-01-02",
       "pm25": {
-        "avg": 67,
+        "avg": 64,
         "min": 30,
-        "max": 68
+        "max": 89
       },
       "pm10": {
         "avg": 18,
         "min": 7,
-        "max": 19
+        "max": 28
       }
     },
     {
       "day": "2027-01-03",
       "pm25": {
-        "avg": 89,
-        "min": 72,
-        "max": 97
+        "avg": 111,
+        "min": 89,
+        "max": 137
       },
       "pm10": {
-        "avg": 28,
-        "min": 21,
-        "max": 32
+        "avg": 37,
+        "min": 28,
+        "max": 46
       }
     },
     {
       "day": "2027-01-04",
       "pm25": {
-        "avg": 108,
-        "min": 68,
+        "avg": 111,
+        "min": 72,
         "max": 138
       },
       "pm10": {
-        "avg": 35,
-        "min": 19,
+        "avg": 36,
+        "min": 21,
         "max": 46
       }
     },
     {
       "day": "2027-01-05",
       "pm25": {
-        "avg": 92,
-        "min": 72,
-        "max": 97
+        "avg": 80,
+        "min": 68,
+        "max": 89
       },
       "pm10": {
-        "avg": 29,
-        "min": 21,
-        "max": 32
+        "avg": 24,
+        "min": 19,
+        "max": 28
+      }
+    },
+    {
+      "day": "2027-01-06",
+      "pm25": {
+        "avg": 77,
+        "min": 42,
+        "max": 89
+      },
+      "pm10": {
+        "avg": 23,
+        "min": 10,
+        "max": 28
       }
     }
   ],
   "daily_30d": [
-    {
-      "date": "2026-12-03",
-      "aqi": 70,
-      "pm25": 70,
-      "temp": -8
-    },
     {
       "date": "2026-12-04",
       "aqi": 107,
@@ -278,6 +272,12 @@
       "aqi": 80,
       "pm25": 80,
       "temp": -21
+    },
+    {
+      "date": "2027-01-02",
+      "aqi": 102,
+      "pm25": 102,
+      "temp": -26
     }
   ],
   "hourly_recent": [
@@ -532,6 +532,12 @@
       "aqi": 80,
       "pm25": 80,
       "temp": -21
+    },
+    {
+      "t": "2027-01-02 05:14",
+      "aqi": 102,
+      "pm25": 102,
+      "temp": -26
     }
   ],
   "badge_svg_url": "https://yhyh0000.github.io/aqi-crawler/badges/harbin.svg"

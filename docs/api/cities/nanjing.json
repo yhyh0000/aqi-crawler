@@ -2,26 +2,26 @@
   "city": "南京",
   "en": "nanjing",
   "region": "华东",
-  "update_time_bjt": "2027-01-01 20:29",
+  "update_time_bjt": "2027-01-02 05:14",
   "latest": {
     "city": "南京",
     "en": "nanjing",
     "region": "华东",
-    "aqi": 25,
+    "aqi": 38,
     "level": "优",
     "level_key": "good",
     "icon": "🟢",
-    "pm25": 13,
-    "pm10": 25,
-    "o3": 21.2,
-    "no2": 8.7,
+    "pm25": 34,
+    "pm10": 38,
+    "o3": 20.8,
+    "no2": 6,
     "so2": 3.6,
     "co": 3.7,
-    "temp": 0,
-    "humidity": 36,
+    "temp": -2,
+    "humidity": 58,
     "wind": 1.5,
     "dominant": "pm10",
-    "station_time": "2027-01-01 19:00:00",
+    "station_time": "2027-01-02 04:00:00",
     "feed_source": "nanjing",
     "advice": {
       "summary": "空气清新，非常适宜各类户外活动与开窗通风",
@@ -33,27 +33,14 @@
   },
   "forecast_daily": [
     {
-      "day": "2027-01-01",
-      "pm25": {
-        "avg": 72,
-        "min": 68,
-        "max": 89
-      },
-      "pm10": {
-        "avg": 21,
-        "min": 19,
-        "max": 28
-      }
-    },
-    {
       "day": "2027-01-02",
       "pm25": {
-        "avg": 118,
-        "min": 89,
+        "avg": 109,
+        "min": 82,
         "max": 138
       },
       "pm10": {
-        "avg": 39,
+        "avg": 36,
         "min": 28,
         "max": 46
       }
@@ -61,50 +48,57 @@
     {
       "day": "2027-01-03",
       "pm25": {
-        "avg": 138,
-        "min": 138,
+        "avg": 123,
+        "min": 68,
         "max": 138
       },
       "pm10": {
-        "avg": 46,
-        "min": 46,
+        "avg": 41,
+        "min": 19,
         "max": 46
       }
     },
     {
       "day": "2027-01-04",
       "pm25": {
-        "avg": 141,
+        "avg": 137,
         "min": 89,
-        "max": 159
+        "max": 138
       },
       "pm10": {
-        "avg": 48,
-        "min": 46,
-        "max": 58
+        "avg": 46,
+        "min": 28,
+        "max": 46
       }
     },
     {
       "day": "2027-01-05",
       "pm25": {
-        "avg": 128,
+        "avg": 123,
         "min": 82,
-        "max": 159
+        "max": 155
       },
       "pm10": {
         "avg": 43,
-        "min": 28,
+        "min": 25,
         "max": 58
+      }
+    },
+    {
+      "day": "2027-01-06",
+      "pm25": {
+        "avg": 114,
+        "min": 89,
+        "max": 138
+      },
+      "pm10": {
+        "avg": 38,
+        "min": 28,
+        "max": 46
       }
     }
   ],
   "daily_30d": [
-    {
-      "date": "2026-12-03",
-      "aqi": 195,
-      "pm25": 195,
-      "temp": 15
-    },
     {
       "date": "2026-12-04",
       "aqi": 166,
@@ -278,6 +272,12 @@
       "aqi": 25,
       "pm25": 13,
       "temp": 0
+    },
+    {
+      "date": "2027-01-02",
+      "aqi": 38,
+      "pm25": 34,
+      "temp": -2
     }
   ],
   "hourly_recent": [
@@ -532,6 +532,12 @@
       "aqi": 25,
       "pm25": 13,
       "temp": 0
+    },
+    {
+      "t": "2027-01-02 05:14",
+      "aqi": 38,
+      "pm25": 34,
+      "temp": -2
     }
   ],
   "badge_svg_url": "https://yhyh0000.github.io/aqi-crawler/badges/nanjing.svg"

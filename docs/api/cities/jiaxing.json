@@ -2,58 +2,45 @@
   "city": "嘉兴",
   "en": "jiaxing",
   "region": "华东",
-  "update_time_bjt": "2027-01-01 20:29",
+  "update_time_bjt": "2027-01-02 05:14",
   "latest": {
     "city": "嘉兴",
     "en": "jiaxing",
     "region": "华东",
-    "aqi": 46,
-    "level": "优",
-    "level_key": "good",
-    "icon": "🟢",
-    "pm25": 46,
-    "pm10": 24,
-    "o3": 22.4,
-    "no2": 11.9,
-    "so2": 5.6,
-    "co": 6.4,
-    "temp": 2,
-    "humidity": 43,
-    "wind": 2.5,
+    "aqi": 74,
+    "level": "良",
+    "level_key": "moderate",
+    "icon": "🟡",
+    "pm25": 74,
+    "pm10": 40,
+    "o3": 16.7,
+    "no2": 13.3,
+    "so2": 4.6,
+    "co": 7.3,
+    "temp": 0,
+    "humidity": 69,
+    "wind": 0.5,
     "dominant": "pm25",
-    "station_time": "2027-01-01 19:00:00",
+    "station_time": "2027-01-02 04:00:00",
     "feed_source": "jiaxing",
     "advice": {
-      "summary": "空气清新，非常适宜各类户外活动与开窗通风",
-      "outdoor": "非常适宜",
-      "window": "建议开窗",
-      "mask": "无需佩戴",
-      "purifier": "无需开启"
+      "summary": "空气质量良好，大多数人群可正常户外运动",
+      "outdoor": "适宜运动",
+      "window": "可适当通风",
+      "mask": "一般无需",
+      "purifier": "敏感人群可选"
     }
   },
   "forecast_daily": [
     {
-      "day": "2027-01-01",
-      "pm25": {
-        "avg": 80,
-        "min": 55,
-        "max": 155
-      },
-      "pm10": {
-        "avg": 25,
-        "min": 19,
-        "max": 55
-      }
-    },
-    {
       "day": "2027-01-02",
       "pm25": {
-        "avg": 122,
+        "avg": 127,
         "min": 68,
-        "max": 142
+        "max": 148
       },
       "pm10": {
-        "avg": 43,
+        "avg": 41,
         "min": 23,
         "max": 50
       }
@@ -61,26 +48,26 @@
     {
       "day": "2027-01-03",
       "pm25": {
-        "avg": 150,
-        "min": 138,
-        "max": 162
+        "avg": 145,
+        "min": 97,
+        "max": 165
       },
       "pm10": {
-        "avg": 53,
-        "min": 46,
-        "max": 61
+        "avg": 52,
+        "min": 28,
+        "max": 64
       }
     },
     {
       "day": "2027-01-04",
       "pm25": {
-        "avg": 140,
-        "min": 89,
-        "max": 162
+        "avg": 142,
+        "min": 68,
+        "max": 161
       },
       "pm10": {
-        "avg": 48,
-        "min": 28,
+        "avg": 49,
+        "min": 25,
         "max": 61
       }
     },
@@ -88,13 +75,26 @@
       "day": "2027-01-05",
       "pm25": {
         "avg": 138,
-        "min": 82,
-        "max": 161
+        "min": 89,
+        "max": 169
       },
       "pm10": {
-        "avg": 47,
+        "avg": 55,
+        "min": 34,
+        "max": 68
+      }
+    },
+    {
+      "day": "2027-01-06",
+      "pm25": {
+        "avg": 141,
+        "min": 89,
+        "max": 169
+      },
+      "pm10": {
+        "avg": 51,
         "min": 28,
-        "max": 55
+        "max": 68
       }
     }
   ],
@@ -128,6 +128,12 @@
       "aqi": 46,
       "pm25": 46,
       "temp": 2
+    },
+    {
+      "date": "2027-01-02",
+      "aqi": 74,
+      "pm25": 74,
+      "temp": 0
     }
   ],
   "hourly_recent": [
@@ -214,6 +220,12 @@
       "aqi": 46,
       "pm25": 46,
       "temp": 2
+    },
+    {
+      "t": "2027-01-02 05:14",
+      "aqi": 74,
+      "pm25": 74,
+      "temp": 0
     }
   ],
   "badge_svg_url": "https://yhyh0000.github.io/aqi-crawler/badges/jiaxing.svg"
