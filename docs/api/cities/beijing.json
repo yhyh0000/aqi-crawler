@@ -2,26 +2,26 @@
   "city": "北京",
   "en": "beijing",
   "region": "华北",
-  "update_time_bjt": "2027-01-01 04:51",
+  "update_time_bjt": "2027-01-01 10:34",
   "latest": {
     "city": "北京",
     "en": "beijing",
     "region": "华北",
-    "aqi": 18,
+    "aqi": 38,
     "level": "优",
     "level_key": "good",
     "icon": "🟢",
-    "pm25": 17,
-    "pm10": 13,
-    "o3": 17.9,
-    "no2": 7.8,
+    "pm25": 38,
+    "pm10": 25,
+    "o3": 19.5,
+    "no2": 8.3,
     "so2": 2.1,
-    "co": 2.8,
-    "temp": -12,
-    "humidity": 33,
+    "co": 3.7,
+    "temp": -5,
+    "humidity": 25,
     "wind": 2.5,
-    "dominant": "o3",
-    "station_time": "2027-01-01 04:00:00",
+    "dominant": "pm25",
+    "station_time": "2027-01-01 10:00:00",
     "feed_source": "beijing",
     "advice": {
       "summary": "空气清新，非常适宜各类户外活动与开窗通风",
@@ -275,9 +275,9 @@
     },
     {
       "date": "2027-01-01",
-      "aqi": 18,
-      "pm25": 17,
-      "temp": -12
+      "aqi": 38,
+      "pm25": 38,
+      "temp": -5
     }
   ],
   "hourly_recent": [
@@ -520,6 +520,12 @@
       "aqi": 18,
       "pm25": 17,
       "temp": -12
+    },
+    {
+      "t": "2027-01-01 10:34",
+      "aqi": 38,
+      "pm25": 38,
+      "temp": -5
     }
   ],
   "badge_svg_url": "https://yhyh0000.github.io/aqi-crawler/badges/beijing.svg"

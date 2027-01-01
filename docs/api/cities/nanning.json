@@ -2,26 +2,26 @@
   "city": "南宁",
   "en": "nanning",
   "region": "华南",
-  "update_time_bjt": "2027-01-01 04:51",
+  "update_time_bjt": "2027-01-01 10:34",
   "latest": {
     "city": "南宁",
     "en": "nanning",
     "region": "华南",
-    "aqi": 61,
+    "aqi": 95,
     "level": "良",
     "level_key": "moderate",
     "icon": "🟡",
-    "pm25": 61,
-    "pm10": 24,
-    "o3": 25.2,
-    "no2": 6.4,
-    "so2": 2.6,
-    "co": 5.5,
+    "pm25": 95,
+    "pm10": 37,
+    "o3": 25.6,
+    "no2": 8.3,
+    "so2": 3.1,
+    "co": 6.4,
     "temp": 15,
-    "humidity": 62,
-    "wind": 2.5,
+    "humidity": 54,
+    "wind": 3.6,
     "dominant": "pm25",
-    "station_time": "2027-01-01 04:00:00",
+    "station_time": "2027-01-01 10:00:00",
     "feed_source": "nanning",
     "advice": {
       "summary": "空气质量良好，大多数人群可正常户外运动",
@@ -275,8 +275,8 @@
     },
     {
       "date": "2027-01-01",
-      "aqi": 61,
-      "pm25": 61,
+      "aqi": 95,
+      "pm25": 95,
       "temp": 15
     }
   ],
@@ -519,6 +519,12 @@
       "t": "2027-01-01 04:51",
       "aqi": 61,
       "pm25": 61,
+      "temp": 15
+    },
+    {
+      "t": "2027-01-01 10:34",
+      "aqi": 95,
+      "pm25": 95,
       "temp": 15
     }
   ],

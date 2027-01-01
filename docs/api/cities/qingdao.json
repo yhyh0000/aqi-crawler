@@ -2,58 +2,58 @@
   "city": "青岛",
   "en": "qingdao",
   "region": "华东",
-  "update_time_bjt": "2027-01-01 04:51",
+  "update_time_bjt": "2027-01-01 10:34",
   "latest": {
     "city": "青岛",
     "en": "qingdao",
     "region": "华东",
-    "aqi": 56,
-    "level": "良",
-    "level_key": "moderate",
-    "icon": "🟡",
-    "pm25": 25,
-    "pm10": 56,
-    "o3": 21.2,
-    "no2": 6,
-    "so2": 4.1,
+    "aqi": 34,
+    "level": "优",
+    "level_key": "good",
+    "icon": "🟢",
+    "pm25": 34,
+    "pm10": 29,
+    "o3": 24.4,
+    "no2": 5.5,
+    "so2": 5.6,
     "co": 0.1,
     "temp": -5,
-    "humidity": 53,
-    "wind": 9.7,
-    "dominant": "pm10",
-    "station_time": "2026-12-31 23:00:00",
+    "humidity": 45,
+    "wind": 4.6,
+    "dominant": "pm25",
+    "station_time": "2027-01-01 10:00:00",
     "feed_source": "qingdao",
     "advice": {
-      "summary": "空气质量良好，大多数人群可正常户外运动",
-      "outdoor": "适宜运动",
-      "window": "可适当通风",
-      "mask": "一般无需",
-      "purifier": "敏感人群可选"
+      "summary": "空气清新，非常适宜各类户外活动与开窗通风",
+      "outdoor": "非常适宜",
+      "window": "建议开窗",
+      "mask": "无需佩戴",
+      "purifier": "无需开启"
     }
   },
   "forecast_daily": [
     {
       "day": "2027-01-01",
       "pm25": {
-        "avg": 37,
+        "avg": 32,
         "min": 21,
-        "max": 68
+        "max": 42
       },
       "pm10": {
-        "avg": 19,
+        "avg": 18,
         "min": 10,
-        "max": 24
+        "max": 19
       }
     },
     {
       "day": "2027-01-02",
       "pm25": {
-        "avg": 63,
+        "avg": 61,
         "min": 42,
         "max": 68
       },
       "pm10": {
-        "avg": 24,
+        "avg": 23,
         "min": 19,
         "max": 28
       }
@@ -66,7 +66,7 @@
         "max": 138
       },
       "pm10": {
-        "avg": 30,
+        "avg": 31,
         "min": 19,
         "max": 46
       }
@@ -74,8 +74,8 @@
     {
       "day": "2027-01-04",
       "pm25": {
-        "avg": 86,
-        "min": 68,
+        "avg": 80,
+        "min": 42,
         "max": 138
       },
       "pm10": {
@@ -87,14 +87,14 @@
     {
       "day": "2027-01-05",
       "pm25": {
-        "avg": 67,
-        "min": 42,
-        "max": 87
+        "avg": 69,
+        "min": 41,
+        "max": 89
       },
       "pm10": {
-        "avg": 19,
-        "min": 14,
-        "max": 23
+        "avg": 25,
+        "min": 15,
+        "max": 46
       }
     }
   ],
@@ -275,8 +275,8 @@
     },
     {
       "date": "2027-01-01",
-      "aqi": 56,
-      "pm25": 25,
+      "aqi": 34,
+      "pm25": 34,
       "temp": -5
     }
   ],
@@ -519,6 +519,12 @@
       "t": "2027-01-01 04:51",
       "aqi": 56,
       "pm25": 25,
+      "temp": -5
+    },
+    {
+      "t": "2027-01-01 10:34",
+      "aqi": 34,
+      "pm25": 34,
       "temp": -5
     }
   ],

@@ -2,26 +2,26 @@
   "city": "厦门",
   "en": "xiamen",
   "region": "华东",
-  "update_time_bjt": "2027-01-01 04:51",
+  "update_time_bjt": "2027-01-01 10:34",
   "latest": {
     "city": "厦门",
     "en": "xiamen",
     "region": "华东",
-    "aqi": 59,
+    "aqi": 53,
     "level": "良",
     "level_key": "moderate",
     "icon": "🟡",
-    "pm25": 59,
-    "pm10": 23,
-    "o3": 15.1,
-    "no2": 6,
-    "so2": 1.6,
-    "co": 7.3,
+    "pm25": 53,
+    "pm10": 20,
+    "o3": 23.6,
+    "no2": 5.5,
+    "so2": 1.1,
+    "co": 4.6,
     "temp": 17,
-    "humidity": 63,
-    "wind": 4.6,
+    "humidity": 55,
+    "wind": 7.7,
     "dominant": "pm25",
-    "station_time": "2027-01-01 04:00:00",
+    "station_time": "2027-01-01 10:00:00",
     "feed_source": "xiamen",
     "advice": {
       "summary": "空气质量良好，大多数人群可正常户外运动",
@@ -275,8 +275,8 @@
     },
     {
       "date": "2027-01-01",
-      "aqi": 59,
-      "pm25": 59,
+      "aqi": 53,
+      "pm25": 53,
       "temp": 17
     }
   ],
@@ -519,6 +519,12 @@
       "t": "2027-01-01 04:51",
       "aqi": 59,
       "pm25": 59,
+      "temp": 17
+    },
+    {
+      "t": "2027-01-01 10:34",
+      "aqi": 53,
+      "pm25": 53,
       "temp": 17
     }
   ],

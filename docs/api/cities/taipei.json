@@ -2,26 +2,26 @@
   "city": "台北",
   "en": "taipei",
   "region": "港澳台",
-  "update_time_bjt": "2027-01-01 04:51",
+  "update_time_bjt": "2027-01-01 10:34",
   "latest": {
     "city": "台北",
     "en": "taipei",
     "region": "港澳台",
-    "aqi": 53,
+    "aqi": 89,
     "level": "良",
     "level_key": "moderate",
     "icon": "🟡",
-    "pm25": 53,
-    "pm10": 16,
-    "o3": 22.4,
-    "no2": 9.3,
-    "so2": 0.5,
-    "co": 4.3,
-    "temp": 19,
-    "humidity": 72,
-    "wind": 2.5,
+    "pm25": 89,
+    "pm10": 40,
+    "o3": 21.6,
+    "no2": 12.1,
+    "so2": 0.9,
+    "co": 5.6,
+    "temp": 13,
+    "humidity": 68.5,
+    "wind": 4.6,
     "dominant": "pm25",
-    "station_time": "2026-12-31 23:00:00",
+    "station_time": "2027-01-01 10:00:00",
     "feed_source": "taipei",
     "advice": {
       "summary": "空气质量良好，大多数人群可正常户外运动",
@@ -35,7 +35,7 @@
     {
       "day": "2027-01-01",
       "pm25": {
-        "avg": 114,
+        "avg": 116,
         "min": 68,
         "max": 159
       },
@@ -53,15 +53,15 @@
         "max": 89
       },
       "pm10": {
-        "avg": 34,
-        "min": 27,
+        "avg": 38,
+        "min": 28,
         "max": 46
       }
     },
     {
       "day": "2027-01-03",
       "pm25": {
-        "avg": 72,
+        "avg": 77,
         "min": 68,
         "max": 89
       },
@@ -79,22 +79,22 @@
         "max": 89
       },
       "pm10": {
-        "avg": 25,
-        "min": 19,
-        "max": 32
+        "avg": 26,
+        "min": 23,
+        "max": 28
       }
     },
     {
       "day": "2027-01-05",
       "pm25": {
-        "avg": 68,
+        "avg": 101,
         "min": 68,
-        "max": 68
+        "max": 138
       },
       "pm10": {
-        "avg": 24,
-        "min": 21,
-        "max": 28
+        "avg": 44,
+        "min": 23,
+        "max": 58
       }
     }
   ],
@@ -275,9 +275,9 @@
     },
     {
       "date": "2027-01-01",
-      "aqi": 53,
-      "pm25": 53,
-      "temp": 19
+      "aqi": 89,
+      "pm25": 89,
+      "temp": 13
     }
   ],
   "hourly_recent": [
@@ -520,6 +520,12 @@
       "aqi": 53,
       "pm25": 53,
       "temp": 19
+    },
+    {
+      "t": "2027-01-01 10:34",
+      "aqi": 89,
+      "pm25": 89,
+      "temp": 13
     }
   ],
   "badge_svg_url": "https://yhyh0000.github.io/aqi-crawler/badges/taipei.svg"

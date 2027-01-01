@@ -2,26 +2,26 @@
   "city": "南昌",
   "en": "nanchang",
   "region": "华东",
-  "update_time_bjt": "2027-01-01 04:51",
+  "update_time_bjt": "2027-01-01 10:34",
   "latest": {
     "city": "南昌",
     "en": "nanchang",
     "region": "华东",
-    "aqi": 184,
+    "aqi": 180,
     "level": "中度污染",
     "level_key": "unhealthy",
     "icon": "🔴",
-    "pm25": 184,
-    "pm10": 99,
-    "o3": 29.3,
-    "no2": 7.8,
+    "pm25": 180,
+    "pm10": 97,
+    "o3": 22.4,
+    "no2": 8.3,
     "so2": 4.6,
-    "co": 9.1,
+    "co": 8.2,
     "temp": 2,
     "humidity": 100,
     "wind": 3.6,
     "dominant": "pm25",
-    "station_time": "2027-01-01 04:00:00",
+    "station_time": "2027-01-01 10:00:00",
     "feed_source": "nanchang",
     "advice": {
       "summary": "中度污染，外出建议佩戴防护口罩，尽量转为室内活动",
@@ -275,8 +275,8 @@
     },
     {
       "date": "2027-01-01",
-      "aqi": 184,
-      "pm25": 184,
+      "aqi": 180,
+      "pm25": 180,
       "temp": 2
     }
   ],
@@ -519,6 +519,12 @@
       "t": "2027-01-01 04:51",
       "aqi": 184,
       "pm25": 184,
+      "temp": 2
+    },
+    {
+      "t": "2027-01-01 10:34",
+      "aqi": 180,
+      "pm25": 180,
       "temp": 2
     }
   ],

@@ -2,33 +2,33 @@
   "city": "上海",
   "en": "shanghai",
   "region": "华东",
-  "update_time_bjt": "2027-01-01 04:51",
+  "update_time_bjt": "2027-01-01 10:34",
   "latest": {
     "city": "上海",
     "en": "shanghai",
     "region": "华东",
-    "aqi": 63,
-    "level": "良",
-    "level_key": "moderate",
-    "icon": "🟡",
-    "pm25": 63,
-    "pm10": 20,
-    "o3": 23.6,
-    "no2": 8.3,
-    "so2": 3.1,
+    "aqi": 50,
+    "level": "优",
+    "level_key": "good",
+    "icon": "🟢",
+    "pm25": 50,
+    "pm10": 22,
+    "o3": 21.2,
+    "no2": 9.2,
+    "so2": 3.6,
     "co": 6.4,
     "temp": 1,
-    "humidity": 59,
-    "wind": 5.6,
+    "humidity": 37,
+    "wind": 7.7,
     "dominant": "pm25",
-    "station_time": "2027-01-01 04:00:00",
+    "station_time": "2027-01-01 08:00:00",
     "feed_source": "shanghai",
     "advice": {
-      "summary": "空气质量良好，大多数人群可正常户外运动",
-      "outdoor": "适宜运动",
-      "window": "可适当通风",
-      "mask": "一般无需",
-      "purifier": "敏感人群可选"
+      "summary": "空气清新，非常适宜各类户外活动与开窗通风",
+      "outdoor": "非常适宜",
+      "window": "建议开窗",
+      "mask": "无需佩戴",
+      "purifier": "无需开启"
     }
   },
   "forecast_daily": [
@@ -275,8 +275,8 @@
     },
     {
       "date": "2027-01-01",
-      "aqi": 63,
-      "pm25": 63,
+      "aqi": 50,
+      "pm25": 50,
       "temp": 1
     }
   ],
@@ -519,6 +519,12 @@
       "t": "2027-01-01 04:51",
       "aqi": 63,
       "pm25": 63,
+      "temp": 1
+    },
+    {
+      "t": "2027-01-01 10:34",
+      "aqi": 50,
+      "pm25": 50,
       "temp": 1
     }
   ],

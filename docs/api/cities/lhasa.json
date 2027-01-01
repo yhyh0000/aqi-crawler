@@ -2,7 +2,7 @@
   "city": "拉萨",
   "en": "lhasa",
   "region": "西南",
-  "update_time_bjt": "2027-01-01 04:51",
+  "update_time_bjt": "2027-01-01 10:34",
   "latest": {
     "city": "拉萨",
     "en": "lhasa",
@@ -12,16 +12,16 @@
     "level_key": "good",
     "icon": "🟢",
     "pm25": 30,
-    "pm10": 29,
-    "o3": 26.4,
-    "no2": 6.4,
+    "pm10": 14,
+    "o3": 28.5,
+    "no2": 8.7,
     "so2": 1.6,
     "co": 5.5,
     "temp": 12,
     "humidity": 10,
     "wind": 6.6,
     "dominant": "pm25",
-    "station_time": "2027-01-01 04:00:00",
+    "station_time": "2027-01-01 10:00:00",
     "feed_source": "lhasa",
     "advice": {
       "summary": "空气清新，非常适宜各类户外活动与开窗通风",
@@ -517,6 +517,12 @@
     },
     {
       "t": "2027-01-01 04:51",
+      "aqi": 30,
+      "pm25": 30,
+      "temp": 12
+    },
+    {
+      "t": "2027-01-01 10:34",
       "aqi": 30,
       "pm25": 30,
       "temp": 12

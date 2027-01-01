@@ -2,33 +2,33 @@
   "city": "合肥",
   "en": "hefei",
   "region": "华东",
-  "update_time_bjt": "2027-01-01 04:51",
+  "update_time_bjt": "2027-01-01 10:34",
   "latest": {
     "city": "合肥",
     "en": "hefei",
     "region": "华东",
-    "aqi": 124,
-    "level": "轻度污染",
-    "level_key": "usg",
-    "icon": "🟠",
-    "pm25": 124,
-    "pm10": 53,
-    "o3": 14.3,
-    "no2": 7.8,
-    "so2": 5.1,
-    "co": 4.6,
+    "aqi": 31,
+    "level": "优",
+    "level_key": "good",
+    "icon": "🟢",
+    "pm25": 13,
+    "pm10": 31,
+    "o3": 19.1,
+    "no2": 7.4,
+    "so2": 5.6,
+    "co": 1.9,
     "temp": -1,
-    "humidity": 86,
-    "wind": 3.6,
-    "dominant": "pm25",
-    "station_time": "2027-01-01 04:00:00",
+    "humidity": 36,
+    "wind": 4.6,
+    "dominant": "pm10",
+    "station_time": "2027-01-01 10:00:00",
     "feed_source": "hefei",
     "advice": {
-      "summary": "轻度污染，儿童、老人及呼吸敏感人群应减少长时间户外剧烈运动",
-      "outdoor": "减少剧烈运动",
-      "window": "短时通风",
-      "mask": "敏感人群佩戴",
-      "purifier": "建议开启"
+      "summary": "空气清新，非常适宜各类户外活动与开窗通风",
+      "outdoor": "非常适宜",
+      "window": "建议开窗",
+      "mask": "无需佩戴",
+      "purifier": "无需开启"
     }
   },
   "forecast_daily": [
@@ -275,8 +275,8 @@
     },
     {
       "date": "2027-01-01",
-      "aqi": 124,
-      "pm25": 124,
+      "aqi": 31,
+      "pm25": 13,
       "temp": -1
     }
   ],
@@ -519,6 +519,12 @@
       "t": "2027-01-01 04:51",
       "aqi": 124,
       "pm25": 124,
+      "temp": -1
+    },
+    {
+      "t": "2027-01-01 10:34",
+      "aqi": 31,
+      "pm25": 13,
       "temp": -1
     }
   ],

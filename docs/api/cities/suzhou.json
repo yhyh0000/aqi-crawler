@@ -2,26 +2,26 @@
   "city": "苏州",
   "en": "suzhou",
   "region": "华东",
-  "update_time_bjt": "2027-01-01 04:51",
+  "update_time_bjt": "2027-01-01 10:34",
   "latest": {
     "city": "苏州",
     "en": "suzhou",
     "region": "华东",
-    "aqi": 68,
+    "aqi": 53,
     "level": "良",
     "level_key": "moderate",
     "icon": "🟡",
-    "pm25": 68,
-    "pm10": 25,
-    "o3": 21.6,
+    "pm25": 53,
+    "pm10": 28,
+    "o3": 22,
     "no2": 8.3,
     "so2": 5.1,
-    "co": 3.7,
+    "co": 5.5,
     "temp": 1,
-    "humidity": 59,
-    "wind": 5.6,
+    "humidity": 34,
+    "wind": 8.7,
     "dominant": "pm25",
-    "station_time": "2027-01-01 04:00:00",
+    "station_time": "2027-01-01 09:00:00",
     "feed_source": "suzhou",
     "advice": {
       "summary": "空气质量良好，大多数人群可正常户外运动",
@@ -275,8 +275,8 @@
     },
     {
       "date": "2027-01-01",
-      "aqi": 68,
-      "pm25": 68,
+      "aqi": 53,
+      "pm25": 53,
       "temp": 1
     }
   ],
@@ -519,6 +519,12 @@
       "t": "2027-01-01 04:51",
       "aqi": 68,
       "pm25": 68,
+      "temp": 1
+    },
+    {
+      "t": "2027-01-01 10:34",
+      "aqi": 53,
+      "pm25": 53,
       "temp": 1
     }
   ],

@@ -2,33 +2,33 @@
   "city": "广州",
   "en": "guangzhou",
   "region": "华南",
-  "update_time_bjt": "2027-01-01 04:51",
+  "update_time_bjt": "2027-01-01 10:34",
   "latest": {
     "city": "广州",
     "en": "guangzhou",
     "region": "华南",
-    "aqi": 65,
-    "level": "良",
-    "level_key": "moderate",
-    "icon": "🟡",
-    "pm25": 65,
-    "pm10": 24,
-    "o3": 25.2,
-    "no2": 6,
-    "so2": 2.1,
-    "co": 5.5,
+    "aqi": 107,
+    "level": "轻度污染",
+    "level_key": "usg",
+    "icon": "🟠",
+    "pm25": 107,
+    "pm10": 50,
+    "o3": 22.4,
+    "no2": 10.6,
+    "so2": 2.6,
+    "co": 6.4,
     "temp": 14,
     "humidity": 50,
-    "wind": 7.7,
+    "wind": 7.2,
     "dominant": "pm25",
-    "station_time": "2027-01-01 04:00:00",
+    "station_time": "2027-01-01 09:00:00",
     "feed_source": "@8318",
     "advice": {
-      "summary": "空气质量良好，大多数人群可正常户外运动",
-      "outdoor": "适宜运动",
-      "window": "可适当通风",
-      "mask": "一般无需",
-      "purifier": "敏感人群可选"
+      "summary": "轻度污染，儿童、老人及呼吸敏感人群应减少长时间户外剧烈运动",
+      "outdoor": "减少剧烈运动",
+      "window": "短时通风",
+      "mask": "敏感人群佩戴",
+      "purifier": "建议开启"
     }
   },
   "forecast_daily": [
@@ -125,8 +125,8 @@
     },
     {
       "date": "2027-01-01",
-      "aqi": 65,
-      "pm25": 65,
+      "aqi": 107,
+      "pm25": 107,
       "temp": 14
     }
   ],
@@ -195,6 +195,12 @@
       "t": "2027-01-01 04:51",
       "aqi": 65,
       "pm25": 65,
+      "temp": 14
+    },
+    {
+      "t": "2027-01-01 10:34",
+      "aqi": 107,
+      "pm25": 107,
       "temp": 14
     }
   ],

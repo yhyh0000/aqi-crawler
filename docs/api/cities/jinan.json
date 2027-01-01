@@ -2,26 +2,26 @@
   "city": "济南",
   "en": "jinan",
   "region": "华东",
-  "update_time_bjt": "2027-01-01 04:51",
+  "update_time_bjt": "2027-01-01 10:34",
   "latest": {
     "city": "济南",
     "en": "jinan",
     "region": "华东",
-    "aqi": 22,
+    "aqi": 31,
     "level": "优",
     "level_key": "good",
     "icon": "🟢",
-    "pm25": 13,
-    "pm10": 19,
-    "o3": 22,
-    "no2": 5.5,
-    "so2": 4.6,
+    "pm25": 21,
+    "pm10": 31,
+    "o3": 15.1,
+    "no2": 10.6,
+    "so2": 5.6,
     "co": 0.1,
     "temp": 0,
     "humidity": 43,
     "wind": 7.7,
-    "dominant": "o3",
-    "station_time": "2027-01-01 04:00:00",
+    "dominant": "pm10",
+    "station_time": "2027-01-01 09:00:00",
     "feed_source": "jinan",
     "advice": {
       "summary": "空气清新，非常适宜各类户外活动与开窗通风",
@@ -275,8 +275,8 @@
     },
     {
       "date": "2027-01-01",
-      "aqi": 22,
-      "pm25": 13,
+      "aqi": 31,
+      "pm25": 21,
       "temp": 0
     }
   ],
@@ -519,6 +519,12 @@
       "t": "2027-01-01 04:51",
       "aqi": 22,
       "pm25": 13,
+      "temp": 0
+    },
+    {
+      "t": "2027-01-01 10:34",
+      "aqi": 31,
+      "pm25": 21,
       "temp": 0
     }
   ],

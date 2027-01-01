@@ -2,26 +2,26 @@
   "city": "长沙",
   "en": "changsha",
   "region": "华中",
-  "update_time_bjt": "2027-01-01 04:51",
+  "update_time_bjt": "2027-01-01 10:34",
   "latest": {
     "city": "长沙",
     "en": "changsha",
     "region": "华中",
-    "aqi": 153,
+    "aqi": 163,
     "level": "中度污染",
     "level_key": "unhealthy",
     "icon": "🔴",
-    "pm25": 153,
-    "pm10": 76,
-    "o3": 26.4,
-    "no2": 12.8,
-    "so2": 2.6,
-    "co": 10.9,
-    "temp": 3,
-    "humidity": 69,
-    "wind": 0.5,
+    "pm25": 163,
+    "pm10": 75,
+    "o3": 29.3,
+    "no2": 10.6,
+    "so2": 2.1,
+    "co": 9.1,
+    "temp": 6,
+    "humidity": 60,
+    "wind": 3.6,
     "dominant": "pm25",
-    "station_time": "2027-01-01 04:00:00",
+    "station_time": "2027-01-01 10:00:00",
     "feed_source": "changsha",
     "advice": {
       "summary": "中度污染，外出建议佩戴防护口罩，尽量转为室内活动",
@@ -275,9 +275,9 @@
     },
     {
       "date": "2027-01-01",
-      "aqi": 153,
-      "pm25": 153,
-      "temp": 3
+      "aqi": 163,
+      "pm25": 163,
+      "temp": 6
     }
   ],
   "hourly_recent": [
@@ -520,6 +520,12 @@
       "aqi": 153,
       "pm25": 153,
       "temp": 3
+    },
+    {
+      "t": "2027-01-01 10:34",
+      "aqi": 163,
+      "pm25": 163,
+      "temp": 6
     }
   ],
   "badge_svg_url": "https://yhyh0000.github.io/aqi-crawler/badges/changsha.svg"
