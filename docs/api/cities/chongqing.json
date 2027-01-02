@@ -2,33 +2,33 @@
   "city": "重庆",
   "en": "chongqing",
   "region": "西南",
-  "update_time_bjt": "2027-01-02 05:14",
+  "update_time_bjt": "2027-01-02 10:33",
   "latest": {
     "city": "重庆",
     "en": "chongqing",
     "region": "西南",
-    "aqi": 102,
-    "level": "轻度污染",
-    "level_key": "usg",
-    "icon": "🟠",
-    "pm25": 102,
-    "pm10": 51,
-    "o3": 16.3,
-    "no2": 10.6,
+    "aqi": 85,
+    "level": "良",
+    "level_key": "moderate",
+    "icon": "🟡",
+    "pm25": 85,
+    "pm10": 46,
+    "o3": 12.2,
+    "no2": 9.2,
     "so2": 2.1,
-    "co": 4.9,
+    "co": 4,
     "temp": 6,
     "humidity": 100,
     "wind": 1.5,
     "dominant": "pm25",
-    "station_time": "2027-01-02 04:00:00",
+    "station_time": "2027-01-02 10:00:00",
     "feed_source": "chongqing",
     "advice": {
-      "summary": "轻度污染，儿童、老人及呼吸敏感人群应减少长时间户外剧烈运动",
-      "outdoor": "减少剧烈运动",
-      "window": "短时通风",
-      "mask": "敏感人群佩戴",
-      "purifier": "建议开启"
+      "summary": "空气质量良好，大多数人群可正常户外运动",
+      "outdoor": "适宜运动",
+      "window": "可适当通风",
+      "mask": "一般无需",
+      "purifier": "敏感人群可选"
     }
   },
   "forecast_daily": [
@@ -275,8 +275,8 @@
     },
     {
       "date": "2027-01-02",
-      "aqi": 102,
-      "pm25": 102,
+      "aqi": 85,
+      "pm25": 85,
       "temp": 6
     }
   ],
@@ -537,6 +537,12 @@
       "t": "2027-01-02 05:14",
       "aqi": 102,
       "pm25": 102,
+      "temp": 6
+    },
+    {
+      "t": "2027-01-02 10:33",
+      "aqi": 85,
+      "pm25": 85,
       "temp": 6
     }
   ],

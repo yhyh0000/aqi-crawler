@@ -2,33 +2,33 @@
   "city": "绵阳",
   "en": "mianyang",
   "region": "西南",
-  "update_time_bjt": "2027-01-02 05:14",
+  "update_time_bjt": "2027-01-02 10:33",
   "latest": {
     "city": "绵阳",
     "en": "mianyang",
     "region": "西南",
-    "aqi": 95,
-    "level": "良",
-    "level_key": "moderate",
-    "icon": "🟡",
-    "pm25": 95,
-    "pm10": 48,
-    "o3": 17.9,
-    "no2": 11,
+    "aqi": 109,
+    "level": "轻度污染",
+    "level_key": "usg",
+    "icon": "🟠",
+    "pm25": 109,
+    "pm10": 54,
+    "o3": 14.7,
+    "no2": 14.7,
     "so2": 6.6,
-    "co": 1.9,
+    "co": 2.8,
     "temp": 20,
     "humidity": 44.1,
     "wind": 3,
     "dominant": "pm25",
-    "station_time": "2027-01-02 04:00:00",
+    "station_time": "2027-01-02 10:00:00",
     "feed_source": "mianyang",
     "advice": {
-      "summary": "空气质量良好，大多数人群可正常户外运动",
-      "outdoor": "适宜运动",
-      "window": "可适当通风",
-      "mask": "一般无需",
-      "purifier": "敏感人群可选"
+      "summary": "轻度污染，儿童、老人及呼吸敏感人群应减少长时间户外剧烈运动",
+      "outdoor": "减少剧烈运动",
+      "window": "短时通风",
+      "mask": "敏感人群佩戴",
+      "purifier": "建议开启"
     }
   },
   "forecast_daily": [
@@ -131,8 +131,8 @@
     },
     {
       "date": "2027-01-02",
-      "aqi": 95,
-      "pm25": 95,
+      "aqi": 109,
+      "pm25": 109,
       "temp": 20
     }
   ],
@@ -225,6 +225,12 @@
       "t": "2027-01-02 05:14",
       "aqi": 95,
       "pm25": 95,
+      "temp": 20
+    },
+    {
+      "t": "2027-01-02 10:33",
+      "aqi": 109,
+      "pm25": 109,
       "temp": 20
     }
   ],

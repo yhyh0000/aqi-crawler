@@ -2,26 +2,26 @@
   "city": "大连",
   "en": "dalian",
   "region": "东北",
-  "update_time_bjt": "2027-01-02 05:14",
+  "update_time_bjt": "2027-01-02 10:33",
   "latest": {
     "city": "大连",
     "en": "dalian",
     "region": "东北",
-    "aqi": 26,
+    "aqi": 38,
     "level": "优",
     "level_key": "good",
     "icon": "🟢",
-    "pm25": 13,
-    "pm10": 26,
-    "o3": 25.6,
+    "pm25": 38,
+    "pm10": 24,
+    "o3": 24,
     "no2": 2.3,
-    "so2": 4.6,
+    "so2": 11.2,
     "co": 1,
     "temp": -4,
-    "humidity": 38,
-    "wind": 5.6,
-    "dominant": "pm10",
-    "station_time": "2027-01-02 04:00:00",
+    "humidity": 45,
+    "wind": 1.5,
+    "dominant": "pm25",
+    "station_time": "2027-01-02 10:00:00",
     "feed_source": "dalian",
     "advice": {
       "summary": "空气清新，非常适宜各类户外活动与开窗通风",
@@ -275,8 +275,8 @@
     },
     {
       "date": "2027-01-02",
-      "aqi": 26,
-      "pm25": 13,
+      "aqi": 38,
+      "pm25": 38,
       "temp": -4
     }
   ],
@@ -537,6 +537,12 @@
       "t": "2027-01-02 05:14",
       "aqi": 26,
       "pm25": 13,
+      "temp": -4
+    },
+    {
+      "t": "2027-01-02 10:33",
+      "aqi": 38,
+      "pm25": 38,
       "temp": -4
     }
   ],

@@ -2,26 +2,26 @@
   "city": "金华",
   "en": "jinhua",
   "region": "华东",
-  "update_time_bjt": "2027-01-02 05:14",
+  "update_time_bjt": "2027-01-02 10:33",
   "latest": {
     "city": "金华",
     "en": "jinhua",
     "region": "华东",
-    "aqi": 72,
+    "aqi": 97,
     "level": "良",
     "level_key": "moderate",
     "icon": "🟡",
-    "pm25": 72,
-    "pm10": 42,
+    "pm25": 97,
+    "pm10": 53,
     "o3": 10.2,
-    "no2": 15.1,
+    "no2": 13.3,
     "so2": 4.1,
-    "co": 4.6,
+    "co": 6.4,
     "temp": 13.6,
     "humidity": 96.2,
     "wind": 2,
     "dominant": "pm25",
-    "station_time": "2027-01-02 04:00:00",
+    "station_time": "2027-01-02 09:00:00",
     "feed_source": "jinhua",
     "advice": {
       "summary": "空气质量良好，大多数人群可正常户外运动",
@@ -131,8 +131,8 @@
     },
     {
       "date": "2027-01-02",
-      "aqi": 72,
-      "pm25": 72,
+      "aqi": 97,
+      "pm25": 97,
       "temp": 13.6
     }
   ],
@@ -225,6 +225,12 @@
       "t": "2027-01-02 05:14",
       "aqi": 72,
       "pm25": 72,
+      "temp": 13.6
+    },
+    {
+      "t": "2027-01-02 10:33",
+      "aqi": 97,
+      "pm25": 97,
       "temp": 13.6
     }
   ],

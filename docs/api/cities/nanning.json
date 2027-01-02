@@ -2,7 +2,7 @@
   "city": "南宁",
   "en": "nanning",
   "region": "华南",
-  "update_time_bjt": "2027-01-02 05:14",
+  "update_time_bjt": "2027-01-02 10:33",
   "latest": {
     "city": "南宁",
     "en": "nanning",
@@ -12,16 +12,16 @@
     "level_key": "usg",
     "icon": "🟠",
     "pm25": 139,
-    "pm10": 52,
-    "o3": 37.4,
-    "no2": 9.2,
-    "so2": 5.6,
-    "co": 6.4,
+    "pm10": 51,
+    "o3": 30.9,
+    "no2": 11.5,
+    "so2": 4.1,
+    "co": 7.3,
     "temp": 13,
-    "humidity": 47,
+    "humidity": 54,
     "wind": 2.5,
     "dominant": "pm25",
-    "station_time": "2027-01-02 03:00:00",
+    "station_time": "2027-01-02 10:00:00",
     "feed_source": "nanning",
     "advice": {
       "summary": "轻度污染，儿童、老人及呼吸敏感人群应减少长时间户外剧烈运动",
@@ -535,6 +535,12 @@
     },
     {
       "t": "2027-01-02 05:14",
+      "aqi": 139,
+      "pm25": 139,
+      "temp": 13
+    },
+    {
+      "t": "2027-01-02 10:33",
       "aqi": 139,
       "pm25": 139,
       "temp": 13

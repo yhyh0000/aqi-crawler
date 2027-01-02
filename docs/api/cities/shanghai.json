@@ -2,26 +2,26 @@
   "city": "上海",
   "en": "shanghai",
   "region": "华东",
-  "update_time_bjt": "2027-01-02 05:14",
+  "update_time_bjt": "2027-01-02 10:33",
   "latest": {
     "city": "上海",
     "en": "shanghai",
     "region": "华东",
-    "aqi": 68,
+    "aqi": 82,
     "level": "良",
     "level_key": "moderate",
     "icon": "🟡",
-    "pm25": 68,
-    "pm10": 35,
-    "o3": 13.5,
+    "pm25": 82,
+    "pm10": 50,
+    "o3": 16.3,
     "no2": 16,
     "so2": 5.6,
-    "co": 9.1,
-    "temp": 0,
-    "humidity": 40,
-    "wind": 1.5,
+    "co": 8.2,
+    "temp": 3,
+    "humidity": 29,
+    "wind": 4.6,
     "dominant": "pm25",
-    "station_time": "2027-01-02 04:00:00",
+    "station_time": "2027-01-02 09:00:00",
     "feed_source": "shanghai",
     "advice": {
       "summary": "空气质量良好，大多数人群可正常户外运动",
@@ -275,9 +275,9 @@
     },
     {
       "date": "2027-01-02",
-      "aqi": 68,
-      "pm25": 68,
-      "temp": 0
+      "aqi": 82,
+      "pm25": 82,
+      "temp": 3
     }
   ],
   "hourly_recent": [
@@ -538,6 +538,12 @@
       "aqi": 68,
       "pm25": 68,
       "temp": 0
+    },
+    {
+      "t": "2027-01-02 10:33",
+      "aqi": 82,
+      "pm25": 82,
+      "temp": 3
     }
   ],
   "badge_svg_url": "https://yhyh0000.github.io/aqi-crawler/badges/shanghai.svg"

@@ -2,26 +2,26 @@
   "city": "喀什",
   "en": "kashi",
   "region": "西北",
-  "update_time_bjt": "2027-01-02 05:14",
+  "update_time_bjt": "2027-01-02 10:33",
   "latest": {
     "city": "喀什",
     "en": "kashi",
     "region": "西北",
-    "aqi": 144,
+    "aqi": 149,
     "level": "轻度污染",
     "level_key": "usg",
     "icon": "🟠",
-    "pm25": 144,
-    "pm10": 59,
-    "o3": 8.6,
-    "no2": 21.1,
-    "so2": 2.6,
-    "co": 17.2,
-    "temp": -10,
-    "humidity": 66,
-    "wind": 2.5,
+    "pm25": 149,
+    "pm10": 58,
+    "o3": 6.1,
+    "no2": 22.9,
+    "so2": 3.6,
+    "co": 14.5,
+    "temp": -11,
+    "humidity": 72,
+    "wind": 3.6,
     "dominant": "pm25",
-    "station_time": "2027-01-02 04:00:00",
+    "station_time": "2027-01-02 10:00:00",
     "feed_source": "kashi",
     "advice": {
       "summary": "轻度污染，儿童、老人及呼吸敏感人群应减少长时间户外剧烈运动",
@@ -131,9 +131,9 @@
     },
     {
       "date": "2027-01-02",
-      "aqi": 144,
-      "pm25": 144,
-      "temp": -10
+      "aqi": 149,
+      "pm25": 149,
+      "temp": -11
     }
   ],
   "hourly_recent": [
@@ -226,6 +226,12 @@
       "aqi": 144,
       "pm25": 144,
       "temp": -10
+    },
+    {
+      "t": "2027-01-02 10:33",
+      "aqi": 149,
+      "pm25": 149,
+      "temp": -11
     }
   ],
   "badge_svg_url": "https://yhyh0000.github.io/aqi-crawler/badges/kashi.svg"
