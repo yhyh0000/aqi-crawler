@@ -2,26 +2,26 @@
   "city": "太原",
   "en": "taiyuan",
   "region": "华北",
-  "update_time_bjt": "2027-01-02 19:15",
+  "update_time_bjt": "2027-01-03 02:09",
   "latest": {
     "city": "太原",
     "en": "taiyuan",
     "region": "华北",
-    "aqi": 32,
+    "aqi": 37,
     "level": "优",
     "level_key": "good",
     "icon": "🟢",
-    "pm25": 13,
-    "pm10": 23,
-    "o3": 32.1,
-    "no2": 3.2,
-    "so2": 3.6,
+    "pm25": 30,
+    "pm10": 37,
+    "o3": 26.9,
+    "no2": 6,
+    "so2": 4.6,
     "co": 3.7,
-    "temp": 0,
-    "humidity": 28,
-    "wind": 5.6,
-    "dominant": "o3",
-    "station_time": "2027-01-02 18:00:00",
+    "temp": -6,
+    "humidity": 45,
+    "wind": 3.6,
+    "dominant": "pm10",
+    "station_time": "2027-01-03 01:00:00",
     "feed_source": "taiyuan",
     "advice": {
       "summary": "空气清新，非常适宜各类户外活动与开窗通风",
@@ -32,19 +32,6 @@
     }
   },
   "forecast_daily": [
-    {
-      "day": "2027-01-02",
-      "pm25": {
-        "avg": 49,
-        "min": 23,
-        "max": 68
-      },
-      "pm10": {
-        "avg": 13,
-        "min": 8,
-        "max": 19
-      }
-    },
     {
       "day": "2027-01-03",
       "pm25": {
@@ -96,15 +83,22 @@
         "min": 1,
         "max": 12
       }
+    },
+    {
+      "day": "2027-01-07",
+      "pm25": {
+        "avg": 62,
+        "min": 32,
+        "max": 89
+      },
+      "pm10": {
+        "avg": 17,
+        "min": 8,
+        "max": 28
+      }
     }
   ],
   "daily_30d": [
-    {
-      "date": "2026-12-04",
-      "aqi": 166,
-      "pm25": 166,
-      "temp": 5
-    },
     {
       "date": "2026-12-05",
       "aqi": 175,
@@ -278,6 +272,12 @@
       "aqi": 32,
       "pm25": 13,
       "temp": 0
+    },
+    {
+      "date": "2027-01-03",
+      "aqi": 37,
+      "pm25": 30,
+      "temp": -6
     }
   ],
   "hourly_recent": [
@@ -550,6 +550,12 @@
       "aqi": 32,
       "pm25": 13,
       "temp": 0
+    },
+    {
+      "t": "2027-01-03 02:09",
+      "aqi": 37,
+      "pm25": 30,
+      "temp": -6
     }
   ],
   "badge_svg_url": "https://yhyh0000.github.io/aqi-crawler/badges/taiyuan.svg"

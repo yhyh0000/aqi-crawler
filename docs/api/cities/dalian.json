@@ -2,26 +2,26 @@
   "city": "大连",
   "en": "dalian",
   "region": "东北",
-  "update_time_bjt": "2027-01-02 19:15",
+  "update_time_bjt": "2027-01-03 02:09",
   "latest": {
     "city": "大连",
     "en": "dalian",
     "region": "东北",
-    "aqi": 55,
+    "aqi": 59,
     "level": "良",
     "level_key": "moderate",
     "icon": "🟡",
-    "pm25": 55,
-    "pm10": 36,
-    "o3": 20.4,
-    "no2": 7.4,
+    "pm25": 59,
+    "pm10": 24,
+    "o3": 16.7,
+    "no2": 6.4,
     "so2": 5.1,
     "co": 5.5,
-    "temp": -6,
-    "humidity": 41,
-    "wind": 1.5,
+    "temp": -8,
+    "humidity": 67,
+    "wind": 0.5,
     "dominant": "pm25",
-    "station_time": "2027-01-02 18:00:00",
+    "station_time": "2027-01-03 01:00:00",
     "feed_source": "dalian",
     "advice": {
       "summary": "空气质量良好，大多数人群可正常户外运动",
@@ -32,19 +32,6 @@
     }
   },
   "forecast_daily": [
-    {
-      "day": "2027-01-02",
-      "pm25": {
-        "avg": 12,
-        "min": 1,
-        "max": 28
-      },
-      "pm10": {
-        "avg": 6,
-        "min": 1,
-        "max": 19
-      }
-    },
     {
       "day": "2027-01-03",
       "pm25": {
@@ -96,15 +83,22 @@
         "min": 7,
         "max": 19
       }
+    },
+    {
+      "day": "2027-01-07",
+      "pm25": {
+        "avg": 22,
+        "min": 13,
+        "max": 30
+      },
+      "pm10": {
+        "avg": 12,
+        "min": 7,
+        "max": 19
+      }
     }
   ],
   "daily_30d": [
-    {
-      "date": "2026-12-04",
-      "aqi": 173,
-      "pm25": 173,
-      "temp": 8
-    },
     {
       "date": "2026-12-05",
       "aqi": 174,
@@ -278,6 +272,12 @@
       "aqi": 55,
       "pm25": 55,
       "temp": -6
+    },
+    {
+      "date": "2027-01-03",
+      "aqi": 59,
+      "pm25": 59,
+      "temp": -8
     }
   ],
   "hourly_recent": [
@@ -550,6 +550,12 @@
       "aqi": 55,
       "pm25": 55,
       "temp": -6
+    },
+    {
+      "t": "2027-01-03 02:09",
+      "aqi": 59,
+      "pm25": 59,
+      "temp": -8
     }
   ],
   "badge_svg_url": "https://yhyh0000.github.io/aqi-crawler/badges/dalian.svg"

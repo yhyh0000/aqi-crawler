@@ -2,26 +2,26 @@
   "city": "郑州",
   "en": "zhengzhou",
   "region": "华中",
-  "update_time_bjt": "2027-01-02 19:15",
+  "update_time_bjt": "2027-01-03 02:09",
   "latest": {
     "city": "郑州",
     "en": "zhengzhou",
     "region": "华中",
-    "aqi": 61,
+    "aqi": 63,
     "level": "良",
     "level_key": "moderate",
     "icon": "🟡",
-    "pm25": 61,
-    "pm10": 40,
-    "o3": 30.5,
-    "no2": 6,
-    "so2": 3.1,
-    "co": 4.6,
-    "temp": 5,
-    "humidity": 20,
-    "wind": 2.5,
+    "pm25": 63,
+    "pm10": 23,
+    "o3": 26.9,
+    "no2": 5.5,
+    "so2": 4.6,
+    "co": 1.9,
+    "temp": 3,
+    "humidity": 21,
+    "wind": 5.6,
     "dominant": "pm25",
-    "station_time": "2027-01-02 18:00:00",
+    "station_time": "2027-01-03 01:00:00",
     "feed_source": "zhengzhou",
     "advice": {
       "summary": "空气质量良好，大多数人群可正常户外运动",
@@ -32,19 +32,6 @@
     }
   },
   "forecast_daily": [
-    {
-      "day": "2027-01-02",
-      "pm25": {
-        "avg": 68,
-        "min": 68,
-        "max": 70
-      },
-      "pm10": {
-        "avg": 19,
-        "min": 19,
-        "max": 20
-      }
-    },
     {
       "day": "2027-01-03",
       "pm25": {
@@ -96,15 +83,22 @@
         "min": 7,
         "max": 25
       }
+    },
+    {
+      "day": "2027-01-07",
+      "pm25": {
+        "avg": 109,
+        "min": 68,
+        "max": 138
+      },
+      "pm10": {
+        "avg": 36,
+        "min": 19,
+        "max": 46
+      }
     }
   ],
   "daily_30d": [
-    {
-      "date": "2026-12-04",
-      "aqi": 178,
-      "pm25": 178,
-      "temp": 11
-    },
     {
       "date": "2026-12-05",
       "aqi": 99,
@@ -278,6 +272,12 @@
       "aqi": 61,
       "pm25": 61,
       "temp": 5
+    },
+    {
+      "date": "2027-01-03",
+      "aqi": 63,
+      "pm25": 63,
+      "temp": 3
     }
   ],
   "hourly_recent": [
@@ -550,6 +550,12 @@
       "aqi": 61,
       "pm25": 61,
       "temp": 5
+    },
+    {
+      "t": "2027-01-03 02:09",
+      "aqi": 63,
+      "pm25": 63,
+      "temp": 3
     }
   ],
   "badge_svg_url": "https://yhyh0000.github.io/aqi-crawler/badges/zhengzhou.svg"

@@ -2,7 +2,7 @@
   "city": "呼和浩特",
   "en": "hohhot",
   "region": "华北",
-  "update_time_bjt": "2027-01-02 19:15",
+  "update_time_bjt": "2027-01-03 02:09",
   "latest": {
     "city": "呼和浩特",
     "en": "hohhot",
@@ -12,16 +12,16 @@
     "level_key": "moderate",
     "icon": "🟡",
     "pm25": 95,
-    "pm10": 71,
-    "o3": 13,
-    "no2": 10.1,
-    "so2": 4.1,
-    "co": 5.5,
-    "temp": -10,
-    "humidity": 61,
+    "pm10": 67,
+    "o3": 3.7,
+    "no2": 15.6,
+    "so2": 2.1,
+    "co": 6.4,
+    "temp": -14,
+    "humidity": 65,
     "wind": 1.5,
     "dominant": "pm25",
-    "station_time": "2027-01-02 18:00:00",
+    "station_time": "2027-01-03 01:00:00",
     "feed_source": "hohhot",
     "advice": {
       "summary": "空气质量良好，大多数人群可正常户外运动",
@@ -32,19 +32,6 @@
     }
   },
   "forecast_daily": [
-    {
-      "day": "2027-01-02",
-      "pm25": {
-        "avg": 48,
-        "min": 30,
-        "max": 68
-      },
-      "pm10": {
-        "avg": 12,
-        "min": 8,
-        "max": 19
-      }
-    },
     {
       "day": "2027-01-03",
       "pm25": {
@@ -96,15 +83,22 @@
         "min": 1,
         "max": 10
       }
+    },
+    {
+      "day": "2027-01-07",
+      "pm25": {
+        "avg": 66,
+        "min": 48,
+        "max": 68
+      },
+      "pm10": {
+        "avg": 18,
+        "min": 11,
+        "max": 19
+      }
     }
   ],
   "daily_30d": [
-    {
-      "date": "2026-12-04",
-      "aqi": 80,
-      "pm25": 80,
-      "temp": 2
-    },
     {
       "date": "2026-12-05",
       "aqi": 95,
@@ -278,6 +272,12 @@
       "aqi": 95,
       "pm25": 95,
       "temp": -10
+    },
+    {
+      "date": "2027-01-03",
+      "aqi": 95,
+      "pm25": 95,
+      "temp": -14
     }
   ],
   "hourly_recent": [
@@ -550,6 +550,12 @@
       "aqi": 95,
       "pm25": 95,
       "temp": -10
+    },
+    {
+      "t": "2027-01-03 02:09",
+      "aqi": 95,
+      "pm25": 95,
+      "temp": -14
     }
   ],
   "badge_svg_url": "https://yhyh0000.github.io/aqi-crawler/badges/hohhot.svg"

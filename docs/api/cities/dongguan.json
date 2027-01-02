@@ -2,26 +2,26 @@
   "city": "东莞",
   "en": "dongguan",
   "region": "华南",
-  "update_time_bjt": "2027-01-02 19:15",
+  "update_time_bjt": "2027-01-03 02:09",
   "latest": {
     "city": "东莞",
     "en": "dongguan",
     "region": "华南",
-    "aqi": 139,
+    "aqi": 109,
     "level": "轻度污染",
     "level_key": "usg",
     "icon": "🟠",
-    "pm25": 139,
-    "pm10": 58,
-    "o3": 26.9,
-    "no2": 9.6,
-    "so2": 3.1,
-    "co": 9.1,
-    "temp": 15,
-    "humidity": 45.5,
-    "wind": 4.1,
+    "pm25": 109,
+    "pm10": 48,
+    "o3": 26,
+    "no2": 7.4,
+    "so2": 2.1,
+    "co": 8.2,
+    "temp": 14,
+    "humidity": 47,
+    "wind": 4.6,
     "dominant": "pm25",
-    "station_time": "2027-01-02 18:00:00",
+    "station_time": "2027-01-03 01:00:00",
     "feed_source": "dongguan",
     "advice": {
       "summary": "轻度污染，儿童、老人及呼吸敏感人群应减少长时间户外剧烈运动",
@@ -32,19 +32,6 @@
     }
   },
   "forecast_daily": [
-    {
-      "day": "2027-01-02",
-      "pm25": {
-        "avg": 97,
-        "min": 89,
-        "max": 138
-      },
-      "pm10": {
-        "avg": 31,
-        "min": 28,
-        "max": 46
-      }
-    },
     {
       "day": "2027-01-03",
       "pm25": {
@@ -96,6 +83,19 @@
         "min": 28,
         "max": 46
       }
+    },
+    {
+      "day": "2027-01-07",
+      "pm25": {
+        "avg": 70,
+        "min": 57,
+        "max": 89
+      },
+      "pm10": {
+        "avg": 20,
+        "min": 19,
+        "max": 28
+      }
     }
   ],
   "daily_30d": [
@@ -134,6 +134,12 @@
       "aqi": 139,
       "pm25": 139,
       "temp": 15
+    },
+    {
+      "date": "2027-01-03",
+      "aqi": 109,
+      "pm25": 109,
+      "temp": 14
     }
   ],
   "hourly_recent": [
@@ -238,6 +244,12 @@
       "aqi": 139,
       "pm25": 139,
       "temp": 15
+    },
+    {
+      "t": "2027-01-03 02:09",
+      "aqi": 109,
+      "pm25": 109,
+      "temp": 14
     }
   ],
   "badge_svg_url": "https://yhyh0000.github.io/aqi-crawler/badges/dongguan.svg"

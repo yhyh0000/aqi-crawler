@@ -2,49 +2,36 @@
   "city": "扬州",
   "en": "yangzhou",
   "region": "华东",
-  "update_time_bjt": "2027-01-02 19:15",
+  "update_time_bjt": "2027-01-03 02:09",
   "latest": {
     "city": "扬州",
     "en": "yangzhou",
     "region": "华东",
-    "aqi": 38,
-    "level": "优",
-    "level_key": "good",
-    "icon": "🟢",
-    "pm25": 38,
-    "pm10": 38,
-    "o3": 25.2,
-    "no2": 9.2,
-    "so2": 2.6,
-    "co": 6.4,
-    "temp": 4,
-    "humidity": 35,
+    "aqi": 85,
+    "level": "良",
+    "level_key": "moderate",
+    "icon": "🟡",
+    "pm25": 85,
+    "pm10": 54,
+    "o3": 7.8,
+    "no2": 22,
+    "so2": 3.1,
+    "co": 7.3,
+    "temp": -1,
+    "humidity": 68,
     "wind": 1.5,
     "dominant": "pm25",
-    "station_time": "2027-01-02 18:00:00",
+    "station_time": "2027-01-03 00:00:00",
     "feed_source": "yangzhou",
     "advice": {
-      "summary": "空气清新，非常适宜各类户外活动与开窗通风",
-      "outdoor": "非常适宜",
-      "window": "建议开窗",
-      "mask": "无需佩戴",
-      "purifier": "无需开启"
+      "summary": "空气质量良好，大多数人群可正常户外运动",
+      "outdoor": "适宜运动",
+      "window": "可适当通风",
+      "mask": "一般无需",
+      "purifier": "敏感人群可选"
     }
   },
   "forecast_daily": [
-    {
-      "day": "2027-01-02",
-      "pm25": {
-        "avg": 120,
-        "min": 71,
-        "max": 138
-      },
-      "pm10": {
-        "avg": 40,
-        "min": 21,
-        "max": 46
-      }
-    },
     {
       "day": "2027-01-03",
       "pm25": {
@@ -96,6 +83,19 @@
         "min": 28,
         "max": 58
       }
+    },
+    {
+      "day": "2027-01-07",
+      "pm25": {
+        "avg": 82,
+        "min": 43,
+        "max": 138
+      },
+      "pm10": {
+        "avg": 25,
+        "min": 11,
+        "max": 46
+      }
     }
   ],
   "daily_30d": [
@@ -134,6 +134,12 @@
       "aqi": 38,
       "pm25": 38,
       "temp": 4
+    },
+    {
+      "date": "2027-01-03",
+      "aqi": 85,
+      "pm25": 85,
+      "temp": -1
     }
   ],
   "hourly_recent": [
@@ -238,6 +244,12 @@
       "aqi": 38,
       "pm25": 38,
       "temp": 4
+    },
+    {
+      "t": "2027-01-03 02:09",
+      "aqi": 85,
+      "pm25": 85,
+      "temp": -1
     }
   ],
   "badge_svg_url": "https://yhyh0000.github.io/aqi-crawler/badges/yangzhou.svg"

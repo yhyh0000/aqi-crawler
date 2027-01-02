@@ -2,26 +2,26 @@
   "city": "石家庄",
   "en": "shijiazhuang",
   "region": "华北",
-  "update_time_bjt": "2027-01-02 19:15",
+  "update_time_bjt": "2027-01-03 02:09",
   "latest": {
     "city": "石家庄",
     "en": "shijiazhuang",
     "region": "华北",
-    "aqi": 40,
+    "aqi": 47,
     "level": "优",
     "level_key": "good",
     "icon": "🟢",
-    "pm25": 30,
-    "pm10": 40,
-    "o3": 24.8,
-    "no2": 8.7,
-    "so2": 2.1,
-    "co": 2.8,
-    "temp": 2,
-    "humidity": 27,
-    "wind": 1.5,
+    "pm25": 21,
+    "pm10": 47,
+    "o3": 21.2,
+    "no2": 9.2,
+    "so2": 3.6,
+    "co": 3.7,
+    "temp": -5,
+    "humidity": 57,
+    "wind": 0.5,
     "dominant": "pm10",
-    "station_time": "2027-01-02 18:00:00",
+    "station_time": "2027-01-03 01:00:00",
     "feed_source": "shijiazhuang",
     "advice": {
       "summary": "空气清新，非常适宜各类户外活动与开窗通风",
@@ -32,19 +32,6 @@
     }
   },
   "forecast_daily": [
-    {
-      "day": "2027-01-02",
-      "pm25": {
-        "avg": 75,
-        "min": 51,
-        "max": 89
-      },
-      "pm10": {
-        "avg": 22,
-        "min": 12,
-        "max": 28
-      }
-    },
     {
       "day": "2027-01-03",
       "pm25": {
@@ -96,15 +83,22 @@
         "min": 1,
         "max": 24
       }
+    },
+    {
+      "day": "2027-01-07",
+      "pm25": {
+        "avg": 94,
+        "min": 68,
+        "max": 138
+      },
+      "pm10": {
+        "avg": 30,
+        "min": 19,
+        "max": 46
+      }
     }
   ],
   "daily_30d": [
-    {
-      "date": "2026-12-04",
-      "aqi": 163,
-      "pm25": 163,
-      "temp": 5
-    },
     {
       "date": "2026-12-05",
       "aqi": 95,
@@ -278,6 +272,12 @@
       "aqi": 40,
       "pm25": 30,
       "temp": 2
+    },
+    {
+      "date": "2027-01-03",
+      "aqi": 47,
+      "pm25": 21,
+      "temp": -5
     }
   ],
   "hourly_recent": [
@@ -550,6 +550,12 @@
       "aqi": 40,
       "pm25": 30,
       "temp": 2
+    },
+    {
+      "t": "2027-01-03 02:09",
+      "aqi": 47,
+      "pm25": 21,
+      "temp": -5
     }
   ],
   "badge_svg_url": "https://yhyh0000.github.io/aqi-crawler/badges/shijiazhuang.svg"

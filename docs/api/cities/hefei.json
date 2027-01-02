@@ -2,26 +2,26 @@
   "city": "合肥",
   "en": "hefei",
   "region": "华东",
-  "update_time_bjt": "2027-01-02 19:15",
+  "update_time_bjt": "2027-01-03 02:09",
   "latest": {
     "city": "合肥",
     "en": "hefei",
     "region": "华东",
-    "aqi": 59,
+    "aqi": 87,
     "level": "良",
     "level_key": "moderate",
     "icon": "🟡",
-    "pm25": 59,
-    "pm10": 44,
-    "o3": 21.2,
-    "no2": 13.8,
-    "so2": 5.6,
-    "co": 2.8,
-    "temp": 4,
-    "humidity": 35,
-    "wind": 1.5,
+    "pm25": 87,
+    "pm10": 42,
+    "o3": 9.8,
+    "no2": 23.4,
+    "so2": 5.1,
+    "co": 3.7,
+    "temp": 0,
+    "humidity": 59,
+    "wind": 2.5,
     "dominant": "pm25",
-    "station_time": "2027-01-02 18:00:00",
+    "station_time": "2027-01-03 01:00:00",
     "feed_source": "hefei",
     "advice": {
       "summary": "空气质量良好，大多数人群可正常户外运动",
@@ -32,19 +32,6 @@
     }
   },
   "forecast_daily": [
-    {
-      "day": "2027-01-02",
-      "pm25": {
-        "avg": 75,
-        "min": 68,
-        "max": 86
-      },
-      "pm10": {
-        "avg": 21,
-        "min": 19,
-        "max": 27
-      }
-    },
     {
       "day": "2027-01-03",
       "pm25": {
@@ -96,15 +83,22 @@
         "min": 10,
         "max": 46
       }
+    },
+    {
+      "day": "2027-01-07",
+      "pm25": {
+        "avg": 66,
+        "min": 42,
+        "max": 71
+      },
+      "pm10": {
+        "avg": 19,
+        "min": 10,
+        "max": 22
+      }
     }
   ],
   "daily_30d": [
-    {
-      "date": "2026-12-04",
-      "aqi": 157,
-      "pm25": 157,
-      "temp": 18
-    },
     {
       "date": "2026-12-05",
       "aqi": 55,
@@ -278,6 +272,12 @@
       "aqi": 59,
       "pm25": 59,
       "temp": 4
+    },
+    {
+      "date": "2027-01-03",
+      "aqi": 87,
+      "pm25": 87,
+      "temp": 0
     }
   ],
   "hourly_recent": [
@@ -550,6 +550,12 @@
       "aqi": 59,
       "pm25": 59,
       "temp": 4
+    },
+    {
+      "t": "2027-01-03 02:09",
+      "aqi": 87,
+      "pm25": 87,
+      "temp": 0
     }
   ],
   "badge_svg_url": "https://yhyh0000.github.io/aqi-crawler/badges/hefei.svg"

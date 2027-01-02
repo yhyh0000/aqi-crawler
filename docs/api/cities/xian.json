@@ -2,49 +2,36 @@
   "city": "西安",
   "en": "xian",
   "region": "西北",
-  "update_time_bjt": "2027-01-02 19:15",
+  "update_time_bjt": "2027-01-03 02:09",
   "latest": {
     "city": "西安",
     "en": "xian",
     "region": "西北",
-    "aqi": 59,
-    "level": "良",
-    "level_key": "moderate",
-    "icon": "🟡",
-    "pm25": 59,
-    "pm10": 30,
-    "o3": 31.3,
-    "no2": 6,
+    "aqi": 122,
+    "level": "轻度污染",
+    "level_key": "usg",
+    "icon": "🟠",
+    "pm25": 122,
+    "pm10": 61,
+    "o3": 1.3,
+    "no2": 33,
     "so2": 1.6,
-    "co": 3.7,
-    "temp": 0,
-    "humidity": 34,
-    "wind": 1.5,
+    "co": 8.2,
+    "temp": -5,
+    "humidity": 62,
+    "wind": 0.5,
     "dominant": "pm25",
-    "station_time": "2027-01-02 18:00:00",
+    "station_time": "2027-01-03 01:00:00",
     "feed_source": "xian",
     "advice": {
-      "summary": "空气质量良好，大多数人群可正常户外运动",
-      "outdoor": "适宜运动",
-      "window": "可适当通风",
-      "mask": "一般无需",
-      "purifier": "敏感人群可选"
+      "summary": "轻度污染，儿童、老人及呼吸敏感人群应减少长时间户外剧烈运动",
+      "outdoor": "减少剧烈运动",
+      "window": "短时通风",
+      "mask": "敏感人群佩戴",
+      "purifier": "建议开启"
     }
   },
   "forecast_daily": [
-    {
-      "day": "2027-01-02",
-      "pm25": {
-        "avg": 98,
-        "min": 68,
-        "max": 138
-      },
-      "pm10": {
-        "avg": 32,
-        "min": 19,
-        "max": 46
-      }
-    },
     {
       "day": "2027-01-03",
       "pm25": {
@@ -96,15 +83,22 @@
         "min": 7,
         "max": 26
       }
+    },
+    {
+      "day": "2027-01-07",
+      "pm25": {
+        "avg": 115,
+        "min": 68,
+        "max": 138
+      },
+      "pm10": {
+        "avg": 38,
+        "min": 19,
+        "max": 46
+      }
     }
   ],
   "daily_30d": [
-    {
-      "date": "2026-12-04",
-      "aqi": 182,
-      "pm25": 182,
-      "temp": 7
-    },
     {
       "date": "2026-12-05",
       "aqi": 179,
@@ -278,6 +272,12 @@
       "aqi": 59,
       "pm25": 59,
       "temp": 0
+    },
+    {
+      "date": "2027-01-03",
+      "aqi": 122,
+      "pm25": 122,
+      "temp": -5
     }
   ],
   "hourly_recent": [
@@ -550,6 +550,12 @@
       "aqi": 59,
       "pm25": 59,
       "temp": 0
+    },
+    {
+      "t": "2027-01-03 02:09",
+      "aqi": 122,
+      "pm25": 122,
+      "temp": -5
     }
   ],
   "badge_svg_url": "https://yhyh0000.github.io/aqi-crawler/badges/xian.svg"

@@ -2,26 +2,26 @@
   "city": "沈阳",
   "en": "shenyang",
   "region": "东北",
-  "update_time_bjt": "2027-01-02 19:15",
+  "update_time_bjt": "2027-01-03 02:09",
   "latest": {
     "city": "沈阳",
     "en": "shenyang",
     "region": "东北",
-    "aqi": 63,
+    "aqi": 72,
     "level": "良",
     "level_key": "moderate",
     "icon": "🟡",
-    "pm25": 63,
+    "pm25": 72,
     "pm10": 34,
-    "o3": 17.9,
-    "no2": 11,
-    "so2": 11.7,
+    "o3": 11.4,
+    "no2": 17.9,
+    "so2": 9.2,
     "co": 7.3,
-    "temp": -14,
-    "humidity": 60,
+    "temp": -17,
+    "humidity": 71,
     "wind": 0.5,
     "dominant": "pm25",
-    "station_time": "2027-01-02 18:00:00",
+    "station_time": "2027-01-03 01:00:00",
     "feed_source": "shenyang",
     "advice": {
       "summary": "空气质量良好，大多数人群可正常户外运动",
@@ -32,19 +32,6 @@
     }
   },
   "forecast_daily": [
-    {
-      "day": "2027-01-02",
-      "pm25": {
-        "avg": 102,
-        "min": 68,
-        "max": 129
-      },
-      "pm10": {
-        "avg": 33,
-        "min": 19,
-        "max": 43
-      }
-    },
     {
       "day": "2027-01-03",
       "pm25": {
@@ -96,15 +83,22 @@
         "min": 18,
         "max": 54
       }
+    },
+    {
+      "day": "2027-01-07",
+      "pm25": {
+        "avg": 131,
+        "min": 89,
+        "max": 157
+      },
+      "pm10": {
+        "avg": 46,
+        "min": 28,
+        "max": 57
+      }
     }
   ],
   "daily_30d": [
-    {
-      "date": "2026-12-04",
-      "aqi": 22,
-      "pm25": 13,
-      "temp": -1
-    },
     {
       "date": "2026-12-05",
       "aqi": 155,
@@ -278,6 +272,12 @@
       "aqi": 63,
       "pm25": 63,
       "temp": -14
+    },
+    {
+      "date": "2027-01-03",
+      "aqi": 72,
+      "pm25": 72,
+      "temp": -17
     }
   ],
   "hourly_recent": [
@@ -550,6 +550,12 @@
       "aqi": 63,
       "pm25": 63,
       "temp": -14
+    },
+    {
+      "t": "2027-01-03 02:09",
+      "aqi": 72,
+      "pm25": 72,
+      "temp": -17
     }
   ],
   "badge_svg_url": "https://yhyh0000.github.io/aqi-crawler/badges/shenyang.svg"

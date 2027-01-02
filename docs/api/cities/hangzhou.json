@@ -2,26 +2,26 @@
   "city": "杭州",
   "en": "hangzhou",
   "region": "华东",
-  "update_time_bjt": "2027-01-02 19:15",
+  "update_time_bjt": "2027-01-03 02:09",
   "latest": {
     "city": "杭州",
     "en": "hangzhou",
     "region": "华东",
-    "aqi": 61,
+    "aqi": 89,
     "level": "良",
     "level_key": "moderate",
     "icon": "🟡",
-    "pm25": 61,
-    "pm10": 31,
-    "o3": 22,
-    "no2": 7.8,
-    "so2": 4.6,
-    "co": 4.6,
-    "temp": 6,
-    "humidity": 33,
-    "wind": 3,
+    "pm25": 89,
+    "pm10": 43,
+    "o3": 9,
+    "no2": 10.6,
+    "so2": 4.1,
+    "co": 5.5,
+    "temp": 0.5,
+    "humidity": 66.5,
+    "wind": 1.5,
     "dominant": "pm25",
-    "station_time": "2027-01-02 18:00:00",
+    "station_time": "2027-01-03 00:00:00",
     "feed_source": "hangzhou",
     "advice": {
       "summary": "空气质量良好，大多数人群可正常户外运动",
@@ -32,19 +32,6 @@
     }
   },
   "forecast_daily": [
-    {
-      "day": "2027-01-02",
-      "pm25": {
-        "avg": 95,
-        "min": 68,
-        "max": 116
-      },
-      "pm10": {
-        "avg": 32,
-        "min": 19,
-        "max": 39
-      }
-    },
     {
       "day": "2027-01-03",
       "pm25": {
@@ -96,15 +83,22 @@
         "min": 19,
         "max": 55
       }
+    },
+    {
+      "day": "2027-01-07",
+      "pm25": {
+        "avg": 92,
+        "min": 68,
+        "max": 120
+      },
+      "pm10": {
+        "avg": 31,
+        "min": 19,
+        "max": 40
+      }
     }
   ],
   "daily_30d": [
-    {
-      "date": "2026-12-04",
-      "aqi": 97,
-      "pm25": 97,
-      "temp": 20
-    },
     {
       "date": "2026-12-05",
       "aqi": 53,
@@ -278,6 +272,12 @@
       "aqi": 61,
       "pm25": 61,
       "temp": 6
+    },
+    {
+      "date": "2027-01-03",
+      "aqi": 89,
+      "pm25": 89,
+      "temp": 0.5
     }
   ],
   "hourly_recent": [
@@ -550,6 +550,12 @@
       "aqi": 61,
       "pm25": 61,
       "temp": 6
+    },
+    {
+      "t": "2027-01-03 02:09",
+      "aqi": 89,
+      "pm25": 89,
+      "temp": 0.5
     }
   ],
   "badge_svg_url": "https://yhyh0000.github.io/aqi-crawler/badges/hangzhou.svg"

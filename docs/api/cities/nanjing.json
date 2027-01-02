@@ -2,26 +2,26 @@
   "city": "南京",
   "en": "nanjing",
   "region": "华东",
-  "update_time_bjt": "2027-01-02 19:15",
+  "update_time_bjt": "2027-01-03 02:09",
   "latest": {
     "city": "南京",
     "en": "nanjing",
     "region": "华东",
-    "aqi": 59,
+    "aqi": 87,
     "level": "良",
     "level_key": "moderate",
     "icon": "🟡",
-    "pm25": 59,
-    "pm10": 42,
-    "o3": 27.7,
-    "no2": 5.1,
-    "so2": 3.1,
-    "co": 1,
-    "temp": 4,
-    "humidity": 35,
+    "pm25": 87,
+    "pm10": 47,
+    "o3": 9.8,
+    "no2": 17.9,
+    "so2": 3.6,
+    "co": 4.6,
+    "temp": -1,
+    "humidity": 68,
     "wind": 1.5,
     "dominant": "pm25",
-    "station_time": "2027-01-02 18:00:00",
+    "station_time": "2027-01-03 00:00:00",
     "feed_source": "nanjing",
     "advice": {
       "summary": "空气质量良好，大多数人群可正常户外运动",
@@ -32,19 +32,6 @@
     }
   },
   "forecast_daily": [
-    {
-      "day": "2027-01-02",
-      "pm25": {
-        "avg": 109,
-        "min": 82,
-        "max": 138
-      },
-      "pm10": {
-        "avg": 36,
-        "min": 28,
-        "max": 46
-      }
-    },
     {
       "day": "2027-01-03",
       "pm25": {
@@ -96,15 +83,22 @@
         "min": 28,
         "max": 46
       }
+    },
+    {
+      "day": "2027-01-07",
+      "pm25": {
+        "avg": 80,
+        "min": 68,
+        "max": 89
+      },
+      "pm10": {
+        "avg": 24,
+        "min": 19,
+        "max": 28
+      }
     }
   ],
   "daily_30d": [
-    {
-      "date": "2026-12-04",
-      "aqi": 166,
-      "pm25": 166,
-      "temp": 17
-    },
     {
       "date": "2026-12-05",
       "aqi": 34,
@@ -278,6 +272,12 @@
       "aqi": 59,
       "pm25": 59,
       "temp": 4
+    },
+    {
+      "date": "2027-01-03",
+      "aqi": 87,
+      "pm25": 87,
+      "temp": -1
     }
   ],
   "hourly_recent": [
@@ -550,6 +550,12 @@
       "aqi": 59,
       "pm25": 59,
       "temp": 4
+    },
+    {
+      "t": "2027-01-03 02:09",
+      "aqi": 87,
+      "pm25": 87,
+      "temp": -1
     }
   ],
   "badge_svg_url": "https://yhyh0000.github.io/aqi-crawler/badges/nanjing.svg"

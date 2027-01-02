@@ -2,26 +2,26 @@
   "city": "芜湖",
   "en": "wuhu",
   "region": "华东",
-  "update_time_bjt": "2027-01-02 19:15",
+  "update_time_bjt": "2027-01-03 02:09",
   "latest": {
     "city": "芜湖",
     "en": "wuhu",
     "region": "华东",
-    "aqi": 72,
+    "aqi": 95,
     "level": "良",
     "level_key": "moderate",
     "icon": "🟡",
-    "pm25": 72,
-    "pm10": 51,
-    "o3": 26.4,
-    "no2": 14.2,
-    "so2": 3.6,
-    "co": 4.6,
-    "temp": 4,
-    "humidity": 35,
+    "pm25": 95,
+    "pm10": 56,
+    "o3": 7,
+    "no2": 33,
+    "so2": 5.6,
+    "co": 5.5,
+    "temp": 0,
+    "humidity": 64,
     "wind": 1.5,
     "dominant": "pm25",
-    "station_time": "2027-01-02 18:00:00",
+    "station_time": "2027-01-03 01:00:00",
     "feed_source": "wuhu",
     "advice": {
       "summary": "空气质量良好，大多数人群可正常户外运动",
@@ -32,19 +32,6 @@
     }
   },
   "forecast_daily": [
-    {
-      "day": "2027-01-02",
-      "pm25": {
-        "avg": 114,
-        "min": 68,
-        "max": 138
-      },
-      "pm10": {
-        "avg": 37,
-        "min": 19,
-        "max": 46
-      }
-    },
     {
       "day": "2027-01-03",
       "pm25": {
@@ -96,6 +83,19 @@
         "min": 19,
         "max": 58
       }
+    },
+    {
+      "day": "2027-01-07",
+      "pm25": {
+        "avg": 81,
+        "min": 68,
+        "max": 89
+      },
+      "pm10": {
+        "avg": 25,
+        "min": 19,
+        "max": 28
+      }
     }
   ],
   "daily_30d": [
@@ -134,6 +134,12 @@
       "aqi": 72,
       "pm25": 72,
       "temp": 4
+    },
+    {
+      "date": "2027-01-03",
+      "aqi": 95,
+      "pm25": 95,
+      "temp": 0
     }
   ],
   "hourly_recent": [
@@ -238,6 +244,12 @@
       "aqi": 72,
       "pm25": 72,
       "temp": 4
+    },
+    {
+      "t": "2027-01-03 02:09",
+      "aqi": 95,
+      "pm25": 95,
+      "temp": 0
     }
   ],
   "badge_svg_url": "https://yhyh0000.github.io/aqi-crawler/badges/wuhu.svg"

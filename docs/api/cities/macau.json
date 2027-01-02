@@ -2,26 +2,26 @@
   "city": "澳门",
   "en": "macau",
   "region": "港澳台",
-  "update_time_bjt": "2027-01-02 19:15",
+  "update_time_bjt": "2027-01-03 02:09",
   "latest": {
     "city": "澳门",
     "en": "macau",
     "region": "港澳台",
-    "aqi": 152,
+    "aqi": 153,
     "level": "中度污染",
     "level_key": "unhealthy",
     "icon": "🔴",
-    "pm25": 152,
-    "pm10": 63,
-    "o3": 28.9,
-    "no2": 16,
-    "so2": 6.6,
-    "co": 5.5,
-    "temp": 15,
-    "humidity": 54,
-    "wind": 7.9,
+    "pm25": 153,
+    "pm10": 71,
+    "o3": 23.6,
+    "no2": 13.3,
+    "so2": 7.1,
+    "co": 6.4,
+    "temp": 14,
+    "humidity": 47,
+    "wind": 4.6,
     "dominant": "pm25",
-    "station_time": "2027-01-02 18:00:00",
+    "station_time": "2027-01-03 01:00:00",
     "feed_source": "macau",
     "advice": {
       "summary": "中度污染，外出建议佩戴防护口罩，尽量转为室内活动",
@@ -32,19 +32,6 @@
     }
   },
   "forecast_daily": [
-    {
-      "day": "2027-01-02",
-      "pm25": {
-        "avg": 124,
-        "min": 89,
-        "max": 138
-      },
-      "pm10": {
-        "avg": 50,
-        "min": 46,
-        "max": 55
-      }
-    },
     {
       "day": "2027-01-03",
       "pm25": {
@@ -96,15 +83,22 @@
         "min": 46,
         "max": 46
       }
+    },
+    {
+      "day": "2027-01-07",
+      "pm25": {
+        "avg": 71,
+        "min": 68,
+        "max": 89
+      },
+      "pm10": {
+        "avg": 27,
+        "min": 19,
+        "max": 44
+      }
     }
   ],
   "daily_30d": [
-    {
-      "date": "2026-12-04",
-      "aqi": 65,
-      "pm25": 65,
-      "temp": 24
-    },
     {
       "date": "2026-12-05",
       "aqi": 57,
@@ -278,6 +272,12 @@
       "aqi": 152,
       "pm25": 152,
       "temp": 15
+    },
+    {
+      "date": "2027-01-03",
+      "aqi": 153,
+      "pm25": 153,
+      "temp": 14
     }
   ],
   "hourly_recent": [
@@ -550,6 +550,12 @@
       "aqi": 152,
       "pm25": 152,
       "temp": 15
+    },
+    {
+      "t": "2027-01-03 02:09",
+      "aqi": 153,
+      "pm25": 153,
+      "temp": 14
     }
   ],
   "badge_svg_url": "https://yhyh0000.github.io/aqi-crawler/badges/macau.svg"

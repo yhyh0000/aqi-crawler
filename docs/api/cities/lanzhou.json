@@ -2,26 +2,26 @@
   "city": "兰州",
   "en": "lanzhou",
   "region": "西北",
-  "update_time_bjt": "2027-01-02 19:15",
+  "update_time_bjt": "2027-01-03 02:09",
   "latest": {
     "city": "兰州",
     "en": "lanzhou",
     "region": "西北",
-    "aqi": 139,
+    "aqi": 142,
     "level": "轻度污染",
     "level_key": "usg",
     "icon": "🟠",
-    "pm25": 139,
-    "pm10": 60,
-    "o3": 21.2,
-    "no2": 18.3,
+    "pm25": 142,
+    "pm10": 66,
+    "o3": 1.3,
+    "no2": 33.4,
     "so2": 3.6,
-    "co": 7.3,
-    "temp": -8,
-    "humidity": 67,
+    "co": 10.9,
+    "temp": -14,
+    "humidity": 78,
     "wind": 0.5,
     "dominant": "pm25",
-    "station_time": "2027-01-02 18:00:00",
+    "station_time": "2027-01-03 01:00:00",
     "feed_source": "lanzhou",
     "advice": {
       "summary": "轻度污染，儿童、老人及呼吸敏感人群应减少长时间户外剧烈运动",
@@ -32,19 +32,6 @@
     }
   },
   "forecast_daily": [
-    {
-      "day": "2027-01-02",
-      "pm25": {
-        "avg": 80,
-        "min": 70,
-        "max": 89
-      },
-      "pm10": {
-        "avg": 26,
-        "min": 20,
-        "max": 28
-      }
-    },
     {
       "day": "2027-01-03",
       "pm25": {
@@ -96,15 +83,22 @@
         "min": 2,
         "max": 11
       }
+    },
+    {
+      "day": "2027-01-07",
+      "pm25": {
+        "avg": 68,
+        "min": 55,
+        "max": 70
+      },
+      "pm10": {
+        "avg": 19,
+        "min": 14,
+        "max": 20
+      }
     }
   ],
   "daily_30d": [
-    {
-      "date": "2026-12-04",
-      "aqi": 171,
-      "pm25": 171,
-      "temp": -2
-    },
     {
       "date": "2026-12-05",
       "aqi": 122,
@@ -278,6 +272,12 @@
       "aqi": 139,
       "pm25": 139,
       "temp": -8
+    },
+    {
+      "date": "2027-01-03",
+      "aqi": 142,
+      "pm25": 142,
+      "temp": -14
     }
   ],
   "hourly_recent": [
@@ -550,6 +550,12 @@
       "aqi": 139,
       "pm25": 139,
       "temp": -8
+    },
+    {
+      "t": "2027-01-03 02:09",
+      "aqi": 142,
+      "pm25": 142,
+      "temp": -14
     }
   ],
   "badge_svg_url": "https://yhyh0000.github.io/aqi-crawler/badges/lanzhou.svg"

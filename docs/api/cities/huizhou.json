@@ -2,26 +2,26 @@
   "city": "惠州",
   "en": "huizhou",
   "region": "华南",
-  "update_time_bjt": "2027-01-02 19:15",
+  "update_time_bjt": "2027-01-03 02:09",
   "latest": {
     "city": "惠州",
     "en": "huizhou",
     "region": "华南",
-    "aqi": 104,
+    "aqi": 117,
     "level": "轻度污染",
     "level_key": "usg",
     "icon": "🟠",
-    "pm25": 104,
+    "pm25": 117,
     "pm10": 53,
-    "o3": 32.5,
-    "no2": 8.7,
-    "so2": 8.2,
-    "co": 2.8,
-    "temp": 15,
-    "humidity": 57.6,
-    "wind": 1,
+    "o3": 31.3,
+    "no2": 6.4,
+    "so2": 9.2,
+    "co": 3.7,
+    "temp": 14.8,
+    "humidity": 53.3,
+    "wind": 3,
     "dominant": "pm25",
-    "station_time": "2027-01-02 18:00:00",
+    "station_time": "2027-01-03 01:00:00",
     "feed_source": "huizhou",
     "advice": {
       "summary": "轻度污染，儿童、老人及呼吸敏感人群应减少长时间户外剧烈运动",
@@ -32,19 +32,6 @@
     }
   },
   "forecast_daily": [
-    {
-      "day": "2027-01-02",
-      "pm25": {
-        "avg": 89,
-        "min": 68,
-        "max": 138
-      },
-      "pm10": {
-        "avg": 28,
-        "min": 19,
-        "max": 46
-      }
-    },
     {
       "day": "2027-01-03",
       "pm25": {
@@ -96,6 +83,19 @@
         "min": 28,
         "max": 28
       }
+    },
+    {
+      "day": "2027-01-07",
+      "pm25": {
+        "avg": 65,
+        "min": 42,
+        "max": 89
+      },
+      "pm10": {
+        "avg": 19,
+        "min": 13,
+        "max": 28
+      }
     }
   ],
   "daily_30d": [
@@ -134,6 +134,12 @@
       "aqi": 104,
       "pm25": 104,
       "temp": 15
+    },
+    {
+      "date": "2027-01-03",
+      "aqi": 117,
+      "pm25": 117,
+      "temp": 14.8
     }
   ],
   "hourly_recent": [
@@ -238,6 +244,12 @@
       "aqi": 104,
       "pm25": 104,
       "temp": 15
+    },
+    {
+      "t": "2027-01-03 02:09",
+      "aqi": 117,
+      "pm25": 117,
+      "temp": 14.8
     }
   ],
   "badge_svg_url": "https://yhyh0000.github.io/aqi-crawler/badges/huizhou.svg"

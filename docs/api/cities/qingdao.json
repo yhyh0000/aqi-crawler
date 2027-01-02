@@ -2,26 +2,26 @@
   "city": "青岛",
   "en": "qingdao",
   "region": "华东",
-  "update_time_bjt": "2027-01-02 19:15",
+  "update_time_bjt": "2027-01-03 02:09",
   "latest": {
     "city": "青岛",
     "en": "qingdao",
     "region": "华东",
-    "aqi": 59,
+    "aqi": 68,
     "level": "良",
     "level_key": "moderate",
     "icon": "🟡",
-    "pm25": 59,
-    "pm10": 51,
-    "o3": 24,
-    "no2": 11,
-    "so2": 5.1,
+    "pm25": 68,
+    "pm10": 52,
+    "o3": 15.1,
+    "no2": 15.6,
+    "so2": 6.1,
     "co": 0.1,
-    "temp": -1,
-    "humidity": 43,
-    "wind": 2.5,
+    "temp": -5,
+    "humidity": 67,
+    "wind": 1.5,
     "dominant": "pm25",
-    "station_time": "2027-01-02 18:00:00",
+    "station_time": "2027-01-03 01:00:00",
     "feed_source": "qingdao",
     "advice": {
       "summary": "空气质量良好，大多数人群可正常户外运动",
@@ -32,19 +32,6 @@
     }
   },
   "forecast_daily": [
-    {
-      "day": "2027-01-02",
-      "pm25": {
-        "avg": 62,
-        "min": 42,
-        "max": 89
-      },
-      "pm10": {
-        "avg": 23,
-        "min": 19,
-        "max": 28
-      }
-    },
     {
       "day": "2027-01-03",
       "pm25": {
@@ -96,15 +83,22 @@
         "min": 16,
         "max": 46
       }
+    },
+    {
+      "day": "2027-01-07",
+      "pm25": {
+        "avg": 63,
+        "min": 30,
+        "max": 68
+      },
+      "pm10": {
+        "avg": 18,
+        "min": 10,
+        "max": 19
+      }
     }
   ],
   "daily_30d": [
-    {
-      "date": "2026-12-04",
-      "aqi": 93,
-      "pm25": 93,
-      "temp": 13
-    },
     {
       "date": "2026-12-05",
       "aqi": 57,
@@ -278,6 +272,12 @@
       "aqi": 59,
       "pm25": 59,
       "temp": -1
+    },
+    {
+      "date": "2027-01-03",
+      "aqi": 68,
+      "pm25": 68,
+      "temp": -5
     }
   ],
   "hourly_recent": [
@@ -550,6 +550,12 @@
       "aqi": 59,
       "pm25": 59,
       "temp": -1
+    },
+    {
+      "t": "2027-01-03 02:09",
+      "aqi": 68,
+      "pm25": 68,
+      "temp": -5
     }
   ],
   "badge_svg_url": "https://yhyh0000.github.io/aqi-crawler/badges/qingdao.svg"

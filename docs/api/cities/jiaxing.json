@@ -2,49 +2,36 @@
   "city": "嘉兴",
   "en": "jiaxing",
   "region": "华东",
-  "update_time_bjt": "2027-01-02 19:15",
+  "update_time_bjt": "2027-01-03 02:09",
   "latest": {
     "city": "嘉兴",
     "en": "jiaxing",
     "region": "华东",
-    "aqi": 80,
-    "level": "良",
-    "level_key": "moderate",
-    "icon": "🟡",
-    "pm25": 80,
-    "pm10": 53,
-    "o3": 23.6,
-    "no2": 17,
-    "so2": 6.6,
-    "co": 7.3,
-    "temp": 6,
-    "humidity": 33,
-    "wind": 3,
+    "aqi": 114,
+    "level": "轻度污染",
+    "level_key": "usg",
+    "icon": "🟠",
+    "pm25": 114,
+    "pm10": 58,
+    "o3": 4.9,
+    "no2": 34.3,
+    "so2": 6.1,
+    "co": 8.2,
+    "temp": 0.5,
+    "humidity": 66.5,
+    "wind": 1.5,
     "dominant": "pm25",
-    "station_time": "2027-01-02 18:00:00",
+    "station_time": "2027-01-03 00:00:00",
     "feed_source": "jiaxing",
     "advice": {
-      "summary": "空气质量良好，大多数人群可正常户外运动",
-      "outdoor": "适宜运动",
-      "window": "可适当通风",
-      "mask": "一般无需",
-      "purifier": "敏感人群可选"
+      "summary": "轻度污染，儿童、老人及呼吸敏感人群应减少长时间户外剧烈运动",
+      "outdoor": "减少剧烈运动",
+      "window": "短时通风",
+      "mask": "敏感人群佩戴",
+      "purifier": "建议开启"
     }
   },
   "forecast_daily": [
-    {
-      "day": "2027-01-02",
-      "pm25": {
-        "avg": 127,
-        "min": 68,
-        "max": 148
-      },
-      "pm10": {
-        "avg": 41,
-        "min": 23,
-        "max": 50
-      }
-    },
     {
       "day": "2027-01-03",
       "pm25": {
@@ -96,6 +83,19 @@
         "min": 28,
         "max": 68
       }
+    },
+    {
+      "day": "2027-01-07",
+      "pm25": {
+        "avg": 102,
+        "min": 68,
+        "max": 142
+      },
+      "pm10": {
+        "avg": 37,
+        "min": 19,
+        "max": 50
+      }
     }
   ],
   "daily_30d": [
@@ -134,6 +134,12 @@
       "aqi": 80,
       "pm25": 80,
       "temp": 6
+    },
+    {
+      "date": "2027-01-03",
+      "aqi": 114,
+      "pm25": 114,
+      "temp": 0.5
     }
   ],
   "hourly_recent": [
@@ -238,6 +244,12 @@
       "aqi": 80,
       "pm25": 80,
       "temp": 6
+    },
+    {
+      "t": "2027-01-03 02:09",
+      "aqi": 114,
+      "pm25": 114,
+      "temp": 0.5
     }
   ],
   "badge_svg_url": "https://yhyh0000.github.io/aqi-crawler/badges/jiaxing.svg"

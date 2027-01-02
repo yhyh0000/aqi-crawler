@@ -2,49 +2,36 @@
   "city": "天津",
   "en": "tianjin",
   "region": "华北",
-  "update_time_bjt": "2027-01-02 19:15",
+  "update_time_bjt": "2027-01-03 02:09",
   "latest": {
     "city": "天津",
     "en": "tianjin",
     "region": "华北",
-    "aqi": 57,
-    "level": "良",
-    "level_key": "moderate",
-    "icon": "🟡",
-    "pm25": 57,
-    "pm10": 32,
-    "o3": 27.7,
-    "no2": 5.5,
-    "so2": 2.6,
-    "co": 2.8,
-    "temp": 3,
-    "humidity": 21,
-    "wind": 1.5,
+    "aqi": 124,
+    "level": "轻度污染",
+    "level_key": "usg",
+    "icon": "🟠",
+    "pm25": 124,
+    "pm10": 61,
+    "o3": 8.6,
+    "no2": 21.1,
+    "so2": 3.1,
+    "co": 6.4,
+    "temp": -5.5,
+    "humidity": 55,
+    "wind": 0.5,
     "dominant": "pm25",
-    "station_time": "2027-01-02 17:00:00",
+    "station_time": "2027-01-03 01:00:00",
     "feed_source": "tianjin",
     "advice": {
-      "summary": "空气质量良好，大多数人群可正常户外运动",
-      "outdoor": "适宜运动",
-      "window": "可适当通风",
-      "mask": "一般无需",
-      "purifier": "敏感人群可选"
+      "summary": "轻度污染，儿童、老人及呼吸敏感人群应减少长时间户外剧烈运动",
+      "outdoor": "减少剧烈运动",
+      "window": "短时通风",
+      "mask": "敏感人群佩戴",
+      "purifier": "建议开启"
     }
   },
   "forecast_daily": [
-    {
-      "day": "2027-01-02",
-      "pm25": {
-        "avg": 117,
-        "min": 68,
-        "max": 152
-      },
-      "pm10": {
-        "avg": 40,
-        "min": 19,
-        "max": 52
-      }
-    },
     {
       "day": "2027-01-03",
       "pm25": {
@@ -96,15 +83,22 @@
         "min": 7,
         "max": 58
       }
+    },
+    {
+      "day": "2027-01-07",
+      "pm25": {
+        "avg": 107,
+        "min": 75,
+        "max": 138
+      },
+      "pm10": {
+        "avg": 35,
+        "min": 22,
+        "max": 46
+      }
     }
   ],
   "daily_30d": [
-    {
-      "date": "2026-12-04",
-      "aqi": 163,
-      "pm25": 163,
-      "temp": 5
-    },
     {
       "date": "2026-12-05",
       "aqi": 65,
@@ -278,6 +272,12 @@
       "aqi": 57,
       "pm25": 57,
       "temp": 3
+    },
+    {
+      "date": "2027-01-03",
+      "aqi": 124,
+      "pm25": 124,
+      "temp": -5.5
     }
   ],
   "hourly_recent": [
@@ -550,6 +550,12 @@
       "aqi": 57,
       "pm25": 57,
       "temp": 3
+    },
+    {
+      "t": "2027-01-03 02:09",
+      "aqi": 124,
+      "pm25": 124,
+      "temp": -5.5
     }
   ],
   "badge_svg_url": "https://yhyh0000.github.io/aqi-crawler/badges/tianjin.svg"

@@ -2,26 +2,26 @@
   "city": "唐山",
   "en": "tangshan",
   "region": "华北",
-  "update_time_bjt": "2027-01-02 19:15",
+  "update_time_bjt": "2027-01-03 02:09",
   "latest": {
     "city": "唐山",
     "en": "tangshan",
     "region": "华北",
-    "aqi": 70,
+    "aqi": 87,
     "level": "良",
     "level_key": "moderate",
     "icon": "🟡",
-    "pm25": 70,
-    "pm10": 51,
-    "o3": 22.8,
-    "no2": 9.2,
-    "so2": 6.6,
-    "co": 3.7,
-    "temp": 3,
-    "humidity": 23,
+    "pm25": 87,
+    "pm10": 55,
+    "o3": 10.6,
+    "no2": 25.2,
+    "so2": 7.1,
+    "co": 5.5,
+    "temp": -5.5,
+    "humidity": 55,
     "wind": 0.5,
     "dominant": "pm25",
-    "station_time": "2027-01-02 18:00:00",
+    "station_time": "2027-01-03 01:00:00",
     "feed_source": "tangshan",
     "advice": {
       "summary": "空气质量良好，大多数人群可正常户外运动",
@@ -32,19 +32,6 @@
     }
   },
   "forecast_daily": [
-    {
-      "day": "2027-01-02",
-      "pm25": {
-        "avg": 82,
-        "min": 68,
-        "max": 89
-      },
-      "pm10": {
-        "avg": 27,
-        "min": 19,
-        "max": 28
-      }
-    },
     {
       "day": "2027-01-03",
       "pm25": {
@@ -96,6 +83,19 @@
         "min": 7,
         "max": 46
       }
+    },
+    {
+      "day": "2027-01-07",
+      "pm25": {
+        "avg": 96,
+        "min": 68,
+        "max": 138
+      },
+      "pm10": {
+        "avg": 31,
+        "min": 19,
+        "max": 46
+      }
     }
   ],
   "daily_30d": [
@@ -134,6 +134,12 @@
       "aqi": 70,
       "pm25": 70,
       "temp": 3
+    },
+    {
+      "date": "2027-01-03",
+      "aqi": 87,
+      "pm25": 87,
+      "temp": -5.5
     }
   ],
   "hourly_recent": [
@@ -238,6 +244,12 @@
       "aqi": 70,
       "pm25": 70,
       "temp": 3
+    },
+    {
+      "t": "2027-01-03 02:09",
+      "aqi": 87,
+      "pm25": 87,
+      "temp": -5.5
     }
   ],
   "badge_svg_url": "https://yhyh0000.github.io/aqi-crawler/badges/tangshan.svg"

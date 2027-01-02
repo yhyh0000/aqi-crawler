@@ -2,49 +2,36 @@
   "city": "昆明",
   "en": "kunming",
   "region": "西南",
-  "update_time_bjt": "2027-01-02 19:15",
+  "update_time_bjt": "2027-01-03 02:09",
   "latest": {
     "city": "昆明",
     "en": "kunming",
     "region": "西南",
-    "aqi": 38,
-    "level": "优",
-    "level_key": "good",
-    "icon": "🟢",
-    "pm25": 38,
-    "pm10": 20,
-    "o3": 32.9,
-    "no2": 2.8,
-    "so2": 1.6,
-    "co": 4.6,
-    "temp": 15,
-    "humidity": 33,
-    "wind": 9.7,
+    "aqi": 97,
+    "level": "良",
+    "level_key": "moderate",
+    "icon": "🟡",
+    "pm25": 97,
+    "pm10": 50,
+    "o3": 6.5,
+    "no2": 14.2,
+    "so2": 1.1,
+    "co": 8.2,
+    "temp": 4,
+    "humidity": 86,
+    "wind": 5.6,
     "dominant": "pm25",
-    "station_time": "2027-01-02 18:00:00",
+    "station_time": "2027-01-03 01:00:00",
     "feed_source": "kunming",
     "advice": {
-      "summary": "空气清新，非常适宜各类户外活动与开窗通风",
-      "outdoor": "非常适宜",
-      "window": "建议开窗",
-      "mask": "无需佩戴",
-      "purifier": "无需开启"
+      "summary": "空气质量良好，大多数人群可正常户外运动",
+      "outdoor": "适宜运动",
+      "window": "可适当通风",
+      "mask": "一般无需",
+      "purifier": "敏感人群可选"
     }
   },
   "forecast_daily": [
-    {
-      "day": "2027-01-02",
-      "pm25": {
-        "avg": 110,
-        "min": 71,
-        "max": 138
-      },
-      "pm10": {
-        "avg": 37,
-        "min": 23,
-        "max": 46
-      }
-    },
     {
       "day": "2027-01-03",
       "pm25": {
@@ -96,15 +83,22 @@
         "min": 22,
         "max": 42
       }
+    },
+    {
+      "day": "2027-01-07",
+      "pm25": {
+        "avg": 112,
+        "min": 89,
+        "max": 127
+      },
+      "pm10": {
+        "avg": 38,
+        "min": 28,
+        "max": 42
+      }
     }
   ],
   "daily_30d": [
-    {
-      "date": "2026-12-04",
-      "aqi": 50,
-      "pm25": 50,
-      "temp": 12
-    },
     {
       "date": "2026-12-05",
       "aqi": 42,
@@ -278,6 +272,12 @@
       "aqi": 38,
       "pm25": 38,
       "temp": 15
+    },
+    {
+      "date": "2027-01-03",
+      "aqi": 97,
+      "pm25": 97,
+      "temp": 4
     }
   ],
   "hourly_recent": [
@@ -550,6 +550,12 @@
       "aqi": 38,
       "pm25": 38,
       "temp": 15
+    },
+    {
+      "t": "2027-01-03 02:09",
+      "aqi": 97,
+      "pm25": 97,
+      "temp": 4
     }
   ],
   "badge_svg_url": "https://yhyh0000.github.io/aqi-crawler/badges/kunming.svg"

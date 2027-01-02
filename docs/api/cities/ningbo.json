@@ -2,49 +2,36 @@
   "city": "宁波",
   "en": "ningbo",
   "region": "华东",
-  "update_time_bjt": "2027-01-02 19:15",
+  "update_time_bjt": "2027-01-03 02:09",
   "latest": {
     "city": "宁波",
     "en": "ningbo",
     "region": "华东",
-    "aqi": 65,
-    "level": "良",
-    "level_key": "moderate",
-    "icon": "🟡",
-    "pm25": 65,
-    "pm10": 39,
-    "o3": 28.5,
-    "no2": 10.1,
-    "so2": 3.6,
-    "co": 4.6,
-    "temp": 5,
-    "humidity": 32,
+    "aqi": 132,
+    "level": "轻度污染",
+    "level_key": "usg",
+    "icon": "🟠",
+    "pm25": 132,
+    "pm10": 66,
+    "o3": 2.1,
+    "no2": 31.1,
+    "so2": 2.6,
+    "co": 7.3,
+    "temp": -1,
+    "humidity": 80,
     "wind": 0.5,
     "dominant": "pm25",
-    "station_time": "2027-01-02 18:00:00",
+    "station_time": "2027-01-03 00:00:00",
     "feed_source": "ningbo",
     "advice": {
-      "summary": "空气质量良好，大多数人群可正常户外运动",
-      "outdoor": "适宜运动",
-      "window": "可适当通风",
-      "mask": "一般无需",
-      "purifier": "敏感人群可选"
+      "summary": "轻度污染，儿童、老人及呼吸敏感人群应减少长时间户外剧烈运动",
+      "outdoor": "减少剧烈运动",
+      "window": "短时通风",
+      "mask": "敏感人群佩戴",
+      "purifier": "建议开启"
     }
   },
   "forecast_daily": [
-    {
-      "day": "2027-01-02",
-      "pm25": {
-        "avg": 77,
-        "min": 68,
-        "max": 89
-      },
-      "pm10": {
-        "avg": 23,
-        "min": 19,
-        "max": 28
-      }
-    },
     {
       "day": "2027-01-03",
       "pm25": {
@@ -96,15 +83,22 @@
         "min": 25,
         "max": 36
       }
+    },
+    {
+      "day": "2027-01-07",
+      "pm25": {
+        "avg": 90,
+        "min": 68,
+        "max": 138
+      },
+      "pm10": {
+        "avg": 33,
+        "min": 23,
+        "max": 47
+      }
     }
   ],
   "daily_30d": [
-    {
-      "date": "2026-12-04",
-      "aqi": 78,
-      "pm25": 78,
-      "temp": 18
-    },
     {
       "date": "2026-12-05",
       "aqi": 55,
@@ -278,6 +272,12 @@
       "aqi": 65,
       "pm25": 65,
       "temp": 5
+    },
+    {
+      "date": "2027-01-03",
+      "aqi": 132,
+      "pm25": 132,
+      "temp": -1
     }
   ],
   "hourly_recent": [
@@ -550,6 +550,12 @@
       "aqi": 65,
       "pm25": 65,
       "temp": 5
+    },
+    {
+      "t": "2027-01-03 02:09",
+      "aqi": 132,
+      "pm25": 132,
+      "temp": -1
     }
   ],
   "badge_svg_url": "https://yhyh0000.github.io/aqi-crawler/badges/ningbo.svg"

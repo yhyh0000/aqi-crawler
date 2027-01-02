@@ -2,26 +2,26 @@
   "city": "福州",
   "en": "fuzhou",
   "region": "华东",
-  "update_time_bjt": "2027-01-02 19:15",
+  "update_time_bjt": "2027-01-03 02:09",
   "latest": {
     "city": "福州",
     "en": "fuzhou",
     "region": "华东",
-    "aqi": 104,
+    "aqi": 117,
     "level": "轻度污染",
     "level_key": "usg",
     "icon": "🟠",
-    "pm25": 104,
-    "pm10": 52,
-    "o3": 32.5,
-    "no2": 8.7,
+    "pm25": 117,
+    "pm10": 40,
+    "o3": 31.7,
+    "no2": 6.9,
     "so2": 3.6,
     "co": 7.3,
-    "temp": 10,
-    "humidity": 71,
-    "wind": 3.6,
+    "temp": 11,
+    "humidity": 66,
+    "wind": 2.5,
     "dominant": "pm25",
-    "station_time": "2027-01-02 18:00:00",
+    "station_time": "2027-01-03 01:00:00",
     "feed_source": "fuzhou",
     "advice": {
       "summary": "轻度污染，儿童、老人及呼吸敏感人群应减少长时间户外剧烈运动",
@@ -32,19 +32,6 @@
     }
   },
   "forecast_daily": [
-    {
-      "day": "2027-01-02",
-      "pm25": {
-        "avg": 107,
-        "min": 68,
-        "max": 138
-      },
-      "pm10": {
-        "avg": 34,
-        "min": 19,
-        "max": 46
-      }
-    },
     {
       "day": "2027-01-03",
       "pm25": {
@@ -96,15 +83,22 @@
         "min": 28,
         "max": 46
       }
+    },
+    {
+      "day": "2027-01-07",
+      "pm25": {
+        "avg": 62,
+        "min": 42,
+        "max": 77
+      },
+      "pm10": {
+        "avg": 16,
+        "min": 10,
+        "max": 25
+      }
     }
   ],
   "daily_30d": [
-    {
-      "date": "2026-12-04",
-      "aqi": 97,
-      "pm25": 97,
-      "temp": 22
-    },
     {
       "date": "2026-12-05",
       "aqi": 25,
@@ -278,6 +272,12 @@
       "aqi": 104,
       "pm25": 104,
       "temp": 10
+    },
+    {
+      "date": "2027-01-03",
+      "aqi": 117,
+      "pm25": 117,
+      "temp": 11
     }
   ],
   "hourly_recent": [
@@ -550,6 +550,12 @@
       "aqi": 104,
       "pm25": 104,
       "temp": 10
+    },
+    {
+      "t": "2027-01-03 02:09",
+      "aqi": 117,
+      "pm25": 117,
+      "temp": 11
     }
   ],
   "badge_svg_url": "https://yhyh0000.github.io/aqi-crawler/badges/fuzhou.svg"

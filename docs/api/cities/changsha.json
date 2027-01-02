@@ -2,49 +2,36 @@
   "city": "长沙",
   "en": "changsha",
   "region": "华中",
-  "update_time_bjt": "2027-01-02 19:15",
+  "update_time_bjt": "2027-01-03 02:09",
   "latest": {
     "city": "长沙",
     "en": "changsha",
     "region": "华中",
-    "aqi": 149,
-    "level": "轻度污染",
-    "level_key": "usg",
-    "icon": "🟠",
-    "pm25": 149,
-    "pm10": 66,
-    "o3": 24.8,
-    "no2": 15.1,
-    "so2": 4.1,
-    "co": 5.5,
-    "temp": 7,
-    "humidity": 48,
+    "aqi": 152,
+    "level": "中度污染",
+    "level_key": "unhealthy",
+    "icon": "🔴",
+    "pm25": 152,
+    "pm10": 69,
+    "o3": 20.4,
+    "no2": 14.2,
+    "so2": 2.1,
+    "co": 7.3,
+    "temp": 5,
+    "humidity": 75,
     "wind": 1.5,
     "dominant": "pm25",
-    "station_time": "2027-01-02 18:00:00",
+    "station_time": "2027-01-03 01:00:00",
     "feed_source": "changsha",
     "advice": {
-      "summary": "轻度污染，儿童、老人及呼吸敏感人群应减少长时间户外剧烈运动",
-      "outdoor": "减少剧烈运动",
-      "window": "短时通风",
-      "mask": "敏感人群佩戴",
-      "purifier": "建议开启"
+      "summary": "中度污染，外出建议佩戴防护口罩，尽量转为室内活动",
+      "outdoor": "不建议户外",
+      "window": "尽量关闭",
+      "mask": "建议佩戴 KN95",
+      "purifier": "建议中高档"
     }
   },
   "forecast_daily": [
-    {
-      "day": "2027-01-02",
-      "pm25": {
-        "avg": 100,
-        "min": 68,
-        "max": 132
-      },
-      "pm10": {
-        "avg": 32,
-        "min": 19,
-        "max": 44
-      }
-    },
     {
       "day": "2027-01-03",
       "pm25": {
@@ -96,15 +83,22 @@
         "min": 10,
         "max": 46
       }
+    },
+    {
+      "day": "2027-01-07",
+      "pm25": {
+        "avg": 71,
+        "min": 68,
+        "max": 83
+      },
+      "pm10": {
+        "avg": 20,
+        "min": 19,
+        "max": 26
+      }
     }
   ],
   "daily_30d": [
-    {
-      "date": "2026-12-04",
-      "aqi": 63,
-      "pm25": 63,
-      "temp": 22
-    },
     {
       "date": "2026-12-05",
       "aqi": 38,
@@ -278,6 +272,12 @@
       "aqi": 149,
       "pm25": 149,
       "temp": 7
+    },
+    {
+      "date": "2027-01-03",
+      "aqi": 152,
+      "pm25": 152,
+      "temp": 5
     }
   ],
   "hourly_recent": [
@@ -550,6 +550,12 @@
       "aqi": 149,
       "pm25": 149,
       "temp": 7
+    },
+    {
+      "t": "2027-01-03 02:09",
+      "aqi": 152,
+      "pm25": 152,
+      "temp": 5
     }
   ],
   "badge_svg_url": "https://yhyh0000.github.io/aqi-crawler/badges/changsha.svg"

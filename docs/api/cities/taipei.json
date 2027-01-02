@@ -2,26 +2,26 @@
   "city": "台北",
   "en": "taipei",
   "region": "港澳台",
-  "update_time_bjt": "2027-01-02 19:15",
+  "update_time_bjt": "2027-01-03 02:09",
   "latest": {
     "city": "台北",
     "en": "taipei",
     "region": "港澳台",
-    "aqi": 74,
+    "aqi": 61,
     "level": "良",
     "level_key": "moderate",
     "icon": "🟡",
-    "pm25": 74,
-    "pm10": 34,
-    "o3": 26.4,
-    "no2": 13,
-    "so2": 2.6,
-    "co": 5,
-    "temp": 13,
+    "pm25": 61,
+    "pm10": 20,
+    "o3": 20.8,
+    "no2": 14.9,
+    "so2": 0.5,
+    "co": 4.7,
+    "temp": 12,
     "humidity": 66,
-    "wind": 2.3,
+    "wind": 1,
     "dominant": "pm25",
-    "station_time": "2027-01-02 19:00:00",
+    "station_time": "2027-01-03 02:00:00",
     "feed_source": "taipei",
     "advice": {
       "summary": "空气质量良好，大多数人群可正常户外运动",
@@ -32,19 +32,6 @@
     }
   },
   "forecast_daily": [
-    {
-      "day": "2027-01-02",
-      "pm25": {
-        "avg": 83,
-        "min": 68,
-        "max": 89
-      },
-      "pm10": {
-        "avg": 43,
-        "min": 28,
-        "max": 46
-      }
-    },
     {
       "day": "2027-01-03",
       "pm25": {
@@ -96,15 +83,22 @@
         "min": 19,
         "max": 46
       }
+    },
+    {
+      "day": "2027-01-07",
+      "pm25": {
+        "avg": 73,
+        "min": 50,
+        "max": 138
+      },
+      "pm10": {
+        "avg": 38,
+        "min": 27,
+        "max": 46
+      }
     }
   ],
   "daily_30d": [
-    {
-      "date": "2026-12-04",
-      "aqi": 38,
-      "pm25": 38,
-      "temp": 23.5
-    },
     {
       "date": "2026-12-05",
       "aqi": 59,
@@ -278,6 +272,12 @@
       "aqi": 74,
       "pm25": 74,
       "temp": 13
+    },
+    {
+      "date": "2027-01-03",
+      "aqi": 61,
+      "pm25": 61,
+      "temp": 12
     }
   ],
   "hourly_recent": [
@@ -550,6 +550,12 @@
       "aqi": 74,
       "pm25": 74,
       "temp": 13
+    },
+    {
+      "t": "2027-01-03 02:09",
+      "aqi": 61,
+      "pm25": 61,
+      "temp": 12
     }
   ],
   "badge_svg_url": "https://yhyh0000.github.io/aqi-crawler/badges/taipei.svg"
