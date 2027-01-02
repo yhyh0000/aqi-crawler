@@ -2,26 +2,26 @@
   "city": "烟台",
   "en": "yantai",
   "region": "华东",
-  "update_time_bjt": "2027-01-02 10:33",
+  "update_time_bjt": "2027-01-02 19:15",
   "latest": {
     "city": "烟台",
     "en": "yantai",
     "region": "华东",
-    "aqi": 29,
+    "aqi": 46,
     "level": "优",
     "level_key": "good",
     "icon": "🟢",
-    "pm25": 9,
-    "pm10": 25,
-    "o3": 28.9,
-    "no2": 4.2,
-    "so2": 2.1,
+    "pm25": 46,
+    "pm10": 36,
+    "o3": 26,
+    "no2": 11,
+    "so2": 3.1,
     "co": 0.1,
     "temp": 15.6,
     "humidity": 55,
     "wind": 4,
-    "dominant": "o3",
-    "station_time": "2027-01-02 10:00:00",
+    "dominant": "pm25",
+    "station_time": "2027-01-02 18:00:00",
     "feed_source": "yantai",
     "advice": {
       "summary": "空气清新，非常适宜各类户外活动与开窗通风",
@@ -131,8 +131,8 @@
     },
     {
       "date": "2027-01-02",
-      "aqi": 29,
-      "pm25": 9,
+      "aqi": 46,
+      "pm25": 46,
       "temp": 15.6
     }
   ],
@@ -231,6 +231,12 @@
       "t": "2027-01-02 10:33",
       "aqi": 29,
       "pm25": 9,
+      "temp": 15.6
+    },
+    {
+      "t": "2027-01-02 19:15",
+      "aqi": 46,
+      "pm25": 46,
       "temp": 15.6
     }
   ],

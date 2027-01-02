@@ -2,7 +2,7 @@
   "city": "珠海",
   "en": "zhuhai",
   "region": "华南",
-  "update_time_bjt": "2027-01-02 10:33",
+  "update_time_bjt": "2027-01-02 19:15",
   "latest": {
     "city": "珠海",
     "en": "zhuhai",
@@ -12,16 +12,16 @@
     "level_key": "unhealthy",
     "icon": "🔴",
     "pm25": 152,
-    "pm10": 56,
-    "o3": 32.5,
-    "no2": 11.5,
-    "so2": 6.1,
+    "pm10": 63,
+    "o3": 28.9,
+    "no2": 16,
+    "so2": 6.6,
     "co": 5.5,
     "temp": 15,
-    "humidity": 60,
+    "humidity": 54,
     "wind": 7.9,
     "dominant": "pm25",
-    "station_time": "2027-01-02 09:00:00",
+    "station_time": "2027-01-02 18:00:00",
     "feed_source": "zhuhai",
     "advice": {
       "summary": "中度污染，外出建议佩戴防护口罩，尽量转为室内活动",
@@ -229,6 +229,12 @@
     },
     {
       "t": "2027-01-02 10:33",
+      "aqi": 152,
+      "pm25": 152,
+      "temp": 15
+    },
+    {
+      "t": "2027-01-02 19:15",
       "aqi": 152,
       "pm25": 152,
       "temp": 15

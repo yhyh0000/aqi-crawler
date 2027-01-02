@@ -2,26 +2,26 @@
   "city": "芜湖",
   "en": "wuhu",
   "region": "华东",
-  "update_time_bjt": "2027-01-02 10:33",
+  "update_time_bjt": "2027-01-02 19:15",
   "latest": {
     "city": "芜湖",
     "en": "wuhu",
     "region": "华东",
-    "aqi": 78,
+    "aqi": 72,
     "level": "良",
     "level_key": "moderate",
     "icon": "🟡",
-    "pm25": 78,
+    "pm25": 72,
     "pm10": 51,
-    "o3": 20.4,
-    "no2": 18.3,
-    "so2": 9.2,
-    "co": 8.2,
-    "temp": 5,
+    "o3": 26.4,
+    "no2": 14.2,
+    "so2": 3.6,
+    "co": 4.6,
+    "temp": 4,
     "humidity": 35,
-    "wind": 2.5,
+    "wind": 1.5,
     "dominant": "pm25",
-    "station_time": "2027-01-02 10:00:00",
+    "station_time": "2027-01-02 18:00:00",
     "feed_source": "wuhu",
     "advice": {
       "summary": "空气质量良好，大多数人群可正常户外运动",
@@ -131,9 +131,9 @@
     },
     {
       "date": "2027-01-02",
-      "aqi": 78,
-      "pm25": 78,
-      "temp": 5
+      "aqi": 72,
+      "pm25": 72,
+      "temp": 4
     }
   ],
   "hourly_recent": [
@@ -232,6 +232,12 @@
       "aqi": 78,
       "pm25": 78,
       "temp": 5
+    },
+    {
+      "t": "2027-01-02 19:15",
+      "aqi": 72,
+      "pm25": 72,
+      "temp": 4
     }
   ],
   "badge_svg_url": "https://yhyh0000.github.io/aqi-crawler/badges/wuhu.svg"

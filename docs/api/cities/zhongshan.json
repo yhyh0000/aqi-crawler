@@ -2,33 +2,33 @@
   "city": "中山",
   "en": "zhongshan",
   "region": "华南",
-  "update_time_bjt": "2027-01-02 10:33",
+  "update_time_bjt": "2027-01-02 19:15",
   "latest": {
     "city": "中山",
     "en": "zhongshan",
     "region": "华南",
-    "aqi": 137,
-    "level": "轻度污染",
-    "level_key": "usg",
-    "icon": "🟠",
-    "pm25": 137,
-    "pm10": 53,
-    "o3": 29.3,
-    "no2": 11.5,
-    "so2": 2.1,
-    "co": 4.6,
-    "temp": 14.5,
-    "humidity": 42.5,
-    "wind": 5.1,
+    "aqi": 151,
+    "level": "中度污染",
+    "level_key": "unhealthy",
+    "icon": "🔴",
+    "pm25": 151,
+    "pm10": 61,
+    "o3": 31.7,
+    "no2": 12.8,
+    "so2": 1.6,
+    "co": 5.5,
+    "temp": 15,
+    "humidity": 45.5,
+    "wind": 4.1,
     "dominant": "pm25",
-    "station_time": "2027-01-02 09:00:00",
+    "station_time": "2027-01-02 18:00:00",
     "feed_source": "zhongshan",
     "advice": {
-      "summary": "轻度污染，儿童、老人及呼吸敏感人群应减少长时间户外剧烈运动",
-      "outdoor": "减少剧烈运动",
-      "window": "短时通风",
-      "mask": "敏感人群佩戴",
-      "purifier": "建议开启"
+      "summary": "中度污染，外出建议佩戴防护口罩，尽量转为室内活动",
+      "outdoor": "不建议户外",
+      "window": "尽量关闭",
+      "mask": "建议佩戴 KN95",
+      "purifier": "建议中高档"
     }
   },
   "forecast_daily": [
@@ -131,9 +131,9 @@
     },
     {
       "date": "2027-01-02",
-      "aqi": 137,
-      "pm25": 137,
-      "temp": 14.5
+      "aqi": 151,
+      "pm25": 151,
+      "temp": 15
     }
   ],
   "hourly_recent": [
@@ -232,6 +232,12 @@
       "aqi": 137,
       "pm25": 137,
       "temp": 14.5
+    },
+    {
+      "t": "2027-01-02 19:15",
+      "aqi": 151,
+      "pm25": 151,
+      "temp": 15
     }
   ],
   "badge_svg_url": "https://yhyh0000.github.io/aqi-crawler/badges/zhongshan.svg"

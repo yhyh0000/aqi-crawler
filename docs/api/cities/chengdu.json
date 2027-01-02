@@ -2,26 +2,26 @@
   "city": "成都",
   "en": "chengdu",
   "region": "西南",
-  "update_time_bjt": "2027-01-02 10:33",
+  "update_time_bjt": "2027-01-02 19:15",
   "latest": {
     "city": "成都",
     "en": "chengdu",
     "region": "西南",
-    "aqi": 93,
+    "aqi": 80,
     "level": "良",
     "level_key": "moderate",
     "icon": "🟡",
-    "pm25": 93,
-    "pm10": 48,
-    "o3": 10.2,
-    "no2": 17,
+    "pm25": 80,
+    "pm10": 51,
+    "o3": 32.1,
+    "no2": 9.2,
     "so2": 3.6,
-    "co": 6.4,
-    "temp": 5,
-    "humidity": 80,
-    "wind": 2.5,
+    "co": 4.6,
+    "temp": 11,
+    "humidity": 34,
+    "wind": 1.5,
     "dominant": "pm25",
-    "station_time": "2027-01-02 10:00:00",
+    "station_time": "2027-01-02 18:00:00",
     "feed_source": "chengdu",
     "advice": {
       "summary": "空气质量良好，大多数人群可正常户外运动",
@@ -275,9 +275,9 @@
     },
     {
       "date": "2027-01-02",
-      "aqi": 93,
-      "pm25": 93,
-      "temp": 5
+      "aqi": 80,
+      "pm25": 80,
+      "temp": 11
     }
   ],
   "hourly_recent": [
@@ -544,6 +544,12 @@
       "aqi": 93,
       "pm25": 93,
       "temp": 5
+    },
+    {
+      "t": "2027-01-02 19:15",
+      "aqi": 80,
+      "pm25": 80,
+      "temp": 11
     }
   ],
   "badge_svg_url": "https://yhyh0000.github.io/aqi-crawler/badges/chengdu.svg"

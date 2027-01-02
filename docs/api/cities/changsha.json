@@ -2,7 +2,7 @@
   "city": "长沙",
   "en": "changsha",
   "region": "华中",
-  "update_time_bjt": "2027-01-02 10:33",
+  "update_time_bjt": "2027-01-02 19:15",
   "latest": {
     "city": "长沙",
     "en": "changsha",
@@ -12,16 +12,16 @@
     "level_key": "usg",
     "icon": "🟠",
     "pm25": 149,
-    "pm10": 67,
-    "o3": 19.9,
-    "no2": 11.9,
-    "so2": 2.6,
-    "co": 4.6,
-    "temp": 6,
-    "humidity": 56,
+    "pm10": 66,
+    "o3": 24.8,
+    "no2": 15.1,
+    "so2": 4.1,
+    "co": 5.5,
+    "temp": 7,
+    "humidity": 48,
     "wind": 1.5,
     "dominant": "pm25",
-    "station_time": "2027-01-02 10:00:00",
+    "station_time": "2027-01-02 18:00:00",
     "feed_source": "changsha",
     "advice": {
       "summary": "轻度污染，儿童、老人及呼吸敏感人群应减少长时间户外剧烈运动",
@@ -277,7 +277,7 @@
       "date": "2027-01-02",
       "aqi": 149,
       "pm25": 149,
-      "temp": 6
+      "temp": 7
     }
   ],
   "hourly_recent": [
@@ -544,6 +544,12 @@
       "aqi": 149,
       "pm25": 149,
       "temp": 6
+    },
+    {
+      "t": "2027-01-02 19:15",
+      "aqi": 149,
+      "pm25": 149,
+      "temp": 7
     }
   ],
   "badge_svg_url": "https://yhyh0000.github.io/aqi-crawler/badges/changsha.svg"

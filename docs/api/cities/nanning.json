@@ -2,26 +2,26 @@
   "city": "南宁",
   "en": "nanning",
   "region": "华南",
-  "update_time_bjt": "2027-01-02 10:33",
+  "update_time_bjt": "2027-01-02 19:15",
   "latest": {
     "city": "南宁",
     "en": "nanning",
     "region": "华南",
-    "aqi": 139,
+    "aqi": 117,
     "level": "轻度污染",
     "level_key": "usg",
     "icon": "🟠",
-    "pm25": 139,
-    "pm10": 51,
-    "o3": 30.9,
-    "no2": 11.5,
-    "so2": 4.1,
-    "co": 7.3,
-    "temp": 13,
-    "humidity": 54,
+    "pm25": 117,
+    "pm10": 53,
+    "o3": 33.8,
+    "no2": 9.6,
+    "so2": 4.6,
+    "co": 6.4,
+    "temp": 14,
+    "humidity": 47,
     "wind": 2.5,
     "dominant": "pm25",
-    "station_time": "2027-01-02 10:00:00",
+    "station_time": "2027-01-02 18:00:00",
     "feed_source": "nanning",
     "advice": {
       "summary": "轻度污染，儿童、老人及呼吸敏感人群应减少长时间户外剧烈运动",
@@ -275,9 +275,9 @@
     },
     {
       "date": "2027-01-02",
-      "aqi": 139,
-      "pm25": 139,
-      "temp": 13
+      "aqi": 117,
+      "pm25": 117,
+      "temp": 14
     }
   ],
   "hourly_recent": [
@@ -544,6 +544,12 @@
       "aqi": 139,
       "pm25": 139,
       "temp": 13
+    },
+    {
+      "t": "2027-01-02 19:15",
+      "aqi": 117,
+      "pm25": 117,
+      "temp": 14
     }
   ],
   "badge_svg_url": "https://yhyh0000.github.io/aqi-crawler/badges/nanning.svg"
